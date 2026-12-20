@@ -138,13 +138,13 @@ $$
 \bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes\underbrace{S^1\otimes\mathcal{A}^{\mathrm{pretr}}(U_{m-1},U_m)\otimes S^1\otimes\cdots\otimes S^1\otimes\mathcal{A}^{\mathrm{pretr}}(X,U_1)}_{F_{X,U_1,\cdots,U_m}}.
 $$
 
-上述过滤也诱导了 $$\op{Coker}\alpha_Z$$ 的一个穷竭过滤, 使得第 $$0$$-次过滤为 $$0$$, 第 $m\geq1$ 次子商如上. 从而我们只需证明: 当 $$m\geq1$$ 时
+上述过滤也诱导了 $$\op{Coker}\alpha_Z$$ 的一个穷竭过滤, 使得第 $$0$$-次过滤为 $$0$$, 第 $m\geq1$ 次子商如上. 显然每个 $$\alpha_Z$$ 都是保持滤过的链映射, 所以我们只需证明: 当 $$m\geq1$$ 时, 
 
 $$
-\colim\limits_{(Y\to Z)\in Q_Y}\bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes F_{X,U_1,\cdots,U_m}
+\colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i\left(\bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes F_{X,U_1,\cdots,U_m}\right)\cong0.
 $$
 
-是零调的. 因为 $$\mathcal{A}$$ 是同伦平坦的, 所以 $$\mathcal{A}^{\mathrm{pretr}}$$ 也是. 再加上 $$S^1$$ 也是同伦平坦的, 可知 $$F_{X,U_1,\cdots,U_m}$$ 是同伦平坦的. 由 $$U_m\in\mathcal{B}$$ 可知
+为此注意到 $$\mathcal{A}$$ 是同伦平坦的, 所以 $$\mathcal{A}^{\mathrm{pretr}}$$ 也是, 再由 $$S^1$$ 也是同伦平坦的可知 $$F_{X,U_1,\cdots,U_m}$$ 是同伦平坦的. 由 $$U_m\in\mathcal{B}$$ 可知
 
 $$
 \colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i\mathcal{A}^{\mathrm{pretr}}(U_m,Z)
