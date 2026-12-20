@@ -131,7 +131,7 @@ $$
 
 **<u>第三步:</u>** 若 $$F$$ 是纤维化, 则 $$F$$ 关于 $$\sigma$$ 具有右提升性质. Kontsevich引理表明, 给定上面那个交换图表, 等价于给定一个对象 $$x\in\mathcal{A}$$, 一个 $$0$$-次闭态射 $$f':Fx\to Y'$$ 和 $$\Cone(\widehat{f'})$$ 的一个收缩 $$c'$$. 由于 $$F$$ 是heqfibration, 所以存在 $$0$$-次闭态射 $$f:x\to y$$ 使得 $$Ff=f'$$. 因为 $$f$$ 是同伦等价, 所以 $$\Cone(\widehat f)$$ 是可缩对象.
 
-$$F:\mathcal{A\to B}$$ 诱导了dg函子 $$F_!:\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 从而 $$F_!:\Cone(\widehat f)\mapsto\Cone(\widehat{f'})$$. 实际上 $$F_!$$ 诱导的dg代数同态 $$\op{End}_{\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}}(\Cone(\widehat f))\to\op{End}_{\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}}(\Cone(\widehat{f'}))$$ 是满的拟同构, 因为
+$$F:\mathcal{A\to B}$$ 诱导了dg函子 $$F_!:\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 从而 $$F_!:\Cone(\widehat f)\mapsto\Cone(\widehat{f'})$$. 实际上 $$F_!$$ 诱导的dg代数同态 $$\scEnd_{\mathcal{A}}(\Cone(\widehat f))\to\scEnd_{\mathcal{B}}(\Cone(\widehat{f'}))$$ 是满的拟同构, 因为
 
 - $$F$$ 是全函子, 而 $$\Cone(\widehat f),\Cone(\widehat{f'})$$ 的自同态可写成矩阵的形式 (见Kontsevich引理的证明), 这证明了上述同态是满的;
 - $$\Cone(\widehat f),\Cone(\widehat{f'})$$ 都是可缩的, 因此自同态dg代数是零调的, 这证明了上述同态是拟同构.
