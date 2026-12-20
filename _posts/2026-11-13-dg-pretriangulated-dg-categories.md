@@ -224,8 +224,24 @@ math: true
 - $$\Bbbk$$-线性三角范畴 $$\mathcal{T}$$ 称为一个 **[代数的三角范畴]**, 如果它是某个 $$\Bbbk$$-线性Frobenius范畴的稳定范畴.
 
 **[定理]** 对于一个 $$\Bbbk$$-线性三角范畴 $$\mathcal{T}$$, 下列命题等价:
-- (1) $$\mathcal{T}$$ 是一个代数的三角范畴;
-- (2) $$\mathcal{T}$$ 容许一个 $$\Bbbk$$-dg强化.
+
+1. $$\mathcal{T}$$ 是一个代数的三角范畴;
+2. $$\mathcal{T}$$ 容许一个 $$\Bbbk$$-dg强化.
+
+**[证明]** 根据[定理](#三角结构), 1推2是显然的. 我们来证2推1. 假设存在一个 $$\Bbbk$$-线性Frobenius范畴 $$(\mathcal{B},\mathcal{S})$$, 其中 $$\mathcal{S}$$ 是 $$\mathcal{B}$$ 中的conflations的类, 使得 $$\mathcal{T}\cong\underline{\mathcal{B}}$$, 这里 $$\underline{\mathcal{B}}$$ 是稳定三角范畴. 我们将构造一个预三角dg范畴 $$\mathcal{A}$$ 使得存在三角等价 $$\mathrm{H}^0\mathcal{A}\to\mathcal{T}$$. 为此先回顾若干概念.
+
+- $$\mathcal{B}$$ 本身是一个 $$\Bbbk$$-线性加法范畴, 因此在 $$\mathcal{B}$$ 上可以定义复形、链映射、Hom复形等经典概念, 也能给出同伦范畴 $$\mathbf{H}(\mathsf{Ch}(\mathcal{B}))$$, $$\mathbf{H}(\mathsf{Ch}(\mathsf{proj}\:\mathcal{B}))$$, $$\mathbf{H}(\mathsf{Ch}(\mathsf{inj}\:\mathcal{B}))$$ 等构造, 其中 $$\mathsf{Ch}$$ 是复形范畴, $$\mathsf{proj}\:\mathcal{B}$$ 和 $$\mathsf{inj}\:\mathcal{B}$$ 分别是 $$\mathcal{B}$$ 中的 $$\mathcal{S}$$-投射对象和 $$\mathcal{S}$$-内射对象构成的全子范畴.
+- $$\mathcal{B}$$ 中的复形 $$\cdots\to X^{n-1}\xrightarrow{d^{n-1}}X^n\xrightarrow{d^n}X^{n+1}\to\cdots$$ 称为 **[零调的]**, 如果对任意 $$n\in\mathbb{Z}$$, 存在对象 $$Z^n$$ 和conflation $$Z^{n-1}\xrightarrow{i^n}X^n\xrightarrow{p^n}Z^n$$, 使得 $$d^n=i^{n+1}\circ p^n$$. 容易验证全体零调复形构成三角范畴 $$\mathbf{H}(\mathsf{Ch}(\mathcal{B}))$$ 的一个厚子范畴. 我们可以作Verdier商范畴, 得到导出范畴, 具体就不详细展开了.
+
+我们令 $$\mathcal{A}=\mathsf{Ch}_{\mathrm{dg}}^{\mathrm{ac}}(\mathsf{proj}\:\mathcal{B})$$, 即由 $$\mathcal{B}$$ 中 $$\mathcal{S}$$-投射对象的零调复形的全体构成的dg范畴. 不难看出 $$\mathcal{A}$$ 有零对象、平移、映射锥, 从而是一个预三角dg范畴. 因此 $$\mathrm{Z}^0\mathcal{A}$$ 有一个典范的Frobenius范畴结构, 并且我们有典范的 $$\Bbbk$$-线性函子 $$F:\mathrm{Z}^0\mathcal{A}\to\mathcal{B}$$, $$X\mapsto\mathrm{Z}^0X$$. 断言: $$F$$ 诱导了三角等价 $$\underline{F}:\mathrm{H}^0\mathcal{A}\to\underline{\mathcal{B}}$$. 证明分为5步.
+
+**<u>第一步:</u>** $$F:\mathrm{Z}^0\mathcal{A}\to\mathcal{B}$$ 保持正合结构. 的确, $$\mathrm{Z}^0\mathcal{A}$$ 中的conflation具有 $$Y\to\Cone(f)\to X[1]$$ 的形式. 取 $$\mathrm{Z}^0$$, 通过图标追踪, 不难验证所得序列是 $$\mathcal{B}$$ 中的conflation.
+
+**<u>第二步:</u>** 设 $$f:X\to Y$$ 是链映射, 则 $$f$$ 是零伦的当且仅当 $$\mathrm{Z}^0f:\mathrm{Z}^0X\to\mathrm{Z}^0Y$$ 在 $$\underline{\mathcal{B}}$$ 中为零, 即能分解通过 $$\mathcal{B}$$ 中的一个 $$\mathcal{S}$$-投射内射对象. 留作习题.
+
+**<u>第三步:</u>** $$F$$ 保持投射对象. 为此, 只需注意到 $$\mathrm{Z}^0\mathcal{A}$$ 中的投射对象恰是 $$\mathcal{B}$$ 中 $$\mathcal{S}$$-投射对象的零伦复形即可.
+
+**第四步:** 前3步保证了 $$F$$ 诱导了稳定范畴之间的三角函子 $$\underline{F}:\mathrm{H}^0\mathcal{A}\to\underline{\mathcal{B}}$$. 只需证明这是一个等价函子. 为此, 注意到我们可以按如下方式构造 $$\underline F$$ 的拟逆. 对于任意对象 $$B\in\mathcal{B}$$, 我们可以构造它的 $$\mathcal{S}$$-投射分解和 $$\mathcal{S}$$-内射分解并拼接成一个双端无界复形 $$X_B$$. 对于态射 $$f:A\to B$$, 在up to同伦意义下, 可以诱导链映射 $$X_f:X_A\to X_B$$. 不难验证这给出了一个函子 $$\underline{\mathcal{B}}\to\mathrm{H}^0\mathcal{A}$$, 且它是 $$\underline{F}$$ 的拟逆. **[证毕]**
 
 **[定理]** 若 $$\mathcal{T}$$ 是代数的三角范畴, 则它的三角子范畴也是代数的, 它关于一个三角子范畴的Verdier商范畴也是代数的.
 
