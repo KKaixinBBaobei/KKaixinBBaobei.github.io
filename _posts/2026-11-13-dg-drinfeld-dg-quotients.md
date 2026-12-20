@@ -38,6 +38,21 @@ math: true
 
 # dg商范畴
 
+- 设 $$\mathcal{A},\mathcal{C}$$ 是dg范畴, $$F:\mathcal{A}\to\mathcal{C}$$ 是 $$\mathsf{Hqe}$$ 中的态射.
+  - 根据Dwyer--Kan模型结构的性质, 我们知道 $$F$$ 能写成一个右分式 $$\mathcal{A}\xleftarrow{F_1}\mathcal{A}'\xrightarrow{F_2}\mathcal{C}$$, 其中 $$F_1$$ 是一个拟等价.
+  - 取 $$\mathrm{H}^0$$, 我们得到一个右分式 $$\mathrm{H}^0\mathcal{A}\xleftarrow{\mathrm{H}^0F_1}\mathrm{H}^0\mathcal{A}'\xrightarrow{\mathrm{H}^0F_2}\mathrm{H}^0\mathcal{C}$$, 其中 $$\mathrm{H}^0F_1$$ 是一个 $$\Bbbk$$-线性等价函子. 我们定义 $$\mathrm{H}^0F=\mathrm{H}^0F_2\circ(\mathrm{H}^0F_1)^{-1}$$, 其中 $$(\mathrm{H}^0F_1)^{-1}$$ 是 $$\mathrm{H}^0F_1$$ 的一个选定的拟逆 (不唯一).
+  - $$\mathrm{H}^0F$$ 当然与上述拟逆的选取有关, 但由拟逆在自然同构意义下的唯一性, 可知 $$\mathrm{H}^0F$$ 在自然同构意义下是唯一确定的. 特别地, 对任意 $$A\in\mathcal{A}$$, 像对象 $$(\mathrm{H}^0F)A$$ 在同构意义下也不依赖于上述拟逆的选取.
+- 设 $$\mathcal{A}$$ 是dg范畴, $$\mathcal{B}$$ 是 $$\mathcal{A}$$ 的一个dg全子范畴.
+  - 我们称 $$\mathsf{Hqe}$$ 中的一个态射 $$F:\mathcal{A}\to\mathcal{C}$$ **[零化]** $$\mathcal{B}$$, 如果 $$\mathrm{H}^0F:\mathrm{H}^0\mathcal{A}\to\mathrm{H}^0\mathcal{C}$$ 将 $$\mathcal{B}$$ 中的对象映为零对象. 因为同构保持零对象, 所以由上面的讨论可知这个定义是良定义的.
+  - 我们称 $$\mathsf{Hqe}$$ 中的一个态射 $$Q:\mathcal{A}\to\mathcal{A}/\mathcal{B}$$ 是一个 **[Drinfeld商函子]** 或 **[dg商函子]**, 如果 $$Q$$ 具有如下泛性质: $$Q$$ 零化 $$\mathcal{B}$$, 且若态射 $$F:\mathcal{A}\to\mathcal{C}$$ 也零化 $$\mathcal{B}$$, 则 $$F$$ 能唯一地关于 $$Q$$ 分解.
+    
+    $$
+    \xymatrix{
+    	\mathcal{A}\ar[d]_Q\ar[rd]^F\\
+    	\mathcal{A}/\mathcal{B}\ar@{-->}[r] & \mathcal{C}.
+    }
+    $$
+
 ## $$\mathcal{A}$$ 同伦平坦的情形
 
 ### dg商范畴的构造
@@ -142,6 +157,6 @@ $$
 ## 一般情形
 
 - 设 $$\mathcal{A}$$ 是一个一般的dg范畴 (从而不一定是同伦平坦的), $$\mathcal{B}$$ 是 $$\mathcal{A}$$ 的dg全子范畴. 我们按如下方式构造一个dg范畴 $$\mathcal{A}/\mathcal{B}$$:
-  - 取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$\mathcal{A}\leftarrow\tilde{\mathcal{A}}$$ (该函子在对象类上要为恒等), 则我们有三角等价 $$\mathcal{A}^{\mathrm{tr}}\leftarrow\tilde{\mathcal{A}}^{\mathrm{tr}}$$;
+  - 取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$\mathcal{A}\leftarrow\tilde{\mathcal{A}}$$, 则我们有三角等价 $$\mathcal{A}^{\mathrm{tr}}\leftarrow\tilde{\mathcal{A}}^{\mathrm{tr}}$$;
   - 记 $$\tilde{\mathcal{B}}$$ 为 $$\tilde{\mathcal{A}}$$ 中由那些被函子 $$\mathrm{H}^0\tilde{\mathcal{A}}\to\mathrm{H}^0\mathcal{A}$$ 映入 $$\mathrm{H}^0\mathcal{B}$$ 的对象构成的dg全子范畴, 则我们有三角等价 $$\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}$$;
   - 作同伦平坦情形的dg商范畴 $$\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$. 我们称之为 $$\mathcal{A}$$ 关于 $$\mathcal{B}$$ 的 **[dg商范畴]**, 仍记为 $$\mathcal{A}/\mathcal{B}$$. 此时我们仍有三角等价 $$\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}\xleftarrow{\sim}\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}(\tilde{\mathcal{A}}/\tilde{\mathcal{B}})^{\mathrm{tr}}\xlongequal{\text{def}}(\mathcal{A}/\mathcal{B})^{\mathrm{tr}}$$.
