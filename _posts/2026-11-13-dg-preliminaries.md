@@ -10,14 +10,14 @@ math: true
 - 一个 **[分次范畴]** 是一个 $$\Bbbk$$-线性范畴 $$\mathcal{A}$$, 使得
   - 每个态射空间 $$\mathcal{A}(A,B)$$ 都是 $$\mathbb{Z}$$-分次 $$\Bbbk$$-模,
   - 复合 $$\circ:\mathcal{A}(B,C)\otimes\mathcal{A}(A,B)\to\mathcal{A}(A,C), g\otimes f\mapsto g\circ f$$ 是 $$\mathbb{Z}$$-分次 $$\Bbbk$$-线性的.
-- 一个 **[分次函子]** $$F:\mathcal{A}\to\mathcal{B}$$ 是一个 $$\Bbbk$$-线性函子, 使得 $$F(A,B):\mathcal{A}(A,B)\to\mathcal{B}(FA,FB)$$ 都是 $$0$$-次映射, $$\forall A,B\in\mathcal{A}$$.
+- 一个 **[分次函子]** $$F:\mathcal{A}\to\mathcal{B}$$ 是一个 $$\Bbbk$$-线性函子, 使得 $$F(A,B):\mathcal{A}(A,B)\to\mathcal{B}(FA,FB)$$ 都是 $$0$$-次线性映射, $$\forall A,B\in\mathcal{A}$$.
 - 一个 **[$$p$$-次自然变换]** $$\gamma:F\to G$$ 是 $$\mathcal{B}$$ 中的一族 $$p$$-次态射 $$\gamma_A:FA\to GA$$, 使得对 $$\mathcal{A}$$ 中的任意态射 $$f:A\to B$$, 均有 $$G(f)\circ\gamma_A=(-1)^{\vert\gamma\vert\vert f\vert}\gamma_B\circ F(f)$$.
-- 例: 分次 $$\Bbbk$$-模范畴 $$\mathcal{G}_{\mathrm{gr}}(\Bbbk)$$ 是一个分次范畴, 其中
+- 例: **[分次 $$\Bbbk$$-模的分次范畴]** $$\mathcal{G}_{\mathrm{gr}}(\Bbbk)$$ 是一个分次范畴, 其中
   - 对象: $$\mathbb{Z}$$-分次 $$\Bbbk$$-模;
-  - 态射: 分次 $$\Bbbk$$-模同态.
+  - 态射: 所有的分次 $$\Bbbk$$-模同态.
   - 复合: 通常意义下的的复合.
   
-  令 $$\mathcal{G}(\Bbbk)$$ 为 $$\mathcal{G}_{\mathrm{gr}}(\Bbbk)$$ 的全体 $$0$$-次态射构成的范畴, 它是分次 $$\Bbbk$$-模的Abel范畴.
+  令 $$\mathcal{G}(\Bbbk)$$ 为 $$\mathcal{G}_{\mathrm{gr}}(\Bbbk)$$ 的全体 $$0$$-次态射构成的范畴, 我们称之为 **[分次 $$\Bbbk$$-模范畴]**, 它是一个Abel范畴.
 - 分次范畴 $$\mathcal{A}$$ 的 **[反范畴]** $$\mathcal{A}^{\mathrm{op}}$$ 是如下的分次范畴:
   - 对象: 和 $$\mathcal{A}$$ 一样;
   - 态射: $$\mathcal{A}^{\mathrm{op}}(A,B)=\mathcal{A}(B,A)$$;
@@ -26,14 +26,14 @@ math: true
   显然 $$(\mathcal{A}^{\mathrm{op}})^{\mathrm{op}}=\mathcal{A}$$.
 - 两个分次范畴 $$\mathcal{A,B}$$ 的 **[张量积]** $$\mathcal{A\otimes B}$$ 是如下的分次范畴:
   - 对象: 二元组 $$(A,B)$$, 其中 $$A\in\mathcal{A}$$, $$B\in\mathcal{B}$$.
-  - 态射: 二元组 $$f\otimes g:(A,B)\to(A',B')$$, 其中 $$f:A\to A'$$, $$g:B\to B'$$. 约定 $$\vert f\otimes g\vert =\vert f\vert +\vert g\vert $$. 所以态射空间同构于分次空间的张量积 $$(\mathcal{A\otimes B})((A,B),(A',B'))\cong\mathcal{A}(A,A')\otimes\mathcal{B}(B,B')$$.
+  - 态射: 由形如 $$f\otimes g:(A,B)\to(A',B')$$ 的元素线性组合构成, 其中 $$f:A\to A'$$, $$g:B\to B'$$. 约定 $$\vert f\otimes g\vert =\vert f\vert +\vert g\vert $$. 容易验证态射空间同构于分次空间的张量积 $$(\mathcal{A\otimes B})((A,B),(A',B'))\cong\mathcal{A}(A,A')\otimes\mathcal{B}(B,B')$$.
   - 复合: $$(f'\otimes g')\circ(f\otimes g)=(-1)^{\vert g'\vert\vert f\vert}(f'\circ f)\otimes(g'\circ g)$$.
 - 例: 给定两个分次范畴 $$\mathcal{A},\mathcal{B}$$. 我们有 **[函子分次范畴]** $$\op{Fun}_{\mathrm{gr}}(\mathcal{A},\mathcal{B})$$, 其中
   - 对象: 分次函子 $$F:\mathcal{A}\to\mathcal{B}$$;
   - 态射: 全体分次自然变换;
   - 复合: 自然变换的通常复合.
 - 记 $$\mathsf{grCat}_\Bbbk$$ 为全体小分次 $$\Bbbk$$-范畴和分次函子构成的范畴. 它是一个对称闭幺半范畴:
-  - 张量积函子, 由分次范畴的张量积构造给出;
+  - 张量积函子, 由分次范畴的张量积构造给出, 且不难验证有自然的范畴同构 $$\mathcal{A\otimes B}\cong\mathcal{B\otimes A}$$;
   - 单位对象为 $$\Bbbk$$, 它被视为只有一个对象, 且唯一的态射集是 $$\Bbbk$$ (聚集在 $$0$$-次) 的分次范畴.
   - 对于分次范畴 $$\mathcal{A}$$, 张量积函子 $$\mathcal{A}\otimes-$$ 和 $$-\otimes\mathcal{A}$$ 的右伴随是内部Hom函子 $$\op{Fun}_{\mathrm{gr}}(\mathcal{A},-)$$.
 
@@ -62,7 +62,7 @@ math: true
   - 态射: 全体 $$0$$-次模同态, 态射集记为 $$\Hom_{\mathcal{A}}(M,N)=\scHom_{\mathcal{A}}(M,N)^0$$;
   - 复合: 通常意义下的复合.
 
-[^internalHom]: 这里用花体的 $$\scHom$$ 和 是因为它将两个分次 $$\mathcal{A}$$-模映为一个分次 $$\Bbbk$$-模, 所以某种意义上它是一个内部Hom函子. 后面讨论dg模的Hom时, 也将用类似的记号.
+[^internalHom]: 这里用花体的 $$\scHom$$ 和 $$\scEnd$$ 是因为它将两个分次 $$\mathcal{A}$$-模映为一个分次 $$\Bbbk$$-模, 所以某种意义上它是一个内部Hom函子. 后面讨论dg模的Hom时, 也将用类似的记号.
 
 ## 右分次模
 
@@ -95,7 +95,7 @@ math: true
     - 一个分次左 $$\mathcal{A}$$-模可以视为一个分次 $$\mathcal{A}$$-$$\Bbbk$$-双模;
     - 一个分次右 $$\mathcal{A}$$-模可以视为一个分次 $$\Bbbk$$-$$\mathcal{A}$$-双模.
 - 给定分次双模 $${}_{\mathcal{A}}M_{\mathcal{B}}$$ 和 $${}_{\mathcal{B}}N_{\mathcal{C}}$$. 我们定义一个分次 $$\mathcal{A}$$-$$\mathcal{C}$$-双模 $$M\otimes_\mathcal{B}N$$, 称为 $$M,N$$ 的 **[张量积]**:
-  - 对于 $$A\in\mathcal{A}$$ 和 $$C\in\mathcal{C}$$, 令 $$(M\otimes_\mathcal{B}N)(A,C)$$ $$=$$ $$\mathop{\mathrm{Coker}}\left(\bigoplus\limits_{B,B'\in\mathcal{B}}M(A,B')\otimes\mathcal{B}(B,B')\otimes N(B,C)\to\bigoplus\limits_{B\in\mathcal{B}}M(A,B)\otimes N(B,C)\right)$$, 括号内部的映射定义为 $$m\otimes b\otimes n\mapsto(m\cdot b)\otimes n-m\otimes(b\cdot n)$$.
+  - 对于 $$A\in\mathcal{A}$$ 和 $$C\in\mathcal{C}$$, 令 $$(M\otimes_\mathcal{B}N)(A,C)$$ $$=$$ $$\mathop{\mathrm{Coker}}\left(\bigoplus\limits_{B,B'\in\mathcal{B}}M(A,B')\otimes\mathcal{B}(B,B')\otimes N(B,C)\to\bigoplus\limits_{B\in\mathcal{B}}M(A,B)\otimes N(B,C)\right)$$, 括号内部的映射定义为 $$\underbrace{m\otimes b\otimes n}_{\in M(A,B')\otimes\mathcal{B}(B,B')\otimes N(B,C)}\mapsto\underbrace{(m\cdot b)\otimes n}_{\in M(A,B)\otimes N(B,C)}-\underbrace{m\otimes(b\cdot n)}_{\in M(A,B')\otimes N(B',C)}$$.
   - 对于 $$\mathcal{A}$$ 中态射 $$a$$ 和 $$\mathcal{C}$$ 中态射 $$c$$, 态射 $$(M\otimes_\mathcal{B}N)(a\otimes c)$$ 的定义由上述 Coker 的泛性质给出. 容易验证这些数据给出了一个分次 $$\mathcal{A}$$-$$\mathcal{C}$$-双模.
 - 给定分次双模 $${}_{\mathcal{A}}M_{\mathcal{B}}$$ 和 $${}_{\mathcal{A}}N_{\mathcal{C}}$$. 我们定义一个分次 $$\mathcal{B}$$-$$\mathcal{C}$$-双模 $$\scHom_{\mathcal{A}}(M,N)$$:
   - 对于 $$B\in\mathcal{B}$$ 和 $$C\in\mathcal{C}$$, 我们可以将 $$M(-,B)$$ 和 $$N(-,C)$$ 视为分次左 $$\mathcal{A}$$-模. 于是, 我们令 $$(\scHom_{\mathcal{A}}(M,N))(B,C)$$ $$=$$ $$\scHom_{\mathcal{A}}(M(-,B),N(-,C))$$.
