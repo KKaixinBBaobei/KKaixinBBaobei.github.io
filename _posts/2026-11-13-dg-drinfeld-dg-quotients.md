@@ -38,7 +38,7 @@ math: true
 
 # dg商范畴
 
-- 设 $$\mathcal{A},\mathcal{C}$$ 是dg范畴, $$F:\mathcal{A}\to\mathcal{C}$$ 是 $$\mathsf{Hqe}$$ 中的态射 ($$\mathsf{Hqe}$$ 的定义见[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})).
+- 设 $$\mathcal{A},\mathcal{C}$$ 是dg范畴, $$F:\mathcal{A}\to\mathcal{C}$$ 是 $$\mathsf{Hqe}$$ 中的态射 ($$\mathsf{Hqe}$$ 的定义见[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})一节).
   - 根据Dwyer--Kan模型结构的性质, 我们知道 $$F$$ 能写成一个右分式 $$\mathcal{A}\xleftarrow{F_1}\mathcal{A}'\xrightarrow{F_2}\mathcal{C}$$, 其中 $$F_1$$ 是一个拟等价.
   - 取 $$\mathrm{H}^0$$, 我们得到一个右分式 $$\mathrm{H}^0\mathcal{A}\xleftarrow{\mathrm{H}^0F_1}\mathrm{H}^0\mathcal{A}'\xrightarrow{\mathrm{H}^0F_2}\mathrm{H}^0\mathcal{C}$$, 其中 $$\mathrm{H}^0F_1$$ 是一个 $$\Bbbk$$-线性等价函子. 我们定义 $$\mathrm{H}^0F=\mathrm{H}^0F_2\circ(\mathrm{H}^0F_1)^{-1}$$, 其中 $$(\mathrm{H}^0F_1)^{-1}$$ 是 $$\mathrm{H}^0F_1$$ 的一个选定的拟逆 (不唯一).
   - $$\mathrm{H}^0F$$ 当然与上述拟逆的选取有关, 但由拟逆在自然同构意义下的唯一性, 可知 $$\mathrm{H}^0F$$ 在自然同构意义下是唯一确定的. 特别地, 对任意 $$A\in\mathcal{A}$$, 像对象 $$(\mathrm{H}^0F)A$$ 在同构意义下也不依赖于上述拟逆的选取.
@@ -130,15 +130,15 @@ $$
   \mathrm{RHS}\cong\colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i(\mathcal{A}^{\mathrm{pretr}}/\mathcal{B})(X,Z).
   $$
 
-- 由上述计算可见 $$\Phi_{X,Y[i]}=\mathrm{H}^i\colim\limits_{(Y\to Z)\in Q_Y}\alpha_Z$$, 其中 $$\alpha_Z:\mathcal{A}^{\mathrm{pretr}}(X,Z)\to(\mathcal{A}^{\mathrm{pretr}}/\mathcal{B})(X,Z)$$ 是由dg商函子 $$\mathcal{A}^{\mathrm{pretr}}\to\mathcal{A}^{\mathrm{pretr}}/\mathcal{B}$$ 诱导的态射 $$\Bbbk$$-复形之间的典范单射.
+- 由上述计算可见 $$\Phi_{X,Y[i]}=\colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i(\alpha_Z)$$, 其中 $$\alpha_Z:\mathcal{A}^{\mathrm{pretr}}(X,Z)\to(\mathcal{A}^{\mathrm{pretr}}/\mathcal{B})(X,Z)$$ 是由dg商函子 $$\mathcal{A}^{\mathrm{pretr}}\to\mathcal{A}^{\mathrm{pretr}}/\mathcal{B}$$ 诱导的态射 $$\Bbbk$$-复形之间的典范单射.
 
-**<u>第三步:</u>** 证明 $$\Phi_{X,Y[i]}$$ 是双射. 只需证明单射 $$\colim\limits_{(Y\to Z)\in Q_Y}\alpha_Z$$ 是拟同构. 根据dg商范畴态射复形的描述, 可知 $$(\mathcal{A}^{\mathrm{pretr}}/\mathcal{B})(X,Z)$$ 有一个穷竭过滤, 使得其 $$0$$-次过滤为 $$\mathcal{A}^{\mathrm{pretr}}(X,Z)$$, 而第 $$m\geq1$$ 次子商为
+**<u>第三步:</u>** 证明 $$\Phi_{X,Y[i]}$$ 是双射. 我们有复形短正合列 $$0\to\mathcal{A}^{\mathrm{pretr}}(X,Z)\xrightarrow{\alpha_Z}(\mathcal{A}^{\mathrm{pretr}}/\mathcal{B})(X,Z)\to\op{Coker}\alpha_Z\to0$$, 可见我们只需证明 $$\colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i(\op{Coker}\alpha_Z)\cong0$$. 根据dg商范畴态射复形的描述, 可知 $$(\mathcal{A}^{\mathrm{pretr}}/\mathcal{B})(X,Z)$$ 有一个穷竭过滤, 使得其 $$0$$-次过滤为 $$\mathcal{A}^{\mathrm{pretr}}(X,Z)$$, 而第 $$m\geq1$$ 次子商为
 
 $$
 \bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes\underbrace{S^1\otimes\mathcal{A}^{\mathrm{pretr}}(U_{m-1},U_m)\otimes S^1\otimes\cdots\otimes S^1\otimes\mathcal{A}^{\mathrm{pretr}}(X,U_1)}_{F_{X,U_1,\cdots,U_m}}.
 $$
 
-从而问题转化为证明当 $$m\geq1$$ 时
+上述过滤也诱导了 $$\op{Coker}\alpha_Z$$ 的一个穷竭过滤, 使得第 $$0$$-次过滤为 $$0$$, 第 $m\geq1$ 次子商如上. 从而我们只需证明: 当 $$m\geq1$$ 时
 
 $$
 \colim\limits_{(Y\to Z)\in Q_Y}\bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes F_{X,U_1,\cdots,U_m}
@@ -157,7 +157,7 @@ $$
 ## 一般情形
 
 - 设 $$\mathcal{A}$$ 是一个一般的dg范畴 (从而不一定是同伦平坦的), $$\mathcal{B}$$ 是 $$\mathcal{A}$$ 的dg全子范畴. 我们按如下方式构造一个dg范畴 $$\mathcal{A}/\mathcal{B}$$:
-  - 取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$\mathcal{A}\leftarrow\tilde{\mathcal{A}}$$, 则我们有三角等价 $$\mathcal{A}^{\mathrm{tr}}\leftarrow\tilde{\mathcal{A}}^{\mathrm{tr}}$$;
-  - 记 $$\tilde{\mathcal{B}}$$ 为 $$\tilde{\mathcal{A}}$$ 中由那些被函子 $$\mathrm{H}^0\tilde{\mathcal{A}}\to\mathrm{H}^0\mathcal{A}$$ 映入 $$\mathrm{H}^0\mathcal{B}$$ 的对象构成的dg全子范畴, 则我们有三角等价 $$\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}$$;
+  - 取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$p:\tilde{\mathcal{A}}\rightarrow\mathcal{A}$$, 则我们有三角等价 $$p^{\mathrm{tr}}:\tilde{\mathcal{A}}^{\mathrm{tr}}\rightarrow\mathcal{A}^{\mathrm{tr}}$$;
+  - 记 $$\tilde{\mathcal{B}}$$ 为 $$\tilde{\mathcal{A}}$$ 的一个dg全子范畴, 其对象是 $$\{B\in\tilde{\mathcal{A}}\mid\exists B'\in\mathcal{B}$$ 使得在 $$\mathrm{H}^0\mathcal{A}$$ 中 $$p(B)\cong B'\}$$. 则我们有三角等价 $$\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}$$;
   - 作同伦平坦情形的dg商范畴 $$\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$. 我们称之为 $$\mathcal{A}$$ 关于 $$\mathcal{B}$$ 的 **[dg商范畴]**, 仍记为 $$\mathcal{A}/\mathcal{B}$$. 此时我们仍有三角等价 $$\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}\xleftarrow{\sim}\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}(\tilde{\mathcal{A}}/\tilde{\mathcal{B}})^{\mathrm{tr}}\xlongequal{\text{def}}(\mathcal{A}/\mathcal{B})^{\mathrm{tr}}$$.
 
