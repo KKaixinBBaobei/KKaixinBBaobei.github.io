@@ -12,7 +12,7 @@ math: true
 ## 同伦
 
 - 设 $$\mathcal{A}$$ 是一个dg范畴, $$M,N$$ 是右dg $$\mathcal{A}$$-模.
-  - 两个链映射 $$f,g:M\to N$$ 称为 **[同伦的]**, 如果存在 $$(-1)$$-次分次同态 $$h:M\to N$$, 使得 $$f-g=d(h)=d_N\circ h+h\circ d_M$$, 这里的 $$d$$ 是态射复形 $$\Hom_{\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}}(M,N)=\scHom(M,N)$$ 的微分.
+  - 两个链映射 $$f,g:M\to N$$ 称为 **[同伦的]**, 如果存在 $$(-1)$$-次分次同态 $$h:M\to N$$, 使得 $$f-g=d(h)=d_N\circ h+h\circ d_M$$, 这里的 $$d$$ 是态射复形 $$\Hom_{\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}}(M,N)=\scHom_{\mathcal{A}}(M,N)$$ 的微分.
   - 等价地, $$f,g$$ 是同伦的, 如果在 $$\scHom_{\mathcal{A}}(M,N)$$ 中, $$f,g$$ 给出同一个 $$0$$-上同调类.
   - 容易验证同伦关系是 $$\mathsf{Mod}\text{-}\mathcal{A}$$ 的全体态射上的一个同余关系, 即:
     - 同伦是一个等价关系 (自反性、对称性、传递性);
@@ -25,10 +25,10 @@ math: true
   - 态射: $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(M,N)=\Hom_{\mathcal{A}}(M,N)/\sim$$, 其中 $$\sim$$ 是同伦关系.
   - 复合: 同伦类的复合 ($$\sim$$ 是同余关系保证了复合是良定义的).
 - $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 是三角范畴.
-  - $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中的好三角刻画如下: 对于dg模的分次可裂短正合列 $$0\to L\xrightarrow{u}M\xrightarrow{v}N\to0$$, 存在一个好三角 $$L\xrightarrow{u}M\xrightarrow{v}N\xrightarrow{w}L[1]$$, 其中 $$w=\pi\circ d_M\circ s$$, 其中 $$s$$ 是 $$v$$ 的一个截面, $$\pi$$ 是 $$u$$ 的一个收缩, 且 $$\pi\circ s=0$$ (相当于选择了分次范畴中的一个直和分解 $$M=L\oplus N$$). 在同伦范畴里 $$w$$ 不依赖于 $$\pi,s$$ 的选取. 任何好三角都同构于一个这样给出的三角.
+  - $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中的好三角刻画如下: 对于dg模的分次可裂短正合列 $$0\to L\xrightarrow{u}M\xrightarrow{v}N\to0$$, 存在一个好三角 $$L\xrightarrow{u}M\xrightarrow{v}N\xrightarrow{w}L[1]$$, 其中 $$w=\pi\circ d_M\circ s$$, 其中 $$s$$ 是 $$v$$ 的一个分次截面, $$\pi$$ 是 $$u$$ 的一个分次收缩, 且 $$\pi\circ s=0$$ (相当于选择了分次范畴中的一个直和分解 $$M=L\oplus N$$). 在同伦范畴里 $$w$$ 不依赖于 $$\pi,s$$ 的选取. 任何好三角都同构于一个这样给出的三角.
   - 有多种证法:
     - 对于dg代数的的dg模范畴, 章璞《三角范畴与导出范畴》第二章1-5节基本上可以照搬过来; 而对于dg范畴 $$\mathcal{A}$$, 也可以转化到 $$\tilde{\mathcal{A}}$$ 的dg幺模范畴中进行证明.
-    - Keller《Deriving DG categories》第2.2小节，在 $$\mathsf{Mod}\text{-}\mathcal{A}$$ 上配备全体分次可裂短正合列构成的Quillen正合结构, 使之成为一个Frobenius范畴, 从而将 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 实现为其稳定三角范畴.
+    - Keller《Deriving DG categories》第2.2小节, 在 $$\mathsf{Mod}\text{-}\mathcal{A}$$ 上配备全体分次可裂短正合列构成的Quillen正合结构, 使之成为一个Frobenius范畴, 从而将 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 实现为其稳定三角范畴.
 - **[关键公式]**: $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(M[m],N[n])\cong \mathrm{H}^{n-m}\scHom_{\mathcal{A}}(M,N)$$. 见章璞《三角范畴与导出范畴》第2.7节.
 - 给定dg双模 $${}_{\mathcal{A}}M_{\mathcal{B}}$$.
   - 函子 $$M\otimes_\mathcal{B}-:\mathcal{B}\text{-}\mathsf{Mod}\text{-}\mathcal{C}\to\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{C}$$ 保持同伦关系、平移、映射锥, 因此给出了同伦范畴之间的三角函子 $$M\otimes_\mathcal{B}-:\mathbf{H}(\mathcal{B}\text{-}\mathsf{Mod}\text{-}\mathcal{C})\to\mathbf{H}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{C})$$;
@@ -46,7 +46,7 @@ math: true
 
 - dg $$\mathcal{A}$$-模 $$P$$ 称为 **[同伦投射模]**, 如果对任意零调dg模 $$N$$ 有 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(P,N)=0$$, 或等价地, 如果对任意零调dg模 $$N$$, 态射复形 $$\scHom_{\mathcal{A}}(P,N)$$ 是零调的.
   - 全体同伦投射模关于同伦等价、平移、映射锥、任意直和封闭, 因此构成同伦范畴 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 的一个局部化子范畴 $$\mathbf{H}(\mathsf{hProj}\text{-}\mathcal{A})$$.
-  - 设 $$P{\mathcal{A}}$$ 是同伦投射 $$\mathcal{A}$$-模, 双模 $${}_\mathcal{A}Q_\mathcal{B}$$ 是同伦投射 $$\mathcal{B}$$-模. 则 $$P\otimes_{\mathcal{A}}Q$$ 是同伦投射 $$\mathcal{B}$$-模. **[证明]** 利用伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P\otimes_{\mathcal{A}}Q,N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(P,\scHom_{\mathcal{B}}(Q,N))$$ 即可.
+  - 设 $$P_{\mathcal{A}}$$ 是同伦投射 $$\mathcal{A}$$-模, 双模 $${}_\mathcal{A}Q_\mathcal{B}$$ 是同伦投射 $$\mathcal{B}$$-模. 则 $$P\otimes_{\mathcal{A}}Q$$ 是同伦投射 $$\mathcal{B}$$-模. **[证明]** 利用伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P\otimes_{\mathcal{A}}Q,N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(P,\scHom_{\mathcal{B}}(Q,N))$$ 即可.
   - 例: 若 $$\mathcal{A}$$ 是普通代数 (无分次, 无微分), 则一个上有界投射 $$\mathcal{A}$$-模复形是一个同伦投射复形.
   - 例: 对任意对象 $$A\in\mathcal{A}$$ 和整数 $$k$$, 模 $$\widehat{A}[k]$$ 是同伦投射模, 因为 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(\widehat{A}[k],N)\cong \mathrm{H}^{-k}\scHom_{\mathcal{A}}(\widehat{A},N)\cong \mathrm{H}^{-k}N(A)=0$$.
   - 常用事实: 一个零调的同伦投射模 $$P$$ 是可缩的. 实际上, $$P$$ 的双重特性保证了 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})}(P,P)=0$$, 从而 $$\mathbf{1}_P$$ 是零伦的, 即 $$P$$ 是可缩的.
@@ -67,7 +67,7 @@ math: true
 
 **[引理]** 任何半自由模 $$P$$ 都是同伦投射的.
 
-**[证明]** 考察 $$P$$ 的满足定义中条件的一个过滤 $$\{F_pP\}$$. 引入符号: 对于 $$p<q$$, 记 $$\iota_{pq}:F_pP\to F_qP$$ 为包含映射, 取 $$\iota_{p,p+1}$$ 的一个收缩 $$s_{p+1,p}$$, 令 $$s_{qp}=s_{p+1,p}\circ\cdots\circ s_{q,q-1}$$. 回到引理的证明. 由归纳极限的定义和 (1), 我们有dg模链映射的短正合列 $$0\to\bigoplus F_pP\xrightarrow{\Phi}\bigoplus F_pP\to P\to0$$, 其中 $$\Phi=(\Phi_{pq})$$ 定义为 $$\Phi_{pp}=-\iota_{pp}$$, $$\Phi_{p+1,p}=\iota_{p,p+1}$$, 其他分量都为零, 第二个态射由包含映射 $$F_pP\to P$$ 组成. 实际上 $$\Phi$$ 还是分次可裂单的, 它的一个分次左逆为 $$\Psi=(\Psi_{pq})$$, 其中 $$\Psi_{pq}=s_{qp}$$ ($$p<q$$), 其他分量都为零. 因此我们有 $$\mathbf{H}(\mathsf{Mod}\text{-}\tilde{\mathcal{A}})$$ 中的好三角 $$\bigoplus F_pP\xrightarrow{\Phi}\bigoplus F_pP\to P\to\bigoplus F_pP[1]$$. 要证 $$P$$ 是同伦投射的, 利用同伦投射模构成 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 的局部化子范畴, 我们只需证明每个 $$F_pP$$ 都是同伦投射的. 为此, 利用任意可表模的平移 $$\widehat{A}[i]$$ 都是同伦投射的, 以及 (2)(3), 不难归纳证明 $$F_pP$$ 都是同伦投射的. **[证毕]**
+**[证明]** 考察 $$P$$ 的满足定义中条件的一个过滤 $$\{F_pP\}$$. 引入符号: 对于 $$p<q$$, 记 $$\iota_{pq}:F_pP\to F_qP$$ 为包含映射, 取 $$\iota_{p,p+1}$$ 的一个收缩 $$s_{p+1,p}$$, 令 $$s_{qp}=s_{p+1,p}\circ\cdots\circ s_{q,q-1}$$. 由归纳极限的定义和 (1), 我们有dg模链映射的短正合列 $$0\to\bigoplus F_pP\xrightarrow{\Phi}\bigoplus F_pP\to P\to0$$, 其中 $$\Phi=(\Phi_{pq})$$ 定义为 $$\Phi_{pp}=-\iota_{pp}$$, $$\Phi_{p+1,p}=\iota_{p,p+1}$$, 其他分量都为零, 第二个态射由包含映射 $$F_pP\to P$$ 组成. 实际上 $$\Phi$$ 还是分次可裂单的, 它的一个分次左逆为 $$\Psi=(\Psi_{pq})$$, 其中 $$\Psi_{pq}=s_{qp}$$ ($$p<q$$), 其他分量都为零. 因此我们有 $$\mathbf{H}(\mathsf{Mod}\text{-}\tilde{\mathcal{A}})$$ 中的好三角 $$\bigoplus F_pP\xrightarrow{\Phi}\bigoplus F_pP\to P\to\bigoplus F_pP[1]$$. 要证 $$P$$ 是同伦投射的, 利用同伦投射模构成 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$ 的局部化子范畴, 我们只需证明每个 $$F_pP$$ 都是同伦投射的. 为此, 利用任意可表模的平移 $$\widehat{A}[i]$$ 都是同伦投射的, 以及 (2)(3), 不难归纳证明 $$F_pP$$ 都是同伦投射的. **[证毕]**
 
 ### 同伦投射分解
 
@@ -122,7 +122,7 @@ $$
 
 ## 分解函子
 
-- 通过选定同伦投射分解, 可得函子 $$\mathbf{p}:\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{H}(\mathsf{hProj}\text{-}\mathcal{A})$$, 这里 $$\mathsf{hProj}\text{-}\mathcal{A}$$ 是全体右dg同伦投射模的加法范畴.
+- 通过选定同伦投射分解, 可得函子 $$\mathbf{p}:\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{H}(\mathsf{hProj}\text{-}\mathcal{A})$$, 这里 $$\mathsf{hProj}\text{-}\mathcal{A}$$ 是全体同伦投射右dg模的加法范畴.
   - 实际上, $$\mathbf{p}$$ 还是三角函子.
   - 实际上, $$\mathbf{p}$$ 还将拟同构映为同伦等价. 因为, 若 $$f:M\to N$$ 是右dg模的拟同构, 则
     
