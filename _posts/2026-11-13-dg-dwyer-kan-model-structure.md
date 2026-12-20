@@ -72,13 +72,13 @@ $$
 
 ## 消灭映射锥 {#contracting-mapping-cones}
 
-- 从一个dg范畴 $$\mathcal{A}$$ 和其中一个对象 $$x\in\mathcal{A}$$ 出发, 我们给出如下这个重要构造. 此构造是受到上述引理启发的, 它与 $$\sigma:\Bbbk\to\mathcal{K}$$ 的推出密切相关, 后续证明中将要用到.
-  - 向 $$\mathcal{A}$$ 添加一个新的对象 $$y$$ 和一个态射 $$f:x\to y$$, 使得 $$\vert f\vert =0$$, $$d(f)=0$$. 所得的dg范畴记为 $$\mathcal{A}_1$$.
-  - 在 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}_1$$ 中, 考虑全体可表模 $$\widehat{x'}$$ ($$x'\in\mathcal{A}_1$$) 连同映射锥 $$\Cone(\widehat f)$$ 构成的dg全子范畴 $$\mathcal{A}_2$$.
-  - 向 $$\mathcal{A}_2$$ 自由地添加 $$\Cone(\widehat f)$$ 的一个收缩同伦 $$c$$ (即 $$\vert c\vert =-1$$, $$d(c)=\id_{\Cone(\widehat f)}$$), 得到dg范畴 $$\mathcal{A}_3$$.
-  - 我们有典范的dg函子 $$\mathcal{A}_1\xrightarrow{\Upsilon}\mathcal{A}_2\to\mathcal{A}_3$$. 将这个复合函子的像对象构成的dg全子范畴记为 $$\mathcal{A}_4$$.
+从一个dg范畴 $$\mathcal{A}$$ 和其中一个对象 $$x\in\mathcal{A}$$ 出发, 我们给出如下这个重要构造. 此构造是受到上述引理启发的, 它与 $$\sigma:\Bbbk\to\mathcal{K}$$ 的推出密切相关, 后续证明中将要用到.
+- 向 $$\mathcal{A}$$ 添加一个新的对象 $$y$$ 和一个态射 $$f:x\to y$$, 使得 $$\vert f\vert =0$$, $$d(f)=0$$. 所得的dg范畴记为 $$\mathcal{A}_1$$.
+- 在 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}_1$$ 中, 考虑全体可表模 $$\widehat{x'}$$ ($$x'\in\mathcal{A}_1$$) 连同映射锥 $$\Cone(\widehat f)$$ 构成的dg全子范畴 $$\mathcal{A}_2$$.
+- 向 $$\mathcal{A}_2$$ 自由地添加 $$\Cone(\widehat f)$$ 的一个收缩同伦 $$c$$ (即 $$\vert c\vert =-1$$, $$d(c)=\id_{\Cone(\widehat f)}$$), 得到dg范畴 $$\mathcal{A}_3$$.
+- 我们有典范的dg函子 $$\mathcal{A}_1\xrightarrow{\Upsilon}\mathcal{A}_2\to\mathcal{A}_3$$. 将这个复合函子的像对象构成的dg全子范畴记为 $$\mathcal{A}_4$$.
 
-  总体来说, 就是新建一个映射锥并杀掉它.
+总体来说, 就是新建一个映射锥并杀掉它.
 
 **[引理]** 考虑推出图
 
