@@ -48,7 +48,7 @@ math: true
     $$
     \xymatrix{
     	\mathcal{A}\ar[d]_Q\ar[rd]^F\\
-    	\mathcal{A}/\mathcal{B}\ar@{-->}[r] & \mathcal{C}.
+    	\mathcal{A}/\mathcal{B}\ar@{-->}[r]^{\tilde F} & \mathcal{C}.
     }
     $$
 
@@ -156,10 +156,60 @@ $$
 ## 一般情形
 
 - 设 $$\mathcal{A}$$ 是一个一般的dg范畴 (从而不一定是同伦平坦的), $$\mathcal{B}$$ 是 $$\mathcal{A}$$ 的dg全子范畴. 我们按如下方式构造一个dg范畴 $$\mathcal{A}/\mathcal{B}$$:
-  - 取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$p:\tilde{\mathcal{A}}\rightarrow\mathcal{A}$$, 则我们有三角等价 $$p^{\mathrm{tr}}:\tilde{\mathcal{A}}^{\mathrm{tr}}\rightarrow\mathcal{A}^{\mathrm{tr}}$$;
+  - 任取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$p:\tilde{\mathcal{A}}\rightarrow\mathcal{A}$$, 则我们有三角等价 $$p^{\mathrm{tr}}:\tilde{\mathcal{A}}^{\mathrm{tr}}\rightarrow\mathcal{A}^{\mathrm{tr}}$$;
   - 记 $$\tilde{\mathcal{B}}$$ 为 $$\tilde{\mathcal{A}}$$ 的一个dg全子范畴, 其对象是 $$\{B\in\tilde{\mathcal{A}}\mid\exists B'\in\mathcal{B}$$ 使得在 $$\mathrm{H}^0\mathcal{A}$$ 中 $$p(B)\cong B'\}$$. 则我们有三角等价 $$\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}$$;
   - 作同伦平坦情形的dg商范畴 $$\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$. 我们称之为 $$\mathcal{A}$$ 关于 $$\mathcal{B}$$ 的 **[dg商范畴]**, 仍记为 $$\mathcal{A}/\mathcal{B}$$. 我们称 $$\mathsf{Hqe}$$ 中的态射 $$Q:\mathcal{A}\xleftarrow{p}\tilde{\mathcal{A}}\xrightarrow{\pi}\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$ 为 **[dg商函子]**. 此时我们仍有三角等价 $$\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}\xleftarrow{\sim}\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}(\tilde{\mathcal{A}}/\tilde{\mathcal{B}})^{\mathrm{tr}}\xlongequal{\text{def}}(\mathcal{A}/\mathcal{B})^{\mathrm{tr}}$$.
 
 **[命题]** 按上述方式构造的dg商范畴 $$Q:\mathcal{A}\to\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$, 满足[定义](#dg商范畴)中的泛性质.
 
-**[证明]** 
+**[证明]** 我们考虑三个由特殊到一般的情形.
+
+- 我们先假设 $\mathcal{A}$ 是余纤维的; 特别地, $\mathcal{A}$ 是同伦平坦的. 我们需要证明: 对 $\mathsf{Hqe}$ 中的任意态射 $F:\mathcal{A}\to\mathcal{C}$, 若 $F$ 零化 $\mathcal{B}$, 则存在唯一的态射 $G:\mathcal{A}/\mathcal{B}\to\mathcal{C}$ 使得 $F=\bar F\circ Q$. 证明分为两步.
+  - **<u>第一步:</u>** $\bar F$ 的存在性. 注意到此时 $\mathcal{A}$ 是余纤维对象, $\mathcal{C}$ 是纤维对象, 所以我们不妨设 $F$ 是一个dg函子. 此时对任意 $U\in\mathcal{B}$, 像对象 $FU$ 在 $\mathrm{H}^0\mathcal{C}$ 中是零对象, 即存在 $h_U\in\mathcal{C}(FU,FU)^{-1}$ 使得 $d(h_U)=\id_{FU}$. 由 $\mathcal{A}/\mathcal{B}$ 的构造, 我们可以定义一个dg函子 $G:\mathcal{A}/\mathcal{B}\to\mathcal{C}$, 它在 $\mathcal{A}$ 的对象和态射上的定义方式与 $F$ 一样, 且将 $\varepsilon_U$ 映为 $h_U$. 函子 $G$ 是良定义的, 且显然满足 $F=G\circ Q$.
+  - **<u>第二步:</u>** $\bar F$ 的唯一性. 因为 $\mathcal{A}/\mathcal{B}$ 是向 $\mathcal{A}$ 自由添加态射得到的, 所以 $\pi:\mathcal{A}\to\mathcal{A}/\mathcal{B}$ 是余纤维化, 从而此时 $\mathcal{A}/\mathcal{B}$ 也是余纤维对象. 假设存在 $\mathsf{Hqe}$ 中的两个态射 $G_1,G_2:\mathcal{A}/\mathcal{B}\to\mathcal{C}$ 使得 $F=G_1\circ Q=G_2\circ Q$. 不妨设 $G_1,G_2$ 就是两个dg函子, 则我们的目标是证明 $G_1$ 与 $G_2$ 同伦. 我们已知在 $\mathsf{dgCat}_\Bbbk$ 中 $G_1\circ Q$ 和 $G_2\circ Q$ 是同伦的, 从而对于 $\mathcal{C}$ 的任意路对象 $\mathcal{C}\xrightarrow[\sim]{s}P\mathcal{C}\xrightarrow{(q_1,q_2)}\mathcal{C}\times\mathcal{C}$ 均存在一个右同伦 $H:\mathcal{A}\to P\mathcal{C}$ 使得 $q_1\circ H=G_1\circ Q$, $q_2\circ H=G_2\circ Q$. 考虑下图
+    $$
+    \xymatrix{
+    	\mathcal{A}\ar[r]^H\ar[d]_\pi & P\mathcal{C}\ar[d]^{(q_1,q_2)}\\
+    	\mathcal{A}/\mathcal{B}\ar[r]_{(G_1,G_2)}\ar@{-->}[ru]^{H'} & \mathcal{C}\times\mathcal{C}.
+    }
+    $$
+    
+    我们希望找到上图中的一个提升 $H'$, 这样就能得出 $G_1\sim_rG_2$. 但我们只知道 $\pi$ 是余纤维化, $(q_1,q_2)$ 是纤维化, 并不知道其中哪一个是弱等价 (只知道 $q_1,q_2$ 分别是弱等价), 因此不能直接用模型范畴的提升公理得到 $H'$. 我们将采用另一种方法.
+    
+    对任意 $U\in\mathcal{B}$, 态射 $(q_1,q_2)$ 诱导了一个dg代数同态
+    
+    $$
+    q_U:\op{End}_{P\mathcal{C}}(H(U))\to\op{End}_{\mathcal C}(G_1(U))\times\op{End}_{\mathcal C}(G_2(U)).
+    $$
+    
+    我们将证明 $q_U$ 是满的拟同构.
+    
+    - **<u>满:</u>** 这是因为Dwyer--Kan纤维化是全函子, 在态射复形上是满射.
+    - **<u>拟同构:</u>** 由 $U\in\mathcal{B}$ 可知 $G_1(U),G_2(U)$ 都是可缩对象, 从而 $\op{End}_{\mathcal C}(G_1(U))\times\op{End}_{\mathcal C}(G_2(U))$ 是可缩的. 因为 $q_1$ 是拟等价, 所以我们有拟同构 $q_1:\op{End}_{P\mathcal{C}}(H(U))\to\op{End}_{\mathcal C}(G_1(U))$, 因此 $\op{End}_{P\mathcal{C}}(H(U))$ 也是可缩的. 因此 $q_U$ 是拟同构.
+    
+    由此可知, 存在一个收缩同伦 $c_U\in\op{End}_{P\mathcal{C}}(H(U))$ 使得 $q_U(c_U)=(q_1(c_U),q_2(c_U))=(G_1(\varepsilon_U),G_2(\varepsilon_U))$.于是我们可以定义函子 $H':\mathcal{A}/\mathcal{B}\to P\mathcal{C}$, 使得它在 $\mathcal{A}$ 的对象和态射上的定义和 $H$ 一样, 且对任意 $U\in\mathcal{B}$ 有 $\varepsilon_U\mapsto c_U$. 由构造不难验证 $H'$ 是一个满足要求的提升. 结论得证.
+  
+- 接下来我们考虑 $\mathcal{A}$ 是同伦平坦的情形. 取 $\mathcal{A}$ 的一个余纤维替换 $q:\mathcal{A}'\to\mathcal{A}$, 其中 $q$ 是一个平凡纤维化. 特别地, $q$ 是拟等价, 且在对象集上是满的. 我们令 $\mathcal{B}'$ 是由 $q^{-1}(\mathcal{B})$ 中的对象构成的 $\mathcal{A}'$ 的全子范畴, 不难验证 $q|_{\mathcal{B}'}:\mathcal{B}'\to\mathcal{B}$ 是一个拟等价. 由dg商的构造, 我们有dg函子的交换图表
+
+  $$
+  \xymatrix{
+  	\mathcal{A}'\ar[r]^-{\pi'}\ar[d]_q & \mathcal{A}'/\mathcal{B}'\ar[d]^{\bar q}\\
+  	\mathcal{A}\ar[r]^-\pi & \mathcal{A}/\mathcal{B},
+  }
+  $$
+  
+  其中 $\bar q$ 将 $\varepsilon_U$ ($U\in\mathcal{B}$) 映为 $\varepsilon_{q(U)}$. 
+  
+  **断言:** $\bar q$ 是拟等价. 实际上, 由上图, 我们得到三角函子的交换图表
+  
+  $$
+  \xymatrix{
+	(\mathcal{A}')^{\mathrm{tr}}\ar[r]^-{(\pi')^{\mathrm{tr}}}\ar[d]_{q^{\mathrm{tr}}} & (\mathcal{A}'/\mathcal{B}')^{\mathrm{tr}}\ar[d]^{\bar q^{\mathrm{tr}}}\\
+	\mathcal{A}^{\mathrm{tr}}\ar[r]^-{\pi^{\mathrm{tr}}} & (\mathcal{A}/\mathcal{B})^{\mathrm{tr}},
+  }
+  $$
+  
+  其中, 由Drinfeld定理可知, 两个水平箭头上的函子都是三角等价. 因为 $q$ 是拟等价, 所以 $q^{\mathrm{tr}}$ 也是三角等价, 因此 $\bar q^{\mathrm{tr}}$ 也是三角等价, 由此我们推出了 $\bar q$ 是拟全忠实的. 很明显 $\bar q$ 在对象集上是满的, 所以 $\bar q$ 是拟等价.
+  
+  因此在 $\mathsf{Hqe}$ 中我们有 $\pi=\bar q^{-1}\circ\pi'\circ q$, 其中 $\bar q$ 和 $q$ 在这里都是可逆的. 于是 $\pi'$ 的泛性质通过两个同构传递给了 $\pi$.
+  - 最后, 我们考虑一般情形. 设 $\mathcal{A}$ 是一个任意的dg范畴. 考虑 $\mathcal{A}$ 的任意一个同伦平坦分解 $p:\tilde{\mathcal{A}}\to\mathcal{A}$, 并按照构造中的方式, 定义 $\tilde{\mathcal{A}}$ 的一个dg全子范畴 $\tilde{\mathcal{B}}$. 此时dg商函子为右分式 $Q:\mathcal{A}\xleftarrow{p}\tilde{\mathcal{A}}\xrightarrow{\pi}\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$. 对任意dg范畴 $\mathcal{C}$ 和任意dg函子 $F:\mathcal{A}\to\mathcal{C}$, 假设 $F$ 零化 $\mathcal{B}$, 则 $F\circ p$ 零化 $\tilde{\mathcal{B}}$, 从而由上一种情形可知, 在 $\mathsf{Hqe}$ 中存在唯一的态射 $\bar F:\tilde{\mathcal{A}}/\tilde{\mathcal{B}}\to\mathcal{C}$ 使得 $F\circ p=\bar F\circ\pi$. 从而在 $\mathsf{Hqe}$ 中我们有 $F=\bar F\circ\pi\circ p^{-1}=\bar F\circ Q$. **[证毕]**
