@@ -105,21 +105,21 @@ math: true
   - $$(M\otimes_\mathcal{B}-,\scHom_{\mathcal{A}}(M,-)):\mathcal{B}\text{-}\mathsf{Mod}_{\mathrm{gr}}\text{-}\mathcal{C}\to\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{gr}}\text{-}\mathcal{C}$$;
   - $$(-\otimes_\mathcal{A}M,\scHom_{\mathcal{B}}(M,-)):\mathcal{C}\text{-}\mathsf{Mod}_{\mathrm{gr}}\text{-}\mathcal{A}\to\mathcal{C}\text{-}\mathsf{Mod}_{\mathrm{gr}}\text{-}\mathcal{B}$$.
 
-  取 $$0$$-次分支, 我们得到两个伴随对:
+  取态射空间的 $$0$$-次分支, 我们得到两个伴随对:
   - $$(M\otimes_\mathcal{B}-,\scHom_{\mathcal{A}}(M,-)):\mathcal{B}\text{-}\mathsf{Mod}\text{-}\mathcal{C}\to\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{C}$$;
   - $$(-\otimes_\mathcal{A}M,\scHom_{\mathcal{B}}(M,-)):\mathcal{C}\text{-}\mathsf{Mod}\text{-}\mathcal{A}\to\mathcal{C}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$.
 
 # dg范畴
 
 - 一个 **[dg范畴]** 是一个 $$\Bbbk$$-线性范畴 $$\mathcal{A}$$, 使得
-  - $$\mathcal{A}$$ 是分次范畴, 即 $$\mathcal{A}$$ 的每个态射空间都是分次 $$\Bbbk$$-模, 且复合是分次双线性的;
-  - 每个态射空间 $$\mathcal{A}(A,B)$$ 上都有一个 **[微分]** $$d$$, 使得 $$\vert d\vert =1$$ 且 $$d^2=0$$, 即 $$\mathcal{A}(A,B)$$ 是复形;
-  - $$d$$ 关于 $$\circ$$ 满足 **[Leibniz法则]**: $$d(g\circ f)=d(g)\circ f+(-1)^{\vert g\vert}g\circ d(f)$$, 对任意 $$f:A\to B, g:B\to C$$ 成立.
-- 一个dg范畴 $$\mathcal{A}$$ 能给出如下四个新的范畴. 这些范畴的对象类都和 $$\mathcal{A}$$ 一样, 但态射各有不同:
-  - 一个分次 $$\Bbbk$$-范畴 $$\mathrm{Z}^\bullet\mathcal{A}$$, 态射是 $$(\mathrm{Z}^\bullet\mathcal{A})(A,B)=\mathrm{Z}^\bullet\mathcal{A}(A,B)$$.
-  - 一个 $$\Bbbk$$-范畴 $$\mathrm{Z}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[复形范畴]**, 态射是 $$(\mathrm{Z}^0\mathcal{A})(A,B)=\mathrm{Z}^0\mathcal{A}(A,B)$$.
-  - 一个分次 $$\Bbbk$$-范畴 $$\mathrm{H}^\bullet\mathcal{A}$$, 态射是 $$(\mathrm{H}^\bullet\mathcal{A})(A,B)=\mathrm{H}^\bullet\mathcal{A}(A,B)$$.
-  - 一个 $$\Bbbk$$-范畴 $$\mathrm{H}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[同伦范畴]**, 态射是 $$(\mathrm{H}^0\mathcal{A})(A,B)=\mathrm{H}^0\mathcal{A}(A,B)$$.
+  - $$\mathcal{A}$$ 是分次范畴, 即 $$\mathcal{A}$$ 的每个态射空间都是 $$\mathbb{Z}$$-分次 $$\Bbbk$$-模, 且复合是分次双线性的;
+  - 每个态射空间 $$\mathcal{A}(A,B)$$ 上都带有一个 **[微分]** $$d$$, 使得 $$\vert d\vert =1$$ 且 $$d^2=0$$, 即 $$\mathcal{A}(A,B)$$ 是复形;
+  - $$d$$ 关于复合 $$\circ$$ 满足 **[Leibniz法则]**: $$d(g\circ f)=d(g)\circ f+(-1)^{\vert g\vert}g\circ d(f)$$, 其中 $$f:A\to B, g:B\to C$$.
+- 从一个dg范畴 $$\mathcal{A}$$ 出发, 我们定义如下四个新的范畴:
+  - 分次 $$\Bbbk$$-范畴 $$\mathrm{Z}^\bullet\mathcal{A}$$, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{Z}^\bullet\mathcal{A})(A,B)=\mathrm{Z}^\bullet\mathcal{A}(A,B)$$.
+  - $$\Bbbk$$-范畴 $$\mathrm{Z}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[复形范畴]**, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{Z}^0\mathcal{A})(A,B)=\mathrm{Z}^0\mathcal{A}(A,B)$$.
+  - 分次 $$\Bbbk$$-范畴 $$\mathrm{H}^\bullet\mathcal{A}$$, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{H}^\bullet\mathcal{A})(A,B)=\mathrm{H}^\bullet\mathcal{A}(A,B)$$.
+  - $$\Bbbk$$-范畴 $$\mathrm{H}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[同伦范畴]**, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{H}^0\mathcal{A})(A,B)=\mathrm{H}^0\mathcal{A}(A,B)$$.
 - 一个 **[dg函子]** $$F:\mathcal{A}\to\mathcal{B}$$ 是一个 $$\Bbbk$$-线性函子, 使得 $$F(A,B):\mathcal{A}(A,B)\to\mathcal{B}(FA,FB)$$ 都是链映射 $$\forall A,B\in\mathcal{A}$$. 任意dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 均诱导了下列函子: $$\mathrm{Z}^\bullet F,\mathrm{Z}^0F,\mathrm{H}^\bullet F,\mathrm{H}^0F$$.
   - $$F$$ 是 **[dg本质满的]**, 如果 $$\mathrm{Z}^0F:\mathrm{Z}^0\mathcal{A}\to \mathrm{Z}^0\mathcal{B}$$ 是本质满的.
   - $$F$$ 是 **[dg等价]**, 如果 $$F$$ 是全忠实且dg本质满的.
