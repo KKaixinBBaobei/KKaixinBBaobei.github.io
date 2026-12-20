@@ -152,12 +152,15 @@ $$
 =(\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}})(U_m,Y[i])=0,
 $$
 
-因此由[引理](#Drinfeld定理中要用的引理)可知 $$\colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i(\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes F_{X,U_1,\cdots,U_m})=0$$. (别忘了滤过余极限是正合函子.) **[证毕]**
+因此由[引理](#Drinfeld定理中要用的引理)可知 $$\colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i(\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes F_{X,U_1,\cdots,U_m})=0$$. **[证毕]**
 
 ## 一般情形
 
 - 设 $$\mathcal{A}$$ 是一个一般的dg范畴 (从而不一定是同伦平坦的), $$\mathcal{B}$$ 是 $$\mathcal{A}$$ 的dg全子范畴. 我们按如下方式构造一个dg范畴 $$\mathcal{A}/\mathcal{B}$$:
   - 取 $$\mathcal{A}$$ 的一个同伦平坦分解 $$p:\tilde{\mathcal{A}}\rightarrow\mathcal{A}$$, 则我们有三角等价 $$p^{\mathrm{tr}}:\tilde{\mathcal{A}}^{\mathrm{tr}}\rightarrow\mathcal{A}^{\mathrm{tr}}$$;
   - 记 $$\tilde{\mathcal{B}}$$ 为 $$\tilde{\mathcal{A}}$$ 的一个dg全子范畴, 其对象是 $$\{B\in\tilde{\mathcal{A}}\mid\exists B'\in\mathcal{B}$$ 使得在 $$\mathrm{H}^0\mathcal{A}$$ 中 $$p(B)\cong B'\}$$. 则我们有三角等价 $$\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}$$;
-  - 作同伦平坦情形的dg商范畴 $$\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$. 我们称之为 $$\mathcal{A}$$ 关于 $$\mathcal{B}$$ 的 **[dg商范畴]**, 仍记为 $$\mathcal{A}/\mathcal{B}$$. 此时我们仍有三角等价 $$\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}\xleftarrow{\sim}\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}(\tilde{\mathcal{A}}/\tilde{\mathcal{B}})^{\mathrm{tr}}\xlongequal{\text{def}}(\mathcal{A}/\mathcal{B})^{\mathrm{tr}}$$.
+  - 作同伦平坦情形的dg商范畴 $$\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$. 我们称之为 $$\mathcal{A}$$ 关于 $$\mathcal{B}$$ 的 **[dg商范畴]**, 仍记为 $$\mathcal{A}/\mathcal{B}$$. 我们称 $$\mathsf{Hqe}$$ 中的态射 $$Q:\mathcal{A}\xleftarrow{p}\tilde{\mathcal{A}}\xrightarrow{\pi}\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$ 为 **[dg商函子]**. 此时我们仍有三角等价 $$\mathcal{A}^{\mathrm{tr}}/\mathcal{B}^{\mathrm{tr}}\xleftarrow{\sim}\tilde{\mathcal{A}}^{\mathrm{tr}}/\tilde{\mathcal{B}}^{\mathrm{tr}}\xrightarrow{\sim}(\tilde{\mathcal{A}}/\tilde{\mathcal{B}})^{\mathrm{tr}}\xlongequal{\text{def}}(\mathcal{A}/\mathcal{B})^{\mathrm{tr}}$$.
 
+**[命题]** 按上述方式构造的dg商范畴 $$Q:\mathcal{A}\to\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$, 满足[定义](#dg商范畴)中的泛性质.
+
+**[证明]** 
