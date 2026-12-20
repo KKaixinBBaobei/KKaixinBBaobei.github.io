@@ -9,12 +9,10 @@ math: true
 
 # 导出范畴 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$
 
-- 右dg模范畴 $$\mathsf{Mod}\text{-}\mathcal{A}$$ 的 **[导出范畴]** $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 定义为Verdier商范畴 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})[\text{q.is.}^{-1}]$$. 将典范商函子记为 $$\mathrm{can}:\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$.
+- 右dg模范畴 $$\mathsf{Mod}\text{-}\mathcal{A}$$ 的 **[导出范畴]** $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 定义为Verdier商范畴 $$\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})[\text{q.is.}^{-1}]$$, 其中 $$\text{q.is.}$$ 是全体拟同构构成的态射类. 我们将典范商函子记为 $$\mathrm{can}:\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$.
   - 根据Gabriel--Zisman局部化理论, $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中态射具有一个之字形的代表元. 但众所周知态射乘性系 $$\text{q.is.}$$ 容许左分式演算和右分式演算, 所以 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中态射有如下代表元:
-    - 右屋顶: $$M\xleftarrow[\sim]{s}P\xrightarrow{f}N$$;
-    - 左屋顶: $$M\xrightarrow{f}I\xleftarrow[\sim]{s}N$$.
-  
-    并且上面的 $$P$$ 能取成同伦投射模, $$I$$ 能取成同伦内射模. 
+    - 右屋顶: $$M\xleftarrow[\sim]{s}P\xrightarrow{f}N$$, 其中 $$P$$ 是同伦投射模;
+    - 左屋顶: $$M\xrightarrow{f}I\xleftarrow[\sim]{s}N$$, 其中 $$I$$ 是同伦内射模.
 - 我们有函子:
   - 同伦投射分解 $$\mathbf{p}:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{A})$$, 本质像为同伦投射模构成的全子范畴.
     - 实际上 $$\mathbf{p}$$ 诱导了三角等价 $$\mathbf{p}:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{H}(\mathsf{hProj}\text{-}\mathcal{A})$$;
