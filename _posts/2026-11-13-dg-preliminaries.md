@@ -9,7 +9,7 @@ math: true
 
 - 一个 **[分次范畴]** 是一个 $$\Bbbk$$-线性范畴 $$\mathcal{A}$$, 使得
   - 每个态射空间 $$\mathcal{A}(A,B)$$ 都是 $$\mathbb{Z}$$-分次 $$\Bbbk$$-模,
-  - 复合 $$\circ:\mathcal{A}(B,C)\otimes\mathcal{A}(A,B)\to\mathcal{A}(A,C), g\otimes f\mapsto g\circ f$$ 是 $$\mathrm{Z}$$-分次 $$\Bbbk$$-线性的.
+  - 复合 $$\circ:\mathcal{A}(B,C)\otimes\mathcal{A}(A,B)\to\mathcal{A}(A,C), g\otimes f\mapsto g\circ f$$ 是 $$\mathbb{Z}$$-分次 $$\Bbbk$$-线性的.
 - 一个 **[分次函子]** $$F:\mathcal{A}\to\mathcal{B}$$ 是一个 $$\Bbbk$$-线性函子, 使得 $$F(A,B):\mathcal{A}(A,B)\to\mathcal{B}(FA,FB)$$ 都是 $$0$$-次映射, $$\forall A,B\in\mathcal{A}$$.
 - 一个 **[$$p$$-次自然变换]** $$\gamma:F\to G$$ 是 $$\mathcal{B}$$ 中的一族 $$p$$-次态射 $$\gamma_A:FA\to GA$$, 使得对 $$\mathcal{A}$$ 中的任意态射 $$f:A\to B$$, 均有 $$G(f)\circ\gamma_A=(-1)^{\vert\gamma\vert\vert f\vert}\gamma_B\circ F(f)$$.
 - 例: 分次 $$\Bbbk$$-模范畴 $$\mathcal{G}_{\mathrm{gr}}(\Bbbk)$$ 是一个分次范畴, 其中
