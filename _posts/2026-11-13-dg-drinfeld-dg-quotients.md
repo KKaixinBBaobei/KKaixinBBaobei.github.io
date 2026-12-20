@@ -100,7 +100,7 @@ $$
 **<u>第二步:</u>** 写出 $$\Phi_{X,Y[i]}$$ 的一个具体表达式.
 
 - 对于左端, 定义一个指标范畴 $$Q_Y$$, 其中
-  - 对象: $$\mathcal{A}^{\mathrm{tr}}$$ 中的态射 $$f:Y\to Z$$, 使得 $$\Cone(f)\in\mathcal{B}^{\mathrm{tr}}$$;
+  - 对象: $$\mathcal{A}^{\mathrm{tr}}$$ 中的态射 $$f:Y\to Z$$, 使得 $$\Cone(f)$$ 同构于 $$\mathcal{B}^{\mathrm{tr}}$$ 中某个对象;
   - 态射: $$u:Z\to Z'$$ 使得显然的三角形图表交换.
   
   则这是一个滤过范畴, 且由Verdier商范畴的构造和分式演算的性质可得
