@@ -137,7 +137,7 @@ $$
 \bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes\underbrace{S^1\otimes\mathcal{A}^{\mathrm{pretr}}(U_{m-1},U_m)\otimes S^1\otimes\cdots\otimes S^1\otimes\mathcal{A}^{\mathrm{pretr}}(X,U_1)}_{F_{X,U_1,\cdots,U_m}}.
 $$
 
-上述过滤也诱导了 $$\op{Coker}\alpha_Z$$ 的一个穷竭过滤, 使得第 $$0$$-次过滤为 $$0$$, 第 $m\geq1$ 次子商如上. 显然每个 $$\alpha_Z$$ 都是保持滤过的链映射, 所以我们只需证明: 当 $$m\geq1$$ 时, 
+上述过滤也诱导了 $$\op{Coker}\alpha_Z$$ 的一个穷竭过滤, 使得第 $$0$$-次过滤为 $$0$$, 第 $m\geq1$ 次子商如上. 所以, 借助五引理和正向极限的正合性, 我们只需证明: 当 $$m\geq1$$ 时, 对任意 $$i\in\mathbb{Z}$$ 有
 
 $$
 \colim\limits_{(Y\to Z)\in Q_Y}\mathrm{H}^i\left(\bigoplus_{U_1,\cdots,U_m\in\mathcal{B}}\mathcal{A}^{\mathrm{pretr}}(U_m,Z)\otimes F_{X,U_1,\cdots,U_m}\right)\cong0.
