@@ -116,23 +116,23 @@ math: true
   - 每个态射空间 $$\mathcal{A}(A,B)$$ 上都带有一个 **[微分]** $$d$$, 使得 $$\vert d\vert =1$$ 且 $$d^2=0$$, 即 $$\mathcal{A}(A,B)$$ 是复形;
   - $$d$$ 关于复合 $$\circ$$ 满足 **[Leibniz法则]**: $$d(g\circ f)=d(g)\circ f+(-1)^{\vert g\vert}g\circ d(f)$$, 其中 $$f:A\to B, g:B\to C$$.
 - 从一个dg范畴 $$\mathcal{A}$$ 出发, 我们定义如下四个新的范畴:
-  - 分次 $$\Bbbk$$-范畴 $$\mathrm{Z}^\bullet\mathcal{A}$$, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{Z}^\bullet\mathcal{A})(A,B)=\mathrm{Z}^\bullet\mathcal{A}(A,B)$$.
-  - $$\Bbbk$$-范畴 $$\mathrm{Z}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[复形范畴]**, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{Z}^0\mathcal{A})(A,B)=\mathrm{Z}^0\mathcal{A}(A,B)$$.
-  - 分次 $$\Bbbk$$-范畴 $$\mathrm{H}^\bullet\mathcal{A}$$, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{H}^\bullet\mathcal{A})(A,B)=\mathrm{H}^\bullet\mathcal{A}(A,B)$$.
-  - $$\Bbbk$$-范畴 $$\mathrm{H}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[同伦范畴]**, 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{H}^0\mathcal{A})(A,B)=\mathrm{H}^0\mathcal{A}(A,B)$$.
+  - 分次 $$\Bbbk$$-范畴 $$\mathrm{Z}^\bullet\mathcal{A}$$: 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{Z}^\bullet\mathcal{A})(A,B)=\mathrm{Z}^\bullet\mathcal{A}(A,B)$$.
+  - $$\Bbbk$$-范畴 $$\mathrm{Z}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[复形范畴]**: 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{Z}^0\mathcal{A})(A,B)=\mathrm{Z}^0\mathcal{A}(A,B)$$.
+  - 分次 $$\Bbbk$$-范畴 $$\mathrm{H}^\bullet\mathcal{A}$$: 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{H}^\bullet\mathcal{A})(A,B)=\mathrm{H}^\bullet\mathcal{A}(A,B)$$.
+  - $$\Bbbk$$-范畴 $$\mathrm{H}^0\mathcal{A}$$, 称为 $$\mathcal{A}$$ 的 **[同伦范畴]**: 对象类和 $$\mathcal{A}$$ 一样, 态射是 $$(\mathrm{H}^0\mathcal{A})(A,B)=\mathrm{H}^0\mathcal{A}(A,B)$$.
 - 一个 **[dg函子]** $$F:\mathcal{A}\to\mathcal{B}$$ 是一个 $$\Bbbk$$-线性函子, 使得 $$F(A,B):\mathcal{A}(A,B)\to\mathcal{B}(FA,FB)$$ 都是链映射 $$\forall A,B\in\mathcal{A}$$. 任意dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 均诱导了下列函子: $$\mathrm{Z}^\bullet F,\mathrm{Z}^0F,\mathrm{H}^\bullet F,\mathrm{H}^0F$$.
   - $$F$$ 是 **[dg本质满的]**, 如果 $$\mathrm{Z}^0F:\mathrm{Z}^0\mathcal{A}\to \mathrm{Z}^0\mathcal{B}$$ 是本质满的.
   - $$F$$ 是 **[dg等价]**, 如果 $$F$$ 是全忠实且dg本质满的.
   - $$F$$ 是 **[拟全忠实的]**, 如果 $$\mathrm{H}^\bullet F:\mathrm{H}^\bullet\mathcal{A}\to \mathrm{H}^\bullet\mathcal{B}$$ 是全忠实的.
   - $$F$$ 是 **[拟等价]**, 如果 $$F$$ 是拟全忠实的, 且 $$\mathrm{H}^0F:\mathrm{H}^0\mathcal{A}\to \mathrm{H}^0\mathcal{B}$$ 是本质满的.
 - 一个 **[dg自然变换]** $$\gamma:F\to G:\mathcal{A}\to\mathcal{B}$$ 是一族 $$0$$-次闭态射 $$\gamma_A\in\mathrm{Z}^0\mathcal{B}(FA,GA)$$, 满足对 $$\mathcal{A}$$ 中的任意态射 $$f:A\to B$$ 均有 $$G(f)\circ\gamma_A=\gamma_B\circ F(f)$$.
-- 例: $$\Bbbk$$-模复形的范畴 $$\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$ 是一个dg范畴, 其中
+- 例: **[dg $$\Bbbk$$-模的dg范畴]** $$\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$ 是一个dg范畴, 其中
   - 对象: $$\Bbbk$$-模复形, 亦可称为dg $$\Bbbk$$-模;
   - 态射: 分次 $$\Bbbk$$-模同态;
   - 微分: 对于分次同态 $$f:A\to B$$, 规定 $$d(f)=d_B\circ f-(-1)^{\vert f\vert}f\circ d_A$$.
   - 复合: 通常意义下的的复合.
   
-  令 $$\mathcal{C}(\Bbbk)=\mathrm{Z}^0\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$, 它是全体dg $$\Bbbk$$-模的Abel范畴.
+  令 $$\mathcal{C}(\Bbbk)=\mathrm{Z}^0\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$, 我们称之为 **[dg $$\Bbbk$$-模范畴]**, 它是一个Abel范畴.
 - dg范畴 $$\mathcal{A}$$ 的 **[反范畴]** $$\mathcal{A}^{\mathrm{op}}$$ 是如下的dg范畴:
   - 对象、态射、复合: 与分次范畴情形的定义一样.
   - 微分: $$\mathcal{A}^{\mathrm{op}}(A,B)$$ 上的微分就是 $$\mathcal{A}(B,A)$$ 上的微分;
@@ -147,7 +147,7 @@ math: true
   - 微分: 对于 $$\gamma:F\to G$$, 规定 $$d(\gamma)_A=d_{\mathcal{B}}(\gamma_A)$$ (可见 $$\mathrm{Z}^0\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})$$ 中的态射, 就是dg自然变换);
   - 复合: 自然变换的通常复合.
 - 记 $$\mathsf{dgCat}_\Bbbk$$ 为全体小dg $$\Bbbk$$-范畴和dg函子构成的范畴. 它是一个对称闭幺半范畴:
-  - 张量积函子, 由dg范畴的张量积构造给出;
+  - 张量积函子, 由dg范畴的张量积构造给出, 且不难验证有自然的范畴同构 $$\mathcal{A\otimes B}\cong\mathcal{B\otimes A}$$;
   - 单位对象为 $$\Bbbk$$, 它被视为只有一个对象, 且唯一的态射集是 $$\Bbbk$$ (聚集在 $$0$$-次) 的dg范畴.
   - 对于dg范畴 $$\mathcal{A}$$, 张量积函子 $$\mathcal{A}\otimes-$$ 和  $$-\otimes\mathcal{A}$$ 的右伴随是内部Hom函子 $$\op{Fun}_{\mathrm{dg}}(\mathcal{A},-)$$.
 
