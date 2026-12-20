@@ -39,7 +39,7 @@ math: true
 # dg商范畴
 
 - 设 $$\mathcal{A},\mathcal{C}$$ 是dg范畴, $$F:\mathcal{A}\to\mathcal{C}$$ 是 $$\mathsf{Hqe}$$ 中的态射 ($$\mathsf{Hqe}$$ 的定义见[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})一节).
-  - 一般来说, $$F$$ 在 $$\mathsf{dgCat}_\Bbbk$$ 中的代表元是一个之字形图表, 所以 $$\mathrm{H}^0F$$ 也是. 为了弥补这一点, 我们考虑范畴 $$\mathsf{Cat}^\cong_\Bbbk$$, 其对象与 $$\mathsf{Cat}_\Bbbk$$ 一样, 是全体小 $$\Bbbk$$-线性范畴, 但态射是 $$\Bbbk$$-线性函子的自然同构类. 则等价函子在该范畴中严格可逆, 拟逆是其逆的一个代表元. 根据Dwyer--Kan模型结构的定义, 我们知道 $$\mathrm{H}^0:\mathsf{dgCat}_\Bbbk\to\mathsf{Cat}_\Bbbk$$ 将拟等价映为等价函子, 所以它唯一诱导了函子 $$\mathrm{H}^0:\mathsf{Hqe}\to\mathsf{Cat}^\cong_\Bbbk$$. 从而 $$\mathrm{H}^0F:\mathrm{H}^0\mathcal{A}\to\mathrm{H}^0\mathcal{C}$$ 的一个代表元可以取为一个真实的 $$\Bbbk$$-线性函子, 且该代表元函子在自然同构意义下被唯一确定.
+  - 一般来说, $$F$$ 在 $$\mathsf{dgCat}_\Bbbk$$ 中的代表元是一个之字形图表, 所以 $$\mathrm{H}^0F$$ 也只能给出 $$\mathsf{Cat}_\Bbbk$$ 中的一个之字形图表. 为了弥补这一点, 我们考虑范畴 $$\mathsf{Cat}^\cong_\Bbbk$$, 其对象与 $$\mathsf{Cat}_\Bbbk$$ 一样, 是全体小 $$\Bbbk$$-线性范畴, 但态射是 $$\Bbbk$$-线性函子的自然同构类. 则等价函子在该范畴中严格可逆, 拟逆是其逆的一个代表元. 根据Dwyer--Kan模型结构的定义, 我们知道 $$\mathrm{H}^0:\mathsf{dgCat}_\Bbbk\to\mathsf{Cat}_\Bbbk$$ 将拟等价映为等价函子, 所以它唯一诱导了函子 $$\mathrm{H}^0:\mathsf{Hqe}\to\mathsf{Cat}^\cong_\Bbbk$$. 从而 $$\mathrm{H}^0F:\mathrm{H}^0\mathcal{A}\to\mathrm{H}^0\mathcal{C}$$ 的一个代表元可以取为一个真实的 $$\Bbbk$$-线性函子, 且该代表元函子在自然同构意义下被唯一确定.
   - 特别地, 对任意 $$A\in\mathcal{A}$$, 像对象 $$(\mathrm{H}^0F)A$$ 在同构意义下也不依赖于上述选取.
 - 设 $$\mathcal{A}$$ 是dg范畴, $$\mathcal{B}$$ 是 $$\mathcal{A}$$ 的一个dg全子范畴.
   - 我们称 $$\mathsf{Hqe}$$ 中的一个态射 $$F:\mathcal{A}\to\mathcal{C}$$ **[零化]** $$\mathcal{B}$$, 如果 $$\mathrm{H}^0F:\mathrm{H}^0\mathcal{A}\to\mathrm{H}^0\mathcal{C}$$ 将 $$\mathcal{B}$$ 中的对象映为零对象. 因为同构保持零对象, 所以由上面的讨论可知这个定义是良定义的.
