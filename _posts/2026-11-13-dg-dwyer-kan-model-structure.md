@@ -308,7 +308,16 @@ $$
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 是范畴等价, 且诱导了等价 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$.
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X$$ 诱导了范畴等价 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$ 和 $$\mathbb{Z}\underline{\mathcal{A}}\to\mathbb{Z}\underline{\mathcal{B}}$$.
 - 例: 设 $$F:\mathcal{A}\to\mathcal{B}$$ 是一个dg函子.
-  - 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X={}_{F}\mathcal{B}$$, 即 $$X(A,B)=\mathcal{B}(B,FA)$$. 则 $$X(A,-)=\widehat{FA}=F_!(\widehat{A})$$, 可见 $$X$$ 是一个拟函子. 注意: $$\mathbf{L}F_!$$ 和 $$-\otimes^{\mathbf{L}}_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
+  - 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X={}_{F}\mathcal{B}$$, 即 $$X(A,B)=\mathcal{B}(B,FA)$$. 则 $$X(A,-)=\widehat{FA}=F_!(\widehat{A})$$, 可见 $$X$$ 是一个拟函子, 而且我们有交换图表
+    
+    $$
+    \xymatrix{
+        \underline{\mathcal{A}}\ar[r]^{\mathbf{L}F_!}\ar[d] & \underline{\mathcal{B}}\ar[d]\\
+        \mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\ar[r]^{-\otimes^{\mathbf{L}}_{\mathcal{A}}X} & \mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B}),
+    }
+    $$
+
+    其中纵向箭头是典范嵌入函子. 注意: $$\mathbf{L}F_!$$ 和 $$-\otimes^{\mathbf{L}}_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
   - $$F$$ 是拟等价, 当且仅当它对应的拟函子 $$X$$ 是上述意义上的拟等价.
 - 记号约定: 给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$.
   - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且不难验证它是dg等价.
