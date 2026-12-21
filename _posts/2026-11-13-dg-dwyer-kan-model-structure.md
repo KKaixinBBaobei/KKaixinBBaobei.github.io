@@ -317,12 +317,12 @@ $$
     }
     $$
 
-    其中纵向箭头是典范嵌入函子. 注意: $$\mathbf{L}F_!$$ 和 $$-\otimes^{\mathbf{L}}_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
+    其中纵向箭头是典范嵌入函子. 需要指出, $$\mathbf{L}F_!$$ 和 $$-\otimes^{\mathbf{L}}_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
   - $$F$$ 是拟等价, 当且仅当它对应的拟函子 $$X$$ 是上述意义上的拟等价.
 - 记号约定: 给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$.
-  - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且不难验证它是dg等价.
-  - 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$.
-  - 类似地, 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为由 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体右拟可表dg双模构成的dg全子范畴.
+  - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$.
+  - 类似地, 记 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. 记 $$\mathsf{hProj}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$. 我们有Yoneda嵌入函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且容易验证它是一个拟等价.
+  - 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为由 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体右拟可表dg双模构成的dg全子范畴.
   - 记 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为dg范畴 $$\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}(\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B})=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
   - 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}(\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}))$$ 中由全体拟函子构成的全子范畴. 我们有三角等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
