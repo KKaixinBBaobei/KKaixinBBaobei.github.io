@@ -366,7 +366,7 @@ $$
 
 **[证明]** 为了方便, 我们记 $$\mathcal{Q}=Q(\mathcal{A})$$. 则我们有双射 $$\mathsf{Hqe}(q_{\mathcal{A}},\mathcal{B}):\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{Q},\mathcal{B})$$, 且典范映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 将一个dg函子 $$F:\mathcal{Q}\to\mathcal{B}$$ 映为它对应的拟函子 $${}_F\mathcal{B}$$. 我们的目标是证明这个映射能诱导一个双射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$, $$F\mapsto{}_F\mathcal{B}$$. 证明分为两步: 先证明满射, 后证明单射.
 
-**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 因为我们只关心 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 的拟同构类, 所以通过取同伦投射分解, 我们不妨设 $$X$$ 是一个同伦投射的 $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 此时, $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 我们得到下图:
+**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 因为我们只关心 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 的拟同构类, 所以通过取同伦投射分解, 我们不妨设 $$X$$ 是一个同伦投射的 $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 此时, $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{Q}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 我们得到下图:
 
 $$
 \xymatrix{
@@ -375,7 +375,7 @@ $$
 }
 $$
 
-因为 $$\mathcal{Q}$$ 是余纤维对象, $$\mathcal{B}$$ 和 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是纤维对象, 且 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是拟等价, 故由模型范畴一般理论可知存在dg函子 $$F:\mathcal{Q}\to\mathcal{B}$$ 使得上图在 $$\mathsf{dgCat}$$ 中同伦交换, 即 $$X^\urcorner$$ 同伦于 $$\Upsilon\circ F$$. 于是存在 $$\mathcal{Q}$$ 的一个余纤维柱对象 $$\mathcal{Q}'$$ 和分解 $$\mathcal{Q}\amalg\mathcal{Q}\xrightarrow{i_0+i_1}\mathcal{Q}'\xrightarrow[\sim]{p}\mathcal{Q}$$ 使得有如下 $$\mathsf{dgCat}$$ 中的交换图
+因为 $$\mathcal{Q}$$ 是余纤维对象, $$\mathcal{B}$$ 和 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是纤维对象, 且 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是拟等价, 故由模型范畴一般理论可知存在dg函子 $$F:\mathcal{Q}\to\mathcal{B}$$ 使得上图在 $$\mathsf{dgCat}$$ 中同伦交换, 即 $$X^\urcorner$$ 同伦于 $$\Upsilon\circ F$$. 于是存在 $$\mathcal{Q}$$ 的一个余纤维柱对象 $$\mathcal{Q}'$$ 和分解 $$\mathcal{Q}\amalg\mathcal{Q}\xrightarrow{i_0+i_1}\mathcal{Q}'\xrightarrow[\sim]{p}\mathcal{Q}$$ 使得有 $$\mathsf{dgCat}$$ 中的如下交换图
 
 $$
 \xymatrix{
