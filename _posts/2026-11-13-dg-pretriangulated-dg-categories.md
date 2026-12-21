@@ -58,6 +58,11 @@ math: true
     - $$p_2\circ i_2=\mathbf{1}_B$$, $$p_1\circ i_1=\mathbf{1}_{A[1]}$$, $$i_1\circ p_1+i_2\circ p_2=\mathbf{1}_{C_f}$$ (即: 若将 $$\mathcal{A}$$ 视为分次范畴, 则有同构 $$C_f\cong A[1]\oplus B$$).
     - $$d(i_2)=0$$, $$d(p_1)=0$$;
     - $$d(i_1)=i_2\circ f\circ s_X^{-1}$$, $$d(p_2)=-f\circ s_A^{-1}\circ p_1$$.
+- 在引入映射锥函子之前, 我们先引入dg态射范畴. 对于dg范畴 $$\mathcal{A}$$, 定义 **[dg态射范畴]** $$\op{Mor}_{\mathrm{dg}}(\mathcal{A})$$:
+  - 对象: 全体三元组 $$(A,B,f)$$, 其中 $$A,B\in\mathcal{A}$$ 是两个对象, $$f:A\to B$$ 是一个 $$0$$-次闭态射.
+  - 态射: $$\Hom_{\op{Mor}_{\mathrm{dg}}(\mathcal{A})}((A,B,f),(A',B',f'))^p$$ $$=$$ $$\left\{\begin{pmatrix}\alpha&0\\h&\beta\end{pmatrix}\mid\alpha\in\mathcal{A}(A,A')^p, \beta\in\mathcal{A}(B,B')^p, h\in\mathcal{A}(A,B')^{p-1}\right\}$$.
+  - 微分: $$d\begin{pmatrix}\alpha&0\\h&\beta\end{pmatrix}=\begin{pmatrix}-d(\alpha)&0\\d(h)+f'\circ\alpha-(-1)^p\beta\circ f&d(\beta)\end{pmatrix}$$, 其中 $$p$$ 是次数.
+  - 复合: 由矩阵乘法给出.
 - 若dg范畴 $$\mathcal{A}$$ 中任何 $$0$$-次闭态射都有映射锥, 则称 $$\mathcal{A}$$ **[有映射锥]**. 此时, 我们将构造一个 **[映射锥函子]** $$\Cone:\op{Mor}_{\mathrm{dg}}(\mathcal{A})\to\mathcal{A}$$:
   - 在对象上: 对任意 $0$-次闭态射 $f:A\to B$ 选定一个映射锥 $\Cone(f)$ 连同一个图表 <span markdown="0">$\begin{xy}(0,0)*+{B}="1",(30,0)*+{\Cone(f)}="2",(62,0)*+{A[1]}="3",\ar^-{i_2} "1";"2"\ar@{..>}@/^/^-{p_2} "2";"1"\ar^-{p_1} "2";"3"\ar@{..>}@/^/^-{i_1} "3";"2"\end{xy}$</span>. 函子 $\Cone$ 将 $(A,B,f)$ 映为 $\Cone(f)$.
   - 在态射上: 将 $$\begin{pmatrix}\alpha&0\\h&\beta\end{pmatrix}:(A,B,f)\to(A',B',f')$$ 映为态射 $$\begin{pmatrix}(-1)^{\vert\alpha\vert}\alpha[1]&0\\h\circ s_A^{-1}&\beta\end{pmatrix}:\Cone(f)\to\Cone(f')$$.
