@@ -366,28 +366,28 @@ $$
 
 **[证明]** 为了方便, 我们记 $$\mathcal{P}=Q(\mathcal{A})$$. 则我们有双射 $$\mathsf{Hqe}(q_{\mathcal{A}},\mathcal{B}):\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{P},\mathcal{B})$$, 且典范映射 $$\mathsf{dgCat}(\mathcal{P},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}=\mathcal{P}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 将一个dg函子 $$F:\mathcal{P}\to\mathcal{B}$$ 映为它对应的拟函子 $${}_F\mathcal{B}$$. 我们的目标是证明这个映射 $$\mathsf{dgCat}(\mathcal{P},\mathcal{B})\to\mathcal{P}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$, $$F\mapsto{}_F\mathcal{B}$$ 是双射. 证明分为两步: 先证明满射, 后证明单射.
 
-**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 则 $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 于是我们有如下实线交换图表:
+**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{P},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 在拟同构意义下, 不妨设 $$X$$ 是同伦投射的 $$\mathcal{P}$$-$$\mathcal{B}$$-双模. 则 $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 于是我们有如下实线交换图表:
 
 $$
 \xymatrix{
 	&\mathcal{B}\ar[d]^{\Upsilon}\\
-	\mathcal{A} \ar@{-->}[ru]^-F \ar[r]_-{X^\urcorner} & \mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}.
+	\mathcal{P} \ar@{-->}[ru]^-F \ar[r]_-{X^\urcorner} & \mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}.
 }
 $$
 
-因为 $$\mathcal{A}$$ 是余纤维对象, $$\mathcal{B}$$ 和 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是纤维对象, 故由模型范畴一般性质可知存在dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 使得上图在 $$\mathsf{dgCat}$$ 中同伦交换, 即 $$X^\urcorner$$ 同伦于 $$\Upsilon\circ F$$. 于是存在 $$\mathcal{A}$$ 的一个余纤维柱对象 $$\mathcal{A}'$$ 和分解 $$\mathcal{A}\amalg\mathcal{A}\xrightarrow{i_0+i_1}\mathcal{A}'\xrightarrow[\sim]{p}\mathcal{A}$$ 使得有如下 $$\mathsf{dgCat}$$ 中的交换图
+因为 $$\mathcal{P}$$ 是余纤维对象, $$\mathcal{B}$$ 和 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是纤维对象, 且 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是拟等价, 故由模型范畴一般性质可知存在dg函子 $$F:\mathcal{P}\to\mathcal{B}$$ 使得上图在 $$\mathsf{dgCat}$$ 中同伦交换, 即 $$X^\urcorner$$ 同伦于 $$\Upsilon\circ F$$. 于是存在 $$\mathcal{P}$$ 的一个余纤维柱对象 $$\mathcal{P}'$$ 和分解 $$\mathcal{P}\amalg\mathcal{P}\xrightarrow{i_0+i_1}\mathcal{P}'\xrightarrow[\sim]{p}\mathcal{P}$$ 使得有如下 $$\mathsf{dgCat}$$ 中的交换图
 
 $$
 \xymatrix{
-	\mathcal{A} \ar[rd]_{i_0}\ar@/^/[rrd]^-{X^\urcorner}\\
-	& \mathcal{A}' \ar[r]^-{H} & \mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}.\\
-	\mathcal{A} \ar[ru]^{i_1}\ar@/_/[rru]_-{\Upsilon\circ F}
+	\mathcal{P} \ar[rd]_{i_0}\ar@/^/[rrd]^-{X^\urcorner}\\
+	& \mathcal{P}' \ar[r]^-{H} & \mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}.\\
+	\mathcal{P} \ar[ru]^{i_1}\ar@/_/[rru]_-{\Upsilon\circ F}
 }
 $$
 
-因为 $$i_0,i_1$$ 都是拟等价, 且 $$\mathcal{A},\mathcal{A}'$$ 都是余纤维对象, 所以我们有两个拟等价 $$i_0\otimes\mathcal{B}^{\mathrm{op}},i_1\otimes\mathcal{B}^{\mathrm{op}}:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{A}'\otimes\mathcal{B}^{\mathrm{op}}$$, 从而我们有两个导出等价函子 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*:\mathbf{D}(\mathcal{A}'\text{-}\mathsf{Mod}\text{-}\mathcal{B}))\to\mathbf{D}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$. 上图中的dg函子 $$H$$ 对应于一个拟函子 $$_H\mathcal{B}\in\op{rep}(\mathcal{A}',\mathcal{B})_{\mathrm{qe}}$$, 它关于前述两个导出等价的像分别是拟函子 $$X$$ 和 $$_{\Upsilon\circ F}\mathcal{B}\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 因此在 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 中有同构 $$X\cong{}_{\Upsilon\circ F}\mathcal{B}$$. 因此映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射.
+因为 $$i_0,i_1$$ 都是拟等价, 且 $$\mathcal{P},\mathcal{P}'$$ 都是余纤维对象, 所以我们有两个拟等价 $$i_0\otimes\mathcal{B}^{\mathrm{op}},i_1\otimes\mathcal{B}^{\mathrm{op}}:\mathcal{P}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{P}'\otimes\mathcal{B}^{\mathrm{op}}$$, 从而我们有两个导出等价函子 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*:\mathbf{D}(\mathcal{P}'\text{-}\mathsf{Mod}\text{-}\mathcal{B}))\to\mathbf{D}(\mathcal{P}\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$. 上图中的dg函子 $$H$$ 对应于一个拟函子 $$_H\mathcal{B}\in\op{rep}(\mathcal{P}',\mathcal{B})_{\mathrm{qe}}$$, 它关于前述两个导出等价的像分别是拟函子 $$X$$ 和 $$_{\Upsilon\circ F}\mathcal{B}\in\op{rep}(\mathcal{P},\mathcal{B})_{\mathrm{qe}}$$. 因此在 $$\op{rep}(\mathcal{P},\mathcal{B})_{\mathrm{qe}}$$ 中有同构 $$X\cong{}_{\Upsilon\circ F}\mathcal{B}$$. 因此映射 $$\mathsf{dgCat}(\mathcal{P},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{P},\mathcal{B})_{\mathrm{qe}})$$ 是满射.
 
-由此步的证明, 还能看出, 若dg函子 $$F,G:\mathcal{A}\to\mathcal{B}$$ 是同伦的, 则相应的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 能关于同伦关系分解, 给出满射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
+由此步的证明, 还能看出, 若dg函子 $$F,G:\mathcal{P}\to\mathcal{B}$$ 是同伦的, 则相应的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{P},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 能关于同伦关系分解, 给出满射 $$\mathsf{Hqe}(\mathcal{P},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
 **<u>第二步:</u>** 证明 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是单射. 设dg函子 $$F,G:\mathcal{A}\to\mathcal{B}$$ 给出的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的, 我们希望证明 $$F,G$$ 是同伦的. 将Yoneda嵌入视为dg函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 并考虑下图:
 
