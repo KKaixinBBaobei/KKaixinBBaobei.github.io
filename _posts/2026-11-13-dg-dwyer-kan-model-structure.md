@@ -323,12 +323,13 @@ $$
   - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$.
   - 类似地, 记 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. 记 $$\mathsf{hProj}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$. 我们有Yoneda嵌入函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且容易验证它是一个拟等价.
   - 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为由 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体右拟可表dg双模构成的dg全子范畴.
-  - 记dg范畴 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
-  - 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 我们有范畴等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
 ## 闭模型结构
 
-约定: 接下来我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$.
+约定: 
+- 我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$.
+- 记dg范畴 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
+- 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 我们有范畴等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
 ### 两个引理
 
@@ -342,9 +343,9 @@ $$
 
 $$
 \xymatrix{
-    \mathsf{Hqe}(Q(\mathcal{C}),\mathcal{A}) \ar[r]^-{\mathsf{Hqe}(q_{\mathcal{C}},\mathcal{A})}_-{\sim} \ar[d]_{\mathsf{Hqe}(Q(\mathcal{C}),F)}
+    \mathsf{Hqe}(Q(\mathcal{C}),\mathcal{A}) \ar@{<-}[r]^-{\mathsf{Hqe}(q_{\mathcal{C}},\mathcal{A})}_-{\sim} \ar[d]_{\mathsf{Hqe}(Q(\mathcal{C}),F)}
     & \mathsf{Hqe}(\mathcal{C},\mathcal{A}) \ar[d]^{\mathsf{Hqe}(\mathcal{C},F)} \\
-    \mathsf{Hqe}(Q(\mathcal{C}),\mathcal{B}) \ar[r]^-{\mathsf{Hqe}(q_{\mathcal{C}},\mathcal{B})}_-{\sim}
+    \mathsf{Hqe}(Q(\mathcal{C}),\mathcal{B}) \ar@{<-}[r]^-{\mathsf{Hqe}(q_{\mathcal{C}},\mathcal{B})}_-{\sim}
     & \mathsf{Hqe}(\mathcal{C},\mathcal{B})
 }
 $$
@@ -353,7 +354,7 @@ $$
 
 其次, 设 $$\mathcal{B}'$$ 是 $$\mathcal{B}$$ 的一个dg全子范畴, 其对象由 $$\mathrm{H}^0F: \mathcal{A}\to\mathcal{B}$$ 的本质像构成; 我们称之为dg函子 $$F$$ 的 **[拟本质像]**. 则 $$F$$ 分解为 $$\mathcal{A}\xrightarrow{F'}\mathcal{B}'\xrightarrow{j}\mathcal{B}$$, 其中 $$F':\mathcal{A}\to\mathcal{B}'$$ 是 $$F$$ 的余限制, $$j$$ 是嵌入函子. 显然 $$F'$$ 是拟等价, 从而 $$\mathsf{Hqe}(\mathcal{C},F')$$ 是双射, 因此我们只需证明 $$\mathsf{Hqe}(\mathcal{C},j)$$ 是单射.
 
-因为 $$\mathcal{C}$$ 是余纤维对象, $$\mathsf{dgCat}$$ 的所有对象都是纤维对象, 所以态射集 $$\mathsf{Hqe}(\mathcal{C},\mathcal{B}')$$, $$\mathsf{Hqe}(\mathcal{C},\mathcal{B})$$ 的元素都是真实dg函子的 (左/右) 同伦类. 考虑两个dg函子 $$G_1,G_2:\mathcal{C}\to\mathcal{B}'$$, 假设 $$j\circ G_1\sim j\circ G_2:\mathcal{C}\to\mathcal{B}$$, 我们需要证明 $$F_1\sim F_2$$. 为此, 取一个柱对象 $$\mathcal{C}\amalg\mathcal{C}\xrightarrow{i_1+i_2}I\mathcal{C}\xrightarrow{p}\mathcal{C}$$ 和一个左同伦 $$H:I\mathcal{C}\to\mathcal{B}$$ 使得 $$H\circ i_1=j\circ G_1$$, $$H\circ i_2=j\circ G_2$$. 我们只需证明 $$H$$ 能通过 $$j$$ 分解为 $$H':\mathcal{C}\to\mathcal{B}'$$. 确实, 注意到 $$i_1$$ 是拟等价且 $$\mathcal{B}'$$ 是拟本质像, 所以实际上 $$H$$ 的拟本质像是包含于 $$\mathcal{B}'$$ 的. **[证毕]**
+因为 $$\mathcal{C}$$ 是余纤维对象, $$\mathsf{dgCat}$$ 的所有对象都是纤维对象, 所以态射集 $$\mathsf{Hqe}(\mathcal{C},\mathcal{B}')$$, $$\mathsf{Hqe}(\mathcal{C},\mathcal{B})$$ 的元素都是真实dg函子的 (左/右) 同伦类. 考虑两个dg函子 $$G_1,G_2:\mathcal{C}\to\mathcal{B}'$$, 假设 $$j\circ G_1\sim j\circ G_2:\mathcal{C}\to\mathcal{B}$$, 我们需要证明 $$G_1\sim G_2$$. 为此, 取一个柱对象 $$\mathcal{C}\amalg\mathcal{C}\xrightarrow{i_1+i_2}I\mathcal{C}\xrightarrow{p}\mathcal{C}$$ 和一个左同伦 $$H:I\mathcal{C}\to\mathcal{B}$$ 使得 $$H\circ i_1=j\circ G_1$$, $$H\circ i_2=j\circ G_2$$. 我们只需证明 $$H$$ 能通过 $$j$$ 分解为 $$H':I\mathcal{C}\to\mathcal{B}'$$. 确实, 注意到 $$i_1$$ 是拟等价且 $$\mathcal{B}'$$ 是拟本质像, 所以实际上 $$H$$ 的拟本质像是包含于 $$\mathcal{B}'$$ 的. **[证毕]**
 
 ### Hqe态射集的刻画
 
@@ -361,7 +362,7 @@ $$
 
 **[定理]** 上述典范映射诱导了双射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$, 这里 $$\op{Iso}$$ 是拟函子的拟同构类的集合.
 
-- 在证明之前, 我们先介绍一个技巧. 我们知道一个dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 就是一个dg函子 $$X:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$. 由伴随, 这等价于一个dg函子 $$X^\urcorner:\mathcal{A}\to\op{Fun}_{\mathrm{dg}}(\mathcal{B}^{\mathrm{op}},\mathcal{C}_{\mathrm{dg}}(\Bbbk))=\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 所以我们有dg同构 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\xrightarrow{\sim}\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B})$$, $$X\mapsto X^\urcorner$$. 特别地, 若 $$X$$ 是拟函子, 则 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 或 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 以下证明中将反复用到这个技巧.
+- 在证明之前, 我们先介绍一个技巧. 我们知道一个dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 就是一个dg函子 $$X:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$. 由伴随, 这等价于一个dg函子 $$X^\urcorner:\mathcal{A}\to\op{Fun}_{\mathrm{dg}}(\mathcal{B}^{\mathrm{op}},\mathcal{C}_{\mathrm{dg}}(\Bbbk))=\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 所以我们有dg同构 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\xrightarrow{\sim}\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B})$$, $$X\mapsto X^\urcorner$$. 特别地, 若 $$X$$ 是拟函子, 则 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 以下证明中将反复用到这个技巧.
 
 **[证明]** 为了方便, 以下不失一般性地假设 $$\mathcal{A}$$ 是余纤维对象且 $$Q(\mathcal{A})=\mathcal{A}$$, 此时典范态射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 将dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 映为 $$F$$ 对应的拟函子. 接下来的证明分为两步, 先证明满射, 后证明单射.
 
