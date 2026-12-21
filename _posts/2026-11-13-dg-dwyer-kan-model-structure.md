@@ -323,8 +323,8 @@ $$
   - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$.
   - 类似地, 记 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. 记 $$\mathsf{hProj}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$. 我们有Yoneda嵌入函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且容易验证它是一个拟等价.
   - 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为由 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体右拟可表dg双模构成的dg全子范畴.
-  - 记 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为dg范畴 $$\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}(\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B})=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
-  - 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}(\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}))$$ 中由全体拟函子构成的全子范畴. 我们有三角等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
+  - 记dg范畴 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
+  - 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 我们有范畴等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
 ## 闭模型结构
 
