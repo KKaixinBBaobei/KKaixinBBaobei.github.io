@@ -387,9 +387,9 @@ $$
 }
 $$
 
-由引理可知 $$\Upsilon_*:\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{A},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是单射, 所以我们只需证明 $$F\circ\Upsilon,G\circ\Upsilon$$ 是同伦的. 问题转化为证明如下命题:
+由[引理2](#两个引理)可知 $$\Upsilon_*:\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{A},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是单射, 所以我们只需证明 $$F\circ\Upsilon,G\circ\Upsilon$$ 是同伦的. 问题转化为证明如下命题:
 - 若dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X,Y$$ 是拟同构的, 且对任意 $$A\in\mathcal{A}$$, 右 $$\mathcal{B}$$-模 $$X(A,-),Y(A,-)$$ 都是同伦投射的, 则dg函子 $$X^\urcorner,Y^\urcorner\in\mathsf{dgCat}(\mathcal{A},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是同伦的.
 
-因为 $$X,Y$$ 是拟同构的, 所以存在 $$\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$ 中的一个右屋顶 $$X\xleftarrow[\sim]{s}P\xrightarrow[\sim]{f}Y$$, 其中 $$P$$ 是同伦投射dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模. 由引理, 对任意 $$A\in\mathcal{A}$$, 右 $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的. 因此我们得到了dg函子的dg自然变换图 $$X^\urcorner\xleftarrow{s^\urcorner}P^\urcorner\xrightarrow{f^\urcorner}Y^\urcorner:\mathcal{A}\to\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$A\in\mathcal{A}$$, $$s^\urcorner_A,f^\urcorner_A$$ 都是拟同构, 因此由[引理](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$X^\urcorner\sim P^\urcorner\sim Y^\urcorner$$. **[证毕]**
+因为 $$X,Y$$ 是拟同构的, 所以存在 $$\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$ 中的一个右屋顶 $$X\xleftarrow[\sim]{s}P\xrightarrow[\sim]{f}Y$$, 其中 $$P$$ 是同伦投射dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模. 由[引理1](#两个引理), 对任意 $$A\in\mathcal{A}$$, 右 $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的. 因此我们得到了dg函子的dg自然变换图 $$X^\urcorner\xleftarrow{s^\urcorner}P^\urcorner\xrightarrow{f^\urcorner}Y^\urcorner:\mathcal{A}\to\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$A\in\mathcal{A}$$, $$s^\urcorner_A,f^\urcorner_A$$ 都是拟同构, 因此由关于自然同伦等价的[引理2](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$X^\urcorner\sim P^\urcorner\sim Y^\urcorner$$. **[证毕]**
 
 - 记 $$\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B})=\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 容易看出 $$\op{\mathbf{R}Hom}(-,-):\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$ 是一个函子.
