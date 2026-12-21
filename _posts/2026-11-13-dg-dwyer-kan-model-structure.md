@@ -412,3 +412,12 @@ $$
 
 因为 $$X,Y$$ 是拟同构的, 所以存在 $$\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$ 中的一个右屋顶 $$X\xleftarrow[\sim]{s}P\xrightarrow[\sim]{f}Y$$, 其中 $$P$$ 是同伦投射dg $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 由[引理1](#两个引理), 对任意 $$A\in\mathcal{Q}$$, 右 $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的. 因此我们得到了dg函子的dg自然变换图 $$X^\urcorner\xleftarrow{s^\urcorner}P^\urcorner\xrightarrow{f^\urcorner}Y^\urcorner:\mathcal{Q}\to\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$A\in\mathcal{Q}$$, $$s^\urcorner_A,f^\urcorner_A$$ 都是拟同构, 从而是同伦等价, 因此由关于自然同伦等价的[引理2](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$X^\urcorner\sim P^\urcorner\sim Y^\urcorner$$. **[证毕]**
 
+### 内部Hom函子
+
+**[定理]** 对任意dg范畴 $\mathcal{A},\mathcal{B},\mathcal{C}$, 存在关于 $\mathcal{C}$ 自然的双射 $\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\cong\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$.
+
+**[证明]** 
+
+**[推论]** 我们有一个函子 $\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$, $(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$. 它是 $\mathsf{Hqe}$ 的内部Hom函子, 且是 $\mathsf{dgCat}$ 的Hom函子 $\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$ 的导出函子.
+
+**[证明]**
