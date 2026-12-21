@@ -181,20 +181,21 @@ $$
 - 对于右图, 我们利用[之前的构造](#contracting-mapping-cones)得到 $$\mathcal{B}\cong\mathcal{A}_4$$. 容易看出 $$\mathcal{A}_4$$ 中新增的对象 $$y$$ 与 $$x=G(1)$$ 是同伦等价的, 因此 $$\mathrm{H}^0F$$ 是本质满的. 要证明 $$F$$ 是拟全忠实的, 我们任取 $$x',y'\in\mathcal{A}$$, 得到 $$\mathcal{B}(Fx',Fy')\cong\mathcal{A}_3(\widehat{x'},\widehat{y'})$$. 因为 $$\mathcal{A}_3$$ 是对 $$\mathcal{A}_2$$ 自由添加收缩同伦 $$c$$ 得到的, 因此 $$\mathcal{A}_3$$ 的态射集有如下描述: $$\displaystyle\mathcal{A}_3(\widehat{x'},\widehat{y'})=\bigoplus_{m\geq0}\mathcal{A}_3^{(m)}(\widehat{x'},\widehat{y'})$$, 其中 $$\mathcal{A}_3^{(0)}(\widehat{x'},\widehat{y'})=\mathcal{A}_2(\widehat{x'},\widehat{y'})$$, 而当 $$m\geq1$$ 时
 
   $$
-  \begin{aligned}
+  \begin{align*}
     \mathcal{A}_3^{(m)}(\widehat{x'},\widehat{y'})
     =&~\mathcal{A}_2(\Cone(\widehat f),\widehat{y'})\otimes\Bbbk c\otimes\mathcal{A}_2(\Cone(\widehat f),\Cone(\widehat f))\otimes\Bbbk c\otimes\cdots\\
-    &~\underbrace{\otimes\Bbbk c\otimes\mathcal{A}_2(\Cone(\widehat f),\Cone(\widehat f))\otimes\Bbbk c\otimes\mathcal{A}_2(\widehat{x'},\Cone(\widehat f))}_{m\text{ 份 }\Bbbk c}.
-  \end{aligned}
+    &~\otimes\Bbbk c\otimes\mathcal{A}_2(\Cone(\widehat f),\Cone(\widehat f))\otimes\Bbbk c\otimes\mathcal{A}_2(\widehat{x'},\Cone(\widehat f)).\tag{$m$ 个 $\Bbbk c$}
+  \end{align*}
   $$
 
   此处 $$\mathcal{A}_3^{(m)}(\widehat{x'},\widehat{y'})$$ 并非dg $$\Bbbk$$-模, 因为 $$d(c)=\id_{\Cone(\widehat f)}$$ 而非 $$=0$$. 但不难验证 $$\{\bigoplus_{l\geq0}^m\mathcal{A}_3^{(l)}(\widehat{x'},\widehat{y'})\}_{m\geq0}$$ 形成了 $$\displaystyle\mathcal{A}_3(\widehat{x'},\widehat{y'})$$ 作为dg $$\Bbbk$$-模的过滤, 而且若记 $$S^1=\mathcal{S}^1(1,2)$$, 则该过滤的第 $$m$$ ($$m\geq1$$) 次子商为
 
   $$
-  \begin{aligned}
+  \begin{align*}
     &~\mathcal{A}_2(\Cone(\widehat f),\widehat{y'})\otimes S^1\otimes\mathcal{A}_2(\Cone(\widehat f),\Cone(\widehat f))\otimes S^1\otimes\cdots\\
-    &~\underbrace{\otimes S^1\otimes\mathcal{A}_2(\Cone(\widehat f),\Cone(\widehat f))\otimes S^1\otimes\mathcal{A}_2(\widehat{x'},\Cone(\widehat f))}_{m\text{ 份 }S^1}.
-  \end{aligned}
+    &~\otimes S^1\otimes\mathcal{A}_2(\Cone(\widehat f),\Cone(\widehat f))\otimes S^1\otimes\mathcal{A}_2(\widehat{x'},\Cone(\widehat f))
+    \tag{$m$ 个 $S^1$}
+  \end{align*}
   $$
 
   注意到最右边的张量分量 $$\mathcal{A}_2(\widehat{x'},\Cone(\widehat f))$$ 同构于 $$\Cone(\mathcal{A}_2(\widehat{x'},\widehat f))$$. 因为 $$y$$ 是向 $$\mathcal{A}$$ 新增的对象, $$f:x\to y$$ 是自由新增的态射, 所以 $$\mathcal{A}_1(x',f):\mathcal{A}_1(x',x)\to\mathcal{A}_1(x',y)$$ 实际上是同构. 从而 $$\mathcal{A}_2(\widehat{x'},\widehat f)$$ 是同构, $$\Cone(\mathcal{A}_2(\widehat{x'},\widehat f))$$ 是可缩的, 因此上述第 $$m$$ ($$m\geq1$$) 次子商也是可缩的. 因此我们有拟同构 $$\mathcal{A}(x',y')$$ $$\cong$$ $$\mathcal{A}_1(x',y')$$ $$\cong$$ $$\mathcal{A}_2(\widehat{x'},\widehat{y'})$$ $$\to$$ $$\mathcal{A}_3(\widehat{x'},\widehat{y'})$$ $$\cong$$ $$\mathcal{B}(Fx',Fy')$$. **[证毕]**
