@@ -248,20 +248,142 @@ $$
 
   据此不难验证: 任何道路 $$p$$ 的微分 $$d(p)$$ 都是比它层级更低的道路的线性组合. 回到态射复形 $$X$$, 它作为分次 $$\Bbbk$$-模是显然自由的, 一组基是 $$Q$$ 中全体道路 $$x\leadsto y$$. 我们用道路的层级给出 $$X$$ 的一个穷竭过滤 $$\{F_iX\}_{i\geq0}$$, 使得 $$F_iX$$ 是由那些层级不超过 $$i$$ 的道路所生成的dg子模. 由此立即可见 $$X$$ 是半自由复形. **[证毕]**
 
+# Hqe是闭对称幺半范畴
 
-# $$\mathsf{Hqe}$$ 的内部Hom函子
+## 对称幺半结构
+
+- 记号与术语约定:
+  - 记 $$Q$$ 为 $$\mathsf{dgCat}$$ 上关于Dwyer–Kan模型结构的余纤维替换函子. 则 $$Q(\mathcal{A})$$ 是dg范畴 $$\mathcal{A}$$ 的半自由分解, 且有典范dg函子 $$q_{\mathcal{A}}:Q(\mathcal{A})\to\mathcal{A}$$. 我们有自然变换 $$q:Q\to\id_{\mathsf{dgCat}}$$.
+  - dg范畴 $$\mathcal{A}$$ 称为 **[局部余纤维的]**, 如果 $$\mathcal{A}$$ 的每个态射复形都是同伦投射 $$\Bbbk$$-复形. 例如, $$\mathsf{dgCat}$$ 中的任何余纤维对象都是局部余纤维dg范畴. $$\mathsf{dgCat}$$ 中, 全体局部余纤维小dg范畴构成的全子范畴, 记为 $$\mathsf{dgCat}_{\mathrm{lc}}$$ (lc = locally cofibrant).
+- 张量积函子 $$-\otimes-:\mathsf{dgCat}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 在如下意义下保持拟等价:
+  - 若 $$\mathcal{A}$$ 是局部余纤维dg范畴, $$F:\mathcal{B}\to\mathcal{B}'$$ 是拟等价, 则 $$\mathcal{A}\otimes F:\mathcal{A}\otimes\mathcal{B}\to\mathcal{A}\otimes\mathcal{B}'$$ 是拟等价. **[证明]** 显然 $$\mathrm{H}^0(\mathcal{A}\otimes F)$$ 是本质满的. 要证明 $$\mathcal{A}\otimes F$$ 是拟全忠实的, 只需注意到如下两个事实: 同伦投射 $$\Bbbk$$-复形都是[同伦平坦](#同伦平坦dg范畴)的; 对任意同伦平坦复形 $$X$$ 和任意拟同构 $$Y\to Z$$, 张量积 $$X\otimes Y\to X\otimes Z$$ 仍是拟同构. **[证毕]**
+  - 若 $$F:\mathcal{A}\to\mathcal{A}'$$ 是局部余纤维dg范畴之间的拟等价, $$\mathcal{B}$$ 是任意dg范畴, 则 $$F\otimes\mathcal{B}:\mathcal{A}\otimes\mathcal{B}\to\mathcal{A}'\otimes\mathcal{B}$$ 是拟等价. **[证明]** 显然 $$\mathrm{H}^0(F\otimes\mathcal{B})$$ 是本质满的. 要证明 $$F\otimes\mathcal{B}$$ 是拟全忠实的, 只需注意到如下事实: 对任意同伦平坦复形之间的拟同构 $$X\to Y$$ 和任意复形 $$Z$$, 张量积 $$X\otimes Z\to Y\otimes Z$$ 仍是拟同构. **[证毕]**
+  - 但一般来说, $$-\otimes-$$ 不保持任意拟等价.
+- 我们定义 **[导出张量积]** $$-\otimes^{\mathbf{L}}-:\mathsf{Hqe}\times\mathsf{Hqe}\to\mathsf{Hqe}$$ 如下. 
+  - 我们先在 $$\mathsf{dgCat}$$ 层面定义 $$-\otimes^{\mathbf{L}}-:\mathsf{dgCat}\times\mathsf{dgCat}\to\mathsf{dgCat}$$, 使得 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes Q(\mathcal{B})$$.
+  - 断言: $$-\otimes^{\mathbf{L}}-$$ 保持拟等价. **[证明]** 通过分别讨论两个分量, 问题简化为证明: 给定dg范畴 $$\mathcal{A},\mathcal{A}',\mathcal{B}$$ 和拟等价 $$F:\mathcal{A}\to\mathcal{A}'$$, 则 $$Q(F)\otimes\id_{\mathcal{B}}$$ 是拟等价. 为此, 只需注意到 $$Q(F):Q(\mathcal{A})\to Q(\mathcal{A}')$$ 是局部余纤维dg范畴之间的拟等价即可, 运用上面 $$-\otimes-$$ 的性质就得出了结论. **[证毕]**
+  - 可见 $$-\otimes-$$ 能分解通过同伦范畴, 得到导出张量积函子 $$-\otimes^{\mathbf{L}}-:\mathsf{Hqe}\times\mathsf{Hqe}\to\mathsf{Hqe}$$.
+- $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$ 是对称幺半范畴. 证明如下.
+  - 首先, $$(\mathsf{dgCat}_{\mathrm{lc}},\otimes,\Bbbk)$$ 显然是一个对称幺半范畴, 并且由张量积函子 $$-\otimes-$$ 的性质可知 $$-\otimes-$$ 保持其中的任意拟等价. 于是局部化给出了幺半范畴 $$(\mathsf{dgCat}_{\mathrm{lc}}[\text{q.e.}^{-1}],\otimes,\Bbbk)$$.
+  - 注意到我们有典范函子 $$\op{inc}:\mathsf{dgCat}_{\mathrm{lc}}\to\mathsf{dgCat}$$, $$Q:\mathsf{dgCat}\to\mathsf{dgCat}_{\mathrm{lc}}$$ 和自然变换 $$q:Q\circ\op{inc}\to\id$$, $$q:\op{inc}\circ Q\to\id$$. 显然 $$\op{inc}$$ 和 $$Q$$ 都保持拟等价, 而且两个自然变换 $$q$$ 也都由拟等价构成. 因此局部化给出了一对互为拟逆的范畴等价 $$\op{inc}:\mathsf{dgCat}_{\mathrm{lc}}[\text{q.e.}^{-1}]\to\mathsf{Hqe}:Q$$.
+  - 回顾如下一般事实: 设 $$(\mathcal{C},\otimes,\alpha,\mathbf{1},\lambda,\rho)$$ 是一个幺半范畴, $$\mathcal{D}$$ 是一个范畴, 函子 $$F:\mathcal{C}\to\mathcal{D}$$ 和 $$G:\mathcal{D}\to\mathcal{C}$$ 互为拟逆, 并选定自然同构 $$\eta:\id_{\mathcal{C}}\to G\circ F$$ 和 $$\varepsilon:F\circ G\to\id_{\mathcal{D}}$$. 则 $$\mathcal{D}$$ 上存在一个幺半结构 $$(\mathcal{D},\otimes',\alpha',\mathbf{1}',\lambda',\rho')$$, 其中
+    - $$X\otimes'Y=F(GX\otimes GY)$$, $$f\otimes'g=F(Gf\otimes Gg)$$;
+    - $$\alpha'_{X,Y,Z}:X\otimes'(Y\otimes'Z)\to(X\otimes'Y)\otimes'Z$$ 定义为复合态射
+      
+      $$
+      \xymatrix@C=3cm{
+          F(GX\otimes GF(GY\otimes GZ))
+          \ar[r]^-{F(GX\otimes\eta^{-1}_{GY\otimes GZ})}\ar[d]_{\alpha'_{X,Y,Z}} &
+          F(GX\otimes(GY\otimes GZ))\ar[d]^{F\alpha_{GX,GY,GZ}}\\
+          F(GF(GX\otimes GY)\otimes GZ) &
+          F((GX\otimes GY)\otimes GZ) \ar[l]^-{F(\eta_{GX\otimes GY}\otimes GZ)}
+      }
+      $$
+      
+    - $$\mathbf{1}'=F(\mathbf{1})$$;
+    - $$\lambda',\rho'$$ 的定义留作习题.
+    
+    且若 $$\mathcal{C}$$ 是对称幺半范畴, 则 $$\mathcal{D}$$ 也是对称的.
+  - 于是我们将 $$\mathsf{dgCat}_{\mathrm{lc}}$$ 的幺半结构通过等价 $$\op{inc},Q$$ 转移到 $$\mathsf{Hqe}$$ 上, 得到幺半结构 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$:
+    - 张量积函子就是导出张量积 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes Q(\mathcal{B})$$;
+    - 单位对象原本是 $$Q(\Bbbk)$$, 但我们可以通过典范同构 $$q_{\Bbbk}:Q(\Bbbk)\to\Bbbk$$, 将单位对象变成 $$\Bbbk$$ 并调整相应的左右单位限制 (细节留作习题).
+- 注: [Toën](https://link.springer.com/article/10.1007/s00222-006-0025-y)将导出张量积定义为 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$. 这样 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$ 也是一个对称幺半范畴. **[证明提示]** 利用 $$q_{\mathcal{B}}:Q(\mathcal{B})\to\mathcal{B}$$ 诱导的自然同构 $$Q(\mathcal{A})\otimes Q(\mathcal{B})\to Q(\mathcal{A})\otimes\mathcal{B}$$, 对结合律限制、对称子、单位限制进行修改即可.
 
 ## 拟函子
 
-- 符号约定: 给定dg范畴 $$\mathcal{A}$$. 
-  - 记 $$\underline{\mathcal{A}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中由全体可表模 $$\widehat A$$ ($$A\in\mathcal{A}$$) 构成的全子范畴.
-  - 记 $$\mathbb{Z}\underline{\mathcal{A}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中由全体可表模的平移 $$\widehat A[n]$$ ($$A\in\mathcal{A}$$, $$n\in\mathbb{Z}$$) 构成的全子范畴.
+- 符号约定: 给定dg范畴 $$\mathcal{A}$$.
+  - 记 $$\underline{\mathcal{A}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中由全体可表模 $$\widehat A$$ ($$A\in\mathcal{A}$$) 构成的replete全子范畴.
+  - 记 $$\mathbb{Z}\underline{\mathcal{A}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})$$ 中由全体可表模的平移 $$\widehat A[n]$$ ($$A\in\mathcal{A}$$, $$n\in\mathbb{Z}$$) 构成的replete全子范畴.
 - 一个 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 称为一个 **[拟函子]**, 如果它满足下列等价条件之一:
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 诱导了函子 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$.
   - 对任意 $$A\in\mathcal{A}$$, 右 $$\mathcal{B}$$-模 $$X(A,-)$$ 是 **[拟可表的]**, 即 $$X(A,-)$$ 拟同构于一个可表模 $$\widehat B$$ ($$B\in\mathcal{B}$$). (提示: $$X(A,-)\cong\widehat A\otimes_{\mathcal{A}}X$$.) 我们称这样的 $$X$$ 是 **[右拟可表的]**.
-- 例: 设 $$F:\mathcal{A}\to\mathcal{B}$$ 是一个dg函子. 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 使得 $$X(A,B)=F_!(\widehat A)(B)=\mathcal{B}(B,FA)$$. 则 $$\widehat A\otimes_{\mathcal{A}}X\cong X(A,-)=\widehat{FA}$$, 可见 $$X$$ 是一个拟函子. 所以我们说: 拟函子是dg函子的推广.
 - 一个拟函子 $$_\mathcal{A}X_\mathcal{B}$$ 称为一个 **[拟等价]**, 如果它满足下列等价条件之一:
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 是范畴等价, 且诱导了等价 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$.
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X$$ 诱导了范畴等价 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$ 和 $$\mathbb{Z}\underline{\mathcal{A}}\to\mathbb{Z}\underline{\mathcal{B}}$$.
-- 例: dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 是拟等价, 当且仅当它对应的拟函子 $$X$$ 是上述意义上的拟等价.
+- 例: 设 $$F:\mathcal{A}\to\mathcal{B}$$ 是一个dg函子.
+  - 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X={}_{F}\mathcal{B}$$, 即 $$X(A,B)=\mathcal{B}(B,FA)$$. 则 $$X\cong X(A,-)=\widehat{FA}$$, 可见 $$X$$ 是一个拟函子. 注意: $$F$$ 和 $$-\otimes_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{B})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
+  - $$F$$ 是拟等价, 当且仅当它对应的拟函子 $$X$$ 是上述意义上的拟等价.
+- 记号约定: 给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$.
+  - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且不难验证它是dg等价.
+  - 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$.
+  - 类似地, 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为由 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体右拟可表dg双模构成的dg全子范畴.
+  - 记 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为dg范畴 $$\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}(\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B})=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
+  - 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(\mathsf{Mod}\text{-}(\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}))$$ 中由全体拟函子构成的全子范畴. 我们有三角等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
+## 闭模型结构
+
+约定: 接下来我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$.
+
+### 两个引理
+
+**[引理1]** 设 $$\mathcal{A}$$ 是局部余纤维dg范畴, $$P$$ 是同伦投射dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模. 则对任意 $$A\in\mathcal{A}$$, 右dg $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的.
+
+**[证明]** 我们将利用[习题](#取值-自由伴随). 任取一个零调dg模 $$N_{\mathcal{B}}$$. 因为 $$\mathcal{A}$$ 是局部余纤维的, 所以对任意 $$A'\in\mathcal{A}$$, $$B\in\mathcal{B}$$, 复形 $$\scHom_\Bbbk(\mathcal{A}(A',A),N(B))$$ 均为零调复形. 可见 $${}_{\mathcal{A}}\op{Free}(N)_{\mathcal{B}}$$ 也是零调dg模. 于是, 由伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P(A,-),N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})}(P,\op{Free}(N))$$ 可知 $$P(A,-)_\mathcal{B}$$ 确为同伦投射的. **[证毕]**
+
+**[引理2]** 设 $$F: \mathcal{A}\to\mathcal{B}$$ 是一个拟全忠实dg函子. 则对任意dg范畴 $$\mathcal{C}$$, 映射 $$\mathsf{Hqe}(\mathcal{C},F):\mathsf{Hqe}(\mathcal{C},\mathcal{A})\to\mathsf{Hqe}(\mathcal{C},\mathcal{B})$$ 是单射.
+
+**[证明]** 先对问题做几步简化. 首先, 利用余纤维替换 $$q_{\mathcal{C}}: Q(\mathcal{C})\to\mathcal{C}$$ 和交换图表
+
+$$
+\xymatrix{
+    \mathsf{Hqe}(Q(\mathcal{C}),\mathcal{A}) \ar[r]^-{\mathsf{Hqe}(q_{\mathcal{C}},\mathcal{A})}_-{\sim} \ar[d]_{\mathsf{Hqe}(Q(\mathcal{C}),F)}
+    & \mathsf{Hqe}(\mathcal{C},\mathcal{A}) \ar[d]^{\mathsf{Hqe}(\mathcal{C},F)} \\
+    \mathsf{Hqe}(Q(\mathcal{C}),\mathcal{B}) \ar[r]^-{\mathsf{Hqe}(q_{\mathcal{C}},\mathcal{B})}_-{\sim}
+    & \mathsf{Hqe}(\mathcal{C},\mathcal{B})
+}
+$$
+
+可知, 我们只需证明 $$\mathsf{Hqe}(Q(\mathcal{C}),F)$$ 是单射, 为此不妨直接假定 $$\mathcal{C}$$ 是余纤维对象.
+
+其次, 设 $$\mathcal{B}'$$ 是 $$\mathcal{B}$$ 的一个dg全子范畴, 其对象由 $$\mathrm{H}^0F: \mathcal{A}\to\mathcal{B}$$ 的本质像构成; 我们称之为dg函子 $$F$$ 的 **[拟本质像]**. 则 $$F$$ 分解为 $$\mathcal{A}\xrightarrow{F'}\mathcal{B}'\xrightarrow{j}\mathcal{B}$$, 其中 $$F':\mathcal{A}\to\mathcal{B}'$$ 是 $$F$$ 的余限制, $$j$$ 是嵌入函子. 显然 $$F'$$ 是拟等价, 从而 $$\mathsf{Hqe}(\mathcal{C},F')$$ 是双射, 因此我们只需证明 $$\mathsf{Hqe}(\mathcal{C},j)$$ 是单射.
+
+因为 $$\mathcal{C}$$ 是余纤维对象, $$\mathsf{dgCat}$$ 的所有对象都是纤维对象, 所以态射集 $$\mathsf{Hqe}(\mathcal{C},\mathcal{B}')$$, $$\mathsf{Hqe}(\mathcal{C},\mathcal{B})$$ 的元素都是真实dg函子的 (左/右) 同伦类. 考虑两个dg函子 $$G_1,G_2:\mathcal{C}\to\mathcal{B}'$$, 假设 $$j\circ G_1\sim j\circ G_2:\mathcal{C}\to\mathcal{B}$$, 我们需要证明 $$F_1\sim F_2$$. 为此, 取一个柱对象 $$\mathcal{C}\amalg\mathcal{C}\xrightarrow{i_1+i_2}I\mathcal{C}\xrightarrow{p}\mathcal{C}$$ 和一个左同伦 $$H:I\mathcal{C}\to\mathcal{B}$$ 使得 $$H\circ i_1=j\circ G_1$$, $$H\circ i_2=j\circ G_2$$. 我们只需证明 $$H$$ 能通过 $$j$$ 分解为 $$H':\mathcal{C}\to\mathcal{B}'$$. 确实, 注意到 $$i_1$$ 是拟等价且 $$\mathcal{B}'$$ 是拟本质像, 所以实际上 $$H$$ 的拟本质像是包含于 $$\mathcal{B}'$$ 的. **[证毕]**
+
+### Hqe态射集的刻画
+
+给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$. 我们有典范映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$, 它将dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 映为复合函子 $$F\circ q_\mathcal{A}:Q(\mathcal{A})\to\mathcal{B}$$ 对应的拟函子.
+
+**[定理]** 上述典范映射诱导了双射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$, 这里 $$\op{Iso}$$ 是拟函子的拟同构类的集合.
+
+- 在证明之前, 我们先介绍一个技巧. 我们知道一个dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 就是一个dg函子 $$X:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$. 由伴随, 这等价于一个dg函子 $$X^\urcorner:\mathcal{A}\to\op{Fun}_{\mathrm{dg}}(\mathcal{B}^{\mathrm{op}},\mathcal{C}_{\mathrm{dg}}(\Bbbk))=\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 所以我们有dg同构 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\xrightarrow{\sim}\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B})$$, $$X\mapsto X^\urcorner$$. 特别地, 若 $$X$$ 是拟函子, 则 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 或 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 以下证明中将反复用到这个技巧.
+
+**[证明]** 为了方便, 以下不失一般性地假设 $$\mathcal{A}$$ 是余纤维对象且 $$Q(\mathcal{A})=\mathcal{A}$$, 此时典范态射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 将dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 映为 $$F$$ 对应的拟函子. 接下来的证明分为两步, 先证明满射, 后证明单射.
+
+**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 则 $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 于是我们有如下实线交换图表:
+
+$$
+\xymatrix{
+	&\mathcal{B}\ar[d]^{\Upsilon}\\
+	\mathcal{A} \ar@{-->}[ru]^-F \ar[r]_-{X^\urcorner} & \mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}.
+}
+$$
+
+因为 $$\mathcal{A}$$ 是余纤维对象, $$\mathcal{B}$$ 和 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 是纤维对象, 故由模型范畴一般性质可知存在dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 使得上图在 $$\mathsf{dgCat}$$ 中同伦交换, 即 $$X^\urcorner$$ 同伦于 $$\Upsilon\circ F$$. 于是存在 $$\mathcal{A}$$ 的一个余纤维柱对象 $$\mathcal{A}'$$ 和分解 $$\mathcal{A}\amalg\mathcal{A}\xrightarrow{i_0+i_1}\mathcal{A}'\xrightarrow[\sim]{p}\mathcal{A}$$ 使得有如下 $$\mathsf{dgCat}$$ 中的交换图
+
+$$
+\xymatrix{
+	\mathcal{A} \ar[rd]_{i_0}\ar@/^/[rrd]^-{X^\urcorner}\\
+	& \mathcal{A}' \ar[r]^-{H} & \mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}.\\
+	\mathcal{A} \ar[ru]^{i_1}\ar@/_/[rru]_-{\Upsilon\circ F}
+}
+$$
+
+因为 $$i_0,i_1$$ 都是拟等价, 且 $$\mathcal{A},\mathcal{A}'$$ 都是余纤维对象, 所以我们有两个拟等价 $$i_0\otimes\mathcal{B}^{\mathrm{op}},i_1\otimes\mathcal{B}^{\mathrm{op}}:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{A}'\otimes\mathcal{B}^{\mathrm{op}}$$, 从而我们有两个导出等价函子 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*:\mathbf{D}(\mathcal{A}'\text{-}\mathsf{Mod}\text{-}\mathcal{B}))\to\mathbf{D}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$. 上图中的dg函子 $$H$$ 对应于一个拟函子 $$_H\mathcal{B}\in\op{rep}(\mathcal{A}',\mathcal{B})_{\mathrm{qe}}$$, 它关于前述两个导出等价的像分别是拟函子 $$X$$ 和 $$_{\Upsilon\circ F}\mathcal{B}\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 因此在 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 中有同构 $$X\cong{}_{\Upsilon\circ F}\mathcal{B}$$. 因此映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射.
+
+由此步的证明, 还能看出, 若dg函子 $$F,G:\mathcal{A}\to\mathcal{B}$$ 是同伦的, 则相应的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 能关于同伦关系分解, 给出满射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
+
+**<u>第二步:</u>** 证明 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是单射. 设dg函子 $$F,G:\mathcal{A}\to\mathcal{B}$$ 给出的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的, 我们希望证明 $$F,G$$ 是同伦的. 将Yoneda嵌入视为dg函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 并考虑下图:
+
+$$
+\xymatrix@C=2.5cm{
+	&\mathcal{B}\ar[d]^{\Upsilon}\\
+	\mathcal{A} \ar@{-->}[ru]^-{F,G} \ar[r]_-{F\circ\Upsilon,G\circ\Upsilon} & \mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}.
+}
+$$
+
+由引理可知 $$\Upsilon_*:\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{A},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是单射, 所以我们只需证明 $$F\circ\Upsilon,G\circ\Upsilon$$ 是同伦的. 问题转化为证明如下命题:
+- 若dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X,Y$$ 是拟同构的, 且对任意 $$A\in\mathcal{A}$$, 右 $$\mathcal{B}$$-模 $$X(A,-),Y(A,-)$$ 都是同伦投射的, 则dg函子 $$X^\urcorner,Y^\urcorner\in\mathsf{dgCat}(\mathcal{A},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是同伦的.
+
+因为 $$X,Y$$ 是拟同构的, 所以存在 $$\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$ 中的一个右屋顶 $$X\xleftarrow[\sim]{s}P\xrightarrow[\sim]{f}Y$$, 其中 $$P$$ 是同伦投射dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模. 由引理, 对任意 $$A\in\mathcal{A}$$, 右 $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的. 因此我们得到了dg函子的dg自然变换图 $$X^\urcorner\xleftarrow{s^\urcorner}P^\urcorner\xrightarrow{f^\urcorner}Y^\urcorner:\mathcal{A}\to\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$A\in\mathcal{A}$$, $$s^\urcorner_A,f^\urcorner_A$$ 都是拟同构, 因此由[引理](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$X^\urcorner\sim P^\urcorner\sim Y^\urcorner$$. **[证毕]**
+
+- 记 $$\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B})=\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 容易看出 $$\op{\mathbf{R}Hom}(-,-):\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$ 是一个函子.
