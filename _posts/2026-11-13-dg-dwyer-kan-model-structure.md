@@ -260,7 +260,7 @@ $$
 ## 对称幺半结构
 
 - 记号与术语约定:
-  - 记 $$Q$$ 为 $$\mathsf{dgCat}$$ 上关于Dwyer–Kan模型结构的余纤维替换函子. 则 $$Q(\mathcal{A})$$ 是dg范畴 $$\mathcal{A}$$ 的半自由分解, 且有典范dg函子 $$q_{\mathcal{A}}:Q(\mathcal{A})\to\mathcal{A}$$. 我们有自然变换 $$q:Q\to\id_{\mathsf{dgCat}}$$.
+  - 记 $$Q$$ 为 $$\mathsf{dgCat}$$ 上关于Dwyer–Kan模型结构的余纤维替换函子. 则我们有有典范dg函子 $$q_{\mathcal{A}}:Q(\mathcal{A})\to\mathcal{A}$$, 它们组成了自然变换 $$q:Q\to\id_{\mathsf{dgCat}}$$.
   - dg范畴 $$\mathcal{A}$$ 称为 **[局部余纤维的]**, 如果 $$\mathcal{A}$$ 的每个态射复形都是同伦投射 $$\Bbbk$$-复形. 例如, $$\mathsf{dgCat}$$ 中的任何余纤维对象都是局部余纤维dg范畴. $$\mathsf{dgCat}$$ 中, 全体局部余纤维小dg范畴构成的全子范畴, 记为 $$\mathsf{dgCat}_{\mathrm{lc}}$$ (lc = locally cofibrant).
 - 张量积函子 $$-\otimes-:\mathsf{dgCat}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 在如下意义下保持拟等价:
   - 若 $$\mathcal{A}$$ 是局部余纤维dg范畴, $$F:\mathcal{B}\to\mathcal{B}'$$ 是拟等价, 则 $$\mathcal{A}\otimes F:\mathcal{A}\otimes\mathcal{B}\to\mathcal{A}\otimes\mathcal{B}'$$ 是拟等价. **[证明]** 显然 $$\mathrm{H}^0(\mathcal{A}\otimes F)$$ 是本质满的. 要证明 $$\mathcal{A}\otimes F$$ 是拟全忠实的, 只需注意到如下两个事实: 同伦投射 $$\Bbbk$$-复形都是[同伦平坦](#同伦平坦dg范畴)的; 对任意同伦平坦复形 $$X$$ 和任意拟同构 $$Y\to Z$$, 张量积 $$X\otimes Y\to X\otimes Z$$ 仍是拟同构. **[证毕]**
@@ -268,12 +268,12 @@ $$
   - 但一般来说, $$-\otimes-$$ 不保持任意拟等价.
 - 我们定义 **[导出张量积]** $$-\otimes^{\mathbf{L}}-:\mathsf{Hqe}\times\mathsf{Hqe}\to\mathsf{Hqe}$$ 如下. 
   - 我们先在 $$\mathsf{dgCat}$$ 层面定义 $$-\otimes^{\mathbf{L}}-:\mathsf{dgCat}\times\mathsf{dgCat}\to\mathsf{dgCat}$$, 使得 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes Q(\mathcal{B})$$.
-  - 断言: $$-\otimes^{\mathbf{L}}-$$ 保持拟等价. **[证明]** 通过分别讨论两个分量, 问题简化为证明: 给定dg范畴 $$\mathcal{A},\mathcal{A}',\mathcal{B}$$ 和拟等价 $$F:\mathcal{A}\to\mathcal{A}'$$, 则 $$Q(F)\otimes\id_{\mathcal{B}}$$ 是拟等价. 为此, 只需注意到 $$Q(F):Q(\mathcal{A})\to Q(\mathcal{A}')$$ 是局部余纤维dg范畴之间的拟等价即可, 运用上面 $$-\otimes-$$ 的性质就得出了结论. **[证毕]**
+  - 断言: $$-\otimes^{\mathbf{L}}-$$ 保持拟等价. **[证明]** 通过分别讨论两个分量, 问题简化为证明: 给定dg范畴 $$\mathcal{A},\mathcal{A}',\mathcal{B}$$ 和拟等价 $$F:\mathcal{A}\to\mathcal{A}'$$, 则 $$Q(F)\otimes\id_{Q(\mathcal{B})}$$ 是拟等价. 为此, 只需注意到 $$Q(F):Q(\mathcal{A})\to Q(\mathcal{A}')$$ 是局部余纤维dg范畴之间的拟等价即可, 运用上面 $$-\otimes-$$ 的性质就得出了结论. **[证毕]**
   - 可见 $$-\otimes-$$ 能分解通过同伦范畴, 得到导出张量积函子 $$-\otimes^{\mathbf{L}}-:\mathsf{Hqe}\times\mathsf{Hqe}\to\mathsf{Hqe}$$.
 - $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$ 是对称幺半范畴. 证明如下.
-  - 首先, $$(\mathsf{dgCat}_{\mathrm{lc}},\otimes,\Bbbk)$$ 显然是一个对称幺半范畴, 并且由张量积函子 $$-\otimes-$$ 的性质可知 $$-\otimes-$$ 保持其中的任意拟等价. 于是局部化给出了幺半范畴 $$(\mathsf{dgCat}_{\mathrm{lc}}[\text{q.e.}^{-1}],\otimes,\Bbbk)$$.
+  - 首先, $$\mathsf{dgCat}_{\mathrm{lc}}$$ 关于张量积是封闭的, 因为同伦投射 $$\Bbbk$$-复形关于张量积封闭. 由此可见 $$(\mathsf{dgCat}_{\mathrm{lc}},\otimes,\Bbbk)$$ 是一个对称幺半范畴. 并且, 由张量积函子 $$-\otimes-$$ 对拟等价的保持性可知 $$-\otimes-$$ 保持其中的任意拟等价. 于是局部化给出了幺半范畴 $$(\mathsf{dgCat}_{\mathrm{lc}}[\text{q.e.}^{-1}],\otimes,\Bbbk)$$.
   - 注意到我们有典范函子 $$\op{inc}:\mathsf{dgCat}_{\mathrm{lc}}\to\mathsf{dgCat}$$, $$Q:\mathsf{dgCat}\to\mathsf{dgCat}_{\mathrm{lc}}$$ 和自然变换 $$q:Q\circ\op{inc}\to\id$$, $$q:\op{inc}\circ Q\to\id$$. 显然 $$\op{inc}$$ 和 $$Q$$ 都保持拟等价, 而且两个自然变换 $$q$$ 也都由拟等价构成. 因此局部化给出了一对互为拟逆的范畴等价 $$\op{inc}:\mathsf{dgCat}_{\mathrm{lc}}[\text{q.e.}^{-1}]\to\mathsf{Hqe}:Q$$.
-  - 回顾如下一般事实: 设 $$(\mathcal{C},\otimes,\alpha,\mathbf{1},\lambda,\rho)$$ 是一个幺半范畴, $$\mathcal{D}$$ 是一个范畴, 函子 $$F:\mathcal{C}\to\mathcal{D}$$ 和 $$G:\mathcal{D}\to\mathcal{C}$$ 互为拟逆, 并选定自然同构 $$\eta:\id_{\mathcal{C}}\to G\circ F$$ 和 $$\varepsilon:F\circ G\to\id_{\mathcal{D}}$$. 则 $$\mathcal{D}$$ 上存在一个幺半结构 $$(\mathcal{D},\otimes',\alpha',\mathbf{1}',\lambda',\rho')$$, 其中
+  - 回顾如下一般事实: 设 $$(\mathcal{C},\otimes,\alpha,\mathbf{1},\lambda,\rho)$$ 是一个幺半范畴, $$\mathcal{D}$$ 是一个范畴, 函子 $$F:\mathcal{C}\to\mathcal{D}$$ 和 $$G:\mathcal{D}\to\mathcal{C}$$ 互为拟逆. 选定自然同构 $$\eta:\id_{\mathcal{C}}\to G\circ F$$ 和 $$\varepsilon:F\circ G\to\id_{\mathcal{D}}$$ 使得 $$(F,G,\eta,\varepsilon)$$ 构成伴随等价. 则 $$\mathcal{D}$$ 上存在一个幺半结构 $$(\mathcal{D},\otimes',\alpha',\mathbf{1}',\lambda',\rho')$$, 其中
     - $$X\otimes'Y=F(GX\otimes GY)$$, $$f\otimes'g=F(Gf\otimes Gg)$$;
     - $$\alpha'_{X,Y,Z}:X\otimes'(Y\otimes'Z)\to(X\otimes'Y)\otimes'Z$$ 定义为复合态射
       
@@ -293,7 +293,7 @@ $$
     且若 $$\mathcal{C}$$ 是对称幺半范畴, 则 $$\mathcal{D}$$ 也是对称的.
   - 于是我们将 $$\mathsf{dgCat}_{\mathrm{lc}}$$ 的幺半结构通过等价 $$\op{inc},Q$$ 转移到 $$\mathsf{Hqe}$$ 上, 得到幺半结构 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$:
     - 张量积函子就是导出张量积 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes Q(\mathcal{B})$$;
-    - 单位对象原本是 $$Q(\Bbbk)$$, 但我们可以通过典范同构 $$q_{\Bbbk}:Q(\Bbbk)\to\Bbbk$$, 将单位对象变成 $$\Bbbk$$ 并调整相应的左右单位限制 (细节留作习题).
+    - 单位对象仍是 $$\Bbbk$$.
 - 注: [Toën](https://link.springer.com/article/10.1007/s00222-006-0025-y)将导出张量积定义为 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$. 这样 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$ 也是一个对称幺半范畴. **[证明提示]** 利用 $$q_{\mathcal{B}}:Q(\mathcal{B})\to\mathcal{B}$$ 诱导的自然同构 $$Q(\mathcal{A})\otimes Q(\mathcal{B})\to Q(\mathcal{A})\otimes\mathcal{B}$$, 对结合律限制、对称子、单位限制进行修改即可.
 
 ## 拟函子
@@ -308,7 +308,7 @@ $$
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 是范畴等价, 且诱导了等价 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$.
   - $$-\otimes_{\mathcal{A}}^{\mathbf{L}}X$$ 诱导了范畴等价 $$\underline{\mathcal{A}}\to\underline{\mathcal{B}}$$ 和 $$\mathbb{Z}\underline{\mathcal{A}}\to\mathbb{Z}\underline{\mathcal{B}}$$.
 - 例: 设 $$F:\mathcal{A}\to\mathcal{B}$$ 是一个dg函子.
-  - 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X={}_{F}\mathcal{B}$$, 即 $$X(A,B)=\mathcal{B}(B,FA)$$. 则 $$X\cong X(A,-)=\widehat{FA}$$, 可见 $$X$$ 是一个拟函子. 注意: $$F$$ 和 $$-\otimes_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{B})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
+  - 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X={}_{F}\mathcal{B}$$, 即 $$X(A,B)=\mathcal{B}(B,FA)$$. 则 $$X(A,-)=\widehat{FA}$$, 可见 $$X$$ 是一个拟函子. 注意: $$F$$ 和 $$-\otimes_{\mathcal{A}}X$$ 在 $$\mathsf{perf}(\mathsf{Mod}\text{-}\mathcal{B})$$ 上的限制相等, 但在整个 $$\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$ 上不必相等, 除非 $$F$$ 保持任意直和.
   - $$F$$ 是拟等价, 当且仅当它对应的拟函子 $$X$$ 是上述意义上的拟等价.
 - 记号约定: 给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$.
   - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且不难验证它是dg等价.
