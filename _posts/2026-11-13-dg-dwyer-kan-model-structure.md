@@ -414,10 +414,10 @@ $$
 
 ### 内部Hom函子
 
-**[定理]** 对任意dg范畴 $\mathcal{A},\mathcal{B},\mathcal{C}$, 存在关于 $\mathcal{C}$ 自然的双射 $\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\cong\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$.
+**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\cong\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
 
 **[证明]** 
 
-**[推论]** 我们有一个函子 $\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$, $(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$. 它是 $\mathsf{Hqe}$ 的内部Hom函子, 且是 $\mathsf{dgCat}$ 的Hom函子 $\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$ 的导出函子.
+**[推论]** 我们有一个函子 $$\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$, $$(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 它是 $$\mathsf{Hqe}$$ 的内部Hom函子, 且是 $$\mathsf{dgCat}$$ 的Hom函子 $$\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 的导出函子.
 
 **[证明]**
