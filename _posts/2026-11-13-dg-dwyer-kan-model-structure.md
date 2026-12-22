@@ -358,6 +358,7 @@ $$
 **[证明]** 为了方便, 我们记 $$\mathcal{Q}=Q(\mathcal{A})$$. 则我们有双射 $$\mathsf{Hqe}(q_{\mathcal{A}},\mathcal{B}):\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{Q},\mathcal{B})$$, 且典范映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 将一个dg函子 $$F:\mathcal{Q}\to\mathcal{B}$$ 映为它对应的拟函子 $${}_F\mathcal{B}$$. 我们的目标是证明这个映射能诱导一个双射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, $$F\mapsto{}_F\mathcal{B}$$. 证明分为两步: 先证明满射, 后证明单射.
 
 **<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 因为我们只关心 $$\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 的拟同构类, 所以通过取同伦投射分解, 我们不妨设 $$X$$ 是一个同伦投射的 $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 此时, $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{Q}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 我们得到下图:
+
 $$
 \xymatrix{
 	&\mathcal{B}\ar[d]^{\Upsilon}\\
@@ -398,6 +399,7 @@ $$
 由此步的证明还能看出, 若dg函子 $$F,G:\mathcal{Q}\to\mathcal{B}$$ 是同伦的, 则相应的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 能关于同伦关系分解, 给出满射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
 
 **<u>第二步:</u>** 证明 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是单射. 设dg函子 $$F,G:\mathcal{Q}\to\mathcal{B}$$ 给出的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的, 我们希望证明 $$F,G$$ 是同伦的. 将Yoneda嵌入视为dg函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 并考虑下图:
+
 $$
 \xymatrix@C=2.5cm{
 	&\mathcal{B}\ar[d]^{\Upsilon}\\
