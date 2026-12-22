@@ -245,4 +245,4 @@ math: true
    - $\op{Eval}:\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}\to\mathsf{Mod}\text{-}\mathcal{B}$ 定义如下. 给定dg $\mathcal{A}$-$\mathcal{B}$-双模 $X$, 令 $\op{Eval}(X)(B)=X(A,B)$;
    - $\op{Free}:\mathsf{Mod}\text{-}\mathcal{B}\to\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$ 定义如下. 给定右dg $\mathcal{B}$-模 $M$, 有 $\op{Free}(M)(A',B)=\scHom_\Bbbk(\mathcal{A}(A',A),M(B))$.
 
-# 注释
+------
