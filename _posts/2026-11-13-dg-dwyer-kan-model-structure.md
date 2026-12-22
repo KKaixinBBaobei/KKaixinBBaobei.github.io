@@ -416,12 +416,93 @@ $$
 
 ### 内部Hom函子
 
-**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\cong\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
+**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\overset{\sim}{\to}\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
 
-**[证明]** 
+**[证明]** 设 $$\mathcal{P}=Q(\mathcal{C})$$, $$q_{\mathcal{C}}:\mathcal{P}\to\mathcal{C}$$ 是余纤维替换态射. 则 $$\mathsf{Hqe}(q_{\mathcal{C}},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是双射, 从而我们只需构造双射 $$\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})\overset{\sim}{\to}\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$. 为了方便, 我们记 $$\mathcal{Q}=Q(\mathcal{A})$$, 记 $$\mathscr{X}$$ 为 $$\mathbf{D}((\mathcal{P}\otimes\mathcal{Q})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中全体拟函子构成的全子范畴, 记 $$\op{Iso}(\mathscr{X})$$ 为其同构类的集合. 我们将构造两个双射 $$\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})\overset{\sim}{\to}\op{Iso}(\mathscr{X})\overset{\sim}{\leftarrow}\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
+
+**<u>构造第一个双射 $$\Phi:\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})\overset{\sim}{\to}\op{Iso}(\mathscr{X})$$:</u>** 这较为容易. 根据[定理](#Hqe态射集的刻画), 我们有自然双射 $$\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})\cong\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{P}\otimes\mathcal{A},\mathcal{B}))$$. 根据构造, $$\op{rep}^{\mathrm{qe}}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})$$ 是 $$\mathbf{D}(Q(\mathcal{P}\otimes\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中全体拟函子构成的全子范畴. 我们有 $$\mathsf{Hqe}$$ 中的之字形同构 $$F:\mathcal{P}\otimes\mathcal{Q}\xleftarrow{q_{\mathcal{P}\otimes \mathcal{Q}}}Q(\mathcal{P}\otimes\mathcal{Q})\xrightarrow{Q(\mathcal{P}\otimes q_{\mathcal{A}})}Q(\mathcal{P}\otimes\mathcal{A})$$, 不难验证它诱导了导出等价 $$(F\otimes\mathcal{B}^{\mathrm{op}})^*:\mathbf{D}(Q(\mathcal{P}\otimes\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})\overset{\sim}{\to}\mathbf{D}((\mathcal{P}\otimes\mathcal{Q})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$, 且该等价函子保持并反射拟可表对象. 因此我们有典范的一一对应 $$\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{P}\otimes\mathcal{A},\mathcal{B}))\cong\op{Iso}(\mathscr{X})$$, 从而得到了第一个双射.
+
+**<u>构造第二个双射 $$\Psi:\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\overset{\sim}{\to}\op{Iso}(\mathscr{X})$$:</u>** 因为 $$\mathcal{P}$$ 是余纤维对象, $$\mathsf{dgCat}$$ 的任何对象都是纤维对象, 所以 $$\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 中的任何态射都能由一个dg函子 $$F:\mathcal{P}\to\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})=\mathcal{Q}\text{-}\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 作为代表元. 这样的 $$F$$ 给出了一个dg $$(\mathcal{P}\otimes\mathcal{Q})$$-$$\mathcal{B}$$-双模 $$X_F=X_F(-,-,-)$$, 使得对任意 $$P\in\mathcal{P}$$, $$Q\in\mathcal{Q}$$, 都有 $$X_F(P,-,-)$$ 是同伦投射的, $$X_F(P,Q,-)$$ 是拟可表的. 所以 $$X_F\in\mathscr{X}$$, 于是我们定义映射
+
+$$
+\begin{aligned}
+	\Psi:\mathsf{dgCat}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))&\overset{\sim}{\to}\op{Iso}(\mathscr{X}),\\
+	F&\mapsto[X_F],
+\end{aligned}
+$$
+
+其中方括号代表 $$X_F$$ 的同构类. 我们将证明 $$\Psi$$ 给出了我们所需的双射. 证明分为3步, 大致与前一个[定理](#Hqe态射集的刻画)的证明类似.
+
+**<u>第一步:</u>** 证明 $$\Psi$$ 保持同伦类. 设 $$F,G:\mathcal{P}\to\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 是两个同伦的dg函子. 我们取 $$\mathcal{P}$$ 的一个余纤维柱对象$$\mathcal{P}\amalg\mathcal{P}\xrightarrow{i_0+i_1}I\mathcal{P}\xrightarrow[\sim]{p}\mathcal{P}$$ 使得有 $$\mathsf{dgCat}$$ 中的如下交换图
+
+$$
+\xymatrix{
+	\mathcal{P} \ar[rd]_{i_0}\ar@/^/[rrd]^-{F}\\
+	& I\mathcal{P} \ar[r]^-{H} & \op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}).\\
+	\mathcal{P} \ar[ru]^{i_1}\ar@/_/[rru]_-{G}
+}
+$$
+
+因为 $$i_0,i_1,p$$ 都是拟等价, 且 $$\mathcal{P},I\mathcal{P}$$ 都是余纤维对象, 所以我们有三个拟等价
+
+$$
+\begin{aligned}
+    i_0\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}},
+    i_1\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}}:
+    \mathcal{P}\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}}\to
+    I\mathcal{P}\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}},\\
+    p\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}}:
+    I\mathcal{P}\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}}\to
+    \mathcal{P}\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}}.
+\end{aligned}
+$$
+
+它们诱导了导出等价
+
+$$
+\begin{aligned}
+	(i_0\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*&:\mathbf{D}(I\mathcal{P}\otimes\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}))\to\mathbf{D}(\mathcal{P}\otimes\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}),\\
+	(p\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*&:\mathbf{D}(\mathcal{P}\otimes\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}))\to\mathbf{D}(I\mathcal{P}\otimes\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}).
+\end{aligned}
+$$
+
+并且由 $$pi_0=pi_1=\id_{\mathcal{P}}$$ 可知前两个都是第三个的拟逆. 上图中的dg函子 $$H$$ 对应于一个拟函子 $$Z\in\mathbf{D}((I\mathcal{P}\otimes\mathcal{Q})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$, 且不难验证 $$Z$$ 关于 $$(i_0\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*$$ 的像分别是 $$X_F,X_G$$. 由拟逆函子的唯一性可知在 $$\mathscr{X}$$ 中 $$X_F\cong X_G$$. 因此 $$\Psi$$ 保持同伦类, 从而良好地定义了映射 (仍记为 $$\Psi$$) $$\Psi:\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\overset{\sim}{\to}\op{Iso}(\mathscr{X})$$.
+
+**<u>第二步:</u>** 证明 $$\Psi:\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\overset{\sim}{\to}\op{Iso}(\mathscr{X})$$ 是满射. 为此, 任取一个拟函子 $$X\in\mathscr{X}$$. 因为我们只关心 $$\mathscr{X}$$ 的拟同构类, 所以通过取同伦投射分解, 我们不妨设 $$X$$ 是一个同伦投射的 $$(\mathcal{P}\otimes{Q})$$-$$\mathcal{B}$$-双模. 容易验证 $$X$$ 满足如下性质: 对任意 $$P\in\mathcal{P}$$, $$Q\in\mathcal{Q}$$, 都有 $$X(P,-,-)$$ 是同伦投射的, $$X(P,Q,-)$$ 是拟可表的. 于是 $$X$$ 通过伴随给出了一个函子 $$F=X^\urcorner:\mathcal{P}\to\mathcal{Q}\text{-}\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$. 显然 $$\Phi([F])=\Phi([X^\urcorner])=[X]$$. 因此 $$\Psi$$ 是满射.
+
+**<u>第三步:</u>** 证明 $$\Psi:\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\overset{\sim}{\to}\op{Iso}(\mathscr{X})$$ 是单射. 设dg函子 $$F,G:\mathcal{P}\to\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 给出的拟函子 $$X_F,X_G$$ 是拟同构的, 我们希望证明 $$F,G$$ 是同伦的. 为此, 我们取 $$\mathbf{D}((\mathcal{P}\otimes\mathcal{Q})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中的一个右屋顶 $$X_F\xleftarrow[\sim]{s}K\xrightarrow[\sim]{f}X_G$$, 其中 $$K$$ 是同伦投射dg $$(\mathcal{P}\otimes\mathcal{Q})$$-$$\mathcal{B}$$-双模. 由[引理1](#两个引理), 对任意 $$P\in\mathcal{P}$$, 都有 $$K(P,-,-)$$ 是同伦投射 $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 因此我们得到了dg函子的dg自然变换图 $$X_F^\urcorner\xleftarrow{s^\urcorner}K^\urcorner\xrightarrow{f^\urcorner}X_G^\urcorner:\mathcal{P}\to\mathcal{Q}\text{-}\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$P\in\mathcal{P}$$, $$s^\urcorner_P,f^\urcorner_P$$ 都是拟同构, 从而是同伦等价, 因此由关于自然同伦等价的[引理](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$F=X_F^\urcorner\sim P^\urcorner\sim X_G^\urcorner=G$$. 结论得证.
+
+**<u>验证关于 $$\mathcal{C}$$ 的自然性:</u>** 设 $$f:\mathcal{C}'\to\mathcal{C}$$ 是一个dg函子, 记 $$\mathcal{P}'=Q(\mathcal{C}')$$, 记 $$\mathscr{X}'$$ 为 $$\mathbf{D}((\mathcal{P}'\otimes\mathcal{Q})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中全体拟函子构成的全子范畴. 我们有如下图表:
+
+$$
+\xymatrix@C=1.4em{
+	\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B}) =
+	\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B}) \ar[r]^-{\Phi} \ar@<3.5em>[d]_{\mathsf{Hqe}(Q(f)\otimes\mathcal{A},\mathcal{B})}&
+	\op{Iso}(\mathscr{X}) \ar@{<-}[r]^-{\Psi} \ar[d]_{(Q(f)\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*}&
+	\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})) \ar@{<-}[rr]^{\mathsf{Hqe}(q_{\mathcal{C}},\cdots)} \ar[d]_{\mathsf{Hqe}(Q(f),\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))}&&
+	\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})) \ar[d]_{\mathsf{Hqe}(f,\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))}\\
+	\mathsf{Hqe}(\mathcal{C}'\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B}) =
+	\mathsf{Hqe}(\mathcal{P}'\otimes\mathcal{A},\mathcal{B}) \ar[r]^-{\Phi'} &
+	\op{Iso}(\mathscr{X}') \ar@{<-}[r]^-{\Psi'}&
+	\mathsf{Hqe}(\mathcal{P}',\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})) \ar@{<-}[rr]^{\mathsf{Hqe}(q_{\mathcal{C}'},\cdots)}&&
+	\mathsf{Hqe}(\mathcal{C}',\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\\
+}
+$$
+
+其中第一行正是我们之前为 $$\mathcal{C}$$ 构造的双射, 而 $$(Q(f)\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*$$ 是限制函子, 它将一个 $$(\mathcal{P}\otimes\mathcal{Q})$$-$$\mathcal{B}$$-双模 $$M=M(-,-,-)$$ 映为一个 $$(\mathcal{P}'\otimes\mathcal{Q})$$-$$\mathcal{B}$$-双模 $$M(Q(f)(-),-,-)$$. 要证关于 $$\mathcal{C}$$ 的自然性, 只需证明上图交换.
+
+- 第一个方块的交换性: 由[定理](#Hqe态射集的刻画)对 $$\mathsf{Hqe}$$ 态射集的刻画, 余纤维替换的自然性, 限制函子的自然性, 不难得出这里的交换性.
+- 第二个方块的交换性: 这里更简单, 因为两个纵向箭头都是限制函子.
+- 第三个方块的交换性: 这最简单, 因为余纤维替换在 $$\mathsf{Hqe}$$ 中是函子性的. **[证毕]**
 
 **[推论]** 我们有一个函子 $$\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$, $$(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 它是 $$\mathsf{Hqe}$$ 的内部Hom函子, 且是 $$\mathsf{dgCat}$$ 的Hom函子 $$\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 的导出函子.
 
-**[证明]**
+**[证明]** 对于给定的dg范畴 $$\mathcal{A},\mathcal{B}$$, 上述定理表明函子 $$\mathsf{Hqe}(-\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})$$ 是可表的, 一个代表对象是 $$\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 由函子 $$\mathsf{Hqe}(-\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})$$ 关于 $$\mathcal{A},\mathcal{B}$$ 的自然性以及Yoneda引理, 可知 $$\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 关于 $$ \mathcal{A},\mathcal{B}$$ 也是自然的, 从而 $$\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B})=\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 是一个二元函子. 并且上述定理说明我们有伴随同构
+
+$$
+\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\overset{\sim}{\to}\mathsf{Hqe}(\mathcal{C},\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B})).
+$$
+
+因此 $$\op{\mathbf{R}Hom}(-,-)$$ 是 $$\mathsf{Hqe}$$ 的内部Hom函子.
 
 ------
