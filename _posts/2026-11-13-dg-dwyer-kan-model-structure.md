@@ -320,7 +320,7 @@ $$
 约定: 
 - 我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$.
 - 记dg范畴 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
-- 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 我们有范畴等价 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\overset{\sim}{\to}\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
+- 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 我们有范畴等价 $$\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})\overset{\sim}{\to}\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$.
 
 ### 两个引理
 
