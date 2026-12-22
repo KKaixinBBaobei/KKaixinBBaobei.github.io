@@ -311,22 +311,22 @@ $$
   - 定义 $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X={}_{F}\mathcal{B}$$, 即 $$X(A,B)=\mathcal{B}(B,FA)$$. 则 $$X(A,-)=\widehat{FA}=F_!(\widehat{A})$$, 可见 $$X$$ 是一个拟函子. 实际上, $$F_!$$ 的定义就是 $$F_!=-\otimes_{\mathcal{A}}{}_{F}\mathcal{B}$$, 因此我们有等式 $$\mathbf{L}F_!=-\otimes^{\mathbf{L}}_{\mathcal{A}}X:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$.
   - $$F$$ 是拟等价, 当且仅当它对应的拟函子 $$X$$ 是上述意义上的拟等价.
 - 记号约定: 给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$.
-  - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$.
-  - 类似地, 记 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为由 $$\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体拟可表dg模构成的dg全子范畴. 记 $$\mathsf{hProj}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$. 我们有Yoneda嵌入函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且容易验证它是一个拟等价. 但需要指出, 一般来说 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 不是拟等价.
-  - 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为由 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中全体右拟可表dg双模构成的dg全子范畴.
+  - 记 $$\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中由全体拟可表右dg模构成的dg全子范畴. Yoneda嵌入dg函子能够余限制为 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 记 $$\mathsf{Mod}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$. 需要指出, 一般来说 $$\Upsilon:\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 不是拟等价.
+  - 记 $$\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$ 为 $$\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中由全体拟可表同伦投射右dg模构成的dg全子范畴. 记 $$\mathsf{hProj}^{\mathrm{qr}}\text{-}\mathcal{B}=\mathrm{Z}^0(\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B})$$. 我们有Yoneda嵌入函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$, 且容易验证它是一个拟等价.
+  - 记 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{rqr}}\text{-}\mathcal{B}$$ 为 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 中由全体右拟可表dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模构成的dg全子范畴, 即全体从 $$\mathcal{A}$$ 到 $$\mathcal{B}$$ 的拟函子构成的dg范畴. 容易看出它关于拟同构封闭, 即若 $$_{\mathcal{A}}X_{\mathcal{B}}$$ 是拟函子且 $$Y$$ 拟同构于 $$X$$, 则 $$Y$$ 也是拟函子.
 
 ## 闭模型结构
 
 约定: 
-- 我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$.
-- 记dg范畴 $$\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$.
-- 记 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 我们有范畴等价 $$\mathrm{H}^0(\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})\overset{\sim}{\to}\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$.
+- 我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$, 并赋予 $$\mathsf{Hqe}$$ 以Töen意义上的对称幺半结构 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$.
+- 记dg范畴 $$\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 则 $$\mathrm{H}^0(\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 就是 $$\mathbf{H}(Q(\mathcal{A})\text{-}\mathsf{hProj}\text{-}\mathcal{B})$$ 中的全体拟函子构成的全子范畴.
+- 记 $$\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 通过取同伦投射分解, 不难证明我们有范畴等价 $$\mathrm{H}^0(\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\overset{\sim}{\to}\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$.
 
 ### 两个引理
 
 **[引理1]** 设 $$\mathcal{A}$$ 是局部余纤维dg范畴, $$P$$ 是同伦投射dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模. 则对任意 $$A\in\mathcal{A}$$, 右dg $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的.
 
-**[证明]** 我们将利用[习题]({{ 'Notes/dg-categories/preliminaries/#习题' | relative_url }})). 任取一个零调dg模 $$N_{\mathcal{B}}$$. 因为 $$\mathcal{A}$$ 是局部余纤维的, 所以对任意 $$A'\in\mathcal{A}$$, $$B\in\mathcal{B}$$, 复形 $$\scHom_\Bbbk(\mathcal{A}(A',A),N(B))$$ 均为零调复形. 可见 $${}_{\mathcal{A}}\op{Free}(N)_{\mathcal{B}}$$ 也是零调dg模. 于是, 由伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P(A,-),N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})}(P,\op{Free}(N))$$ 可知 $$P(A,-)_\mathcal{B}$$ 确为同伦投射的. **[证毕]**
+**[证明]** 我们将利用[习题]({{ 'Notes/dg-categories/preliminaries/#习题' | relative_url }}). 任取一个零调dg模 $$N_{\mathcal{B}}$$. 因为 $$\mathcal{A}$$ 是局部余纤维的, 所以对任意 $$A'\in\mathcal{A}$$, $$B\in\mathcal{B}$$, 复形 $$\scHom_\Bbbk(\mathcal{A}(A',A),N(B))$$ 均为零调复形. 可见 $${}_{\mathcal{A}}\op{Free}(N)_{\mathcal{B}}$$ 也是零调dg模. 于是, 由伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P(A,-),N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})}(P,\op{Free}(N))$$ 可知 $$P(A,-)_\mathcal{B}$$ 确为同伦投射的. **[证毕]**
 
 **[引理2]** 设 $$F: \mathcal{A}\to\mathcal{B}$$ 是一个拟全忠实dg函子. 则对任意dg范畴 $$\mathcal{C}$$, 映射 $$\mathsf{Hqe}(\mathcal{C},F):\mathsf{Hqe}(\mathcal{C},\mathcal{A})\to\mathsf{Hqe}(\mathcal{C},\mathcal{B})$$ 是单射.
 
@@ -349,16 +349,15 @@ $$
 
 ### Hqe态射集的刻画
 
-给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$. 我们有典范映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$, 它将dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 映为复合函子 $$F\circ q_\mathcal{A}:Q(\mathcal{A})\to\mathcal{B}$$ 对应的拟函子.
+给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$. 我们有典范映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$, 它将dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 映为复合函子 $$F\circ q_\mathcal{A}:Q(\mathcal{A})\to\mathcal{B}$$ 对应的拟函子.
 
-**[定理]** 上述典范映射诱导了双射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$, 这里 $$\op{Iso}$$ 是拟函子的拟同构类的集合.
+**[定理]** 上述典范映射诱导了双射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, 这里 $$\op{Iso}$$ 是拟函子的拟同构类的集合.
 
-- 在证明之前, 我们先介绍一个技巧. 我们知道一个dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 就是一个dg函子 $$X:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$. 由伴随, 这等价于一个dg函子 $$X^\urcorner:\mathcal{A}\to\op{Fun}_{\mathrm{dg}}(\mathcal{B}^{\mathrm{op}},\mathcal{C}_{\mathrm{dg}}(\Bbbk))=\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 所以我们有dg同构 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\xrightarrow{\sim}\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B})$$, $$X\mapsto X^\urcorner$$. 特别地, 若 $$X$$ 是拟函子, 则 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$; 若 $$X$$ 还是同伦投射双模且 $$\mathcal{A}$$ 是余纤维dg范畴, 则由[引理1](#两个引理)可知 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 以下证明中将反复用到这个技巧.
+- 在证明之前, 我们先介绍一个技巧. 我们知道一个dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 就是一个dg函子 $$X:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$. 由伴随, 这等价于一个dg函子 $$X^\urcorner:\mathcal{A}\to\op{Fun}_{\mathrm{dg}}(\mathcal{B}^{\mathrm{op}},\mathcal{C}_{\mathrm{dg}}(\Bbbk))=\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 所以我们有dg同构 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\overset{\sim}{\to}\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B})$$, $$X\mapsto X^\urcorner$$. 特别地, 若 $$X$$ 是拟函子, 则 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$; 若 $$X$$ 还是同伦投射双模且 $$\mathcal{A}$$ 是余纤维dg范畴, 则由[引理1](#两个引理)可知 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 以下证明中将反复用到这个技巧.
 
-**[证明]** 为了方便, 我们记 $$\mathcal{Q}=Q(\mathcal{A})$$. 则我们有双射 $$\mathsf{Hqe}(q_{\mathcal{A}},\mathcal{B}):\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{Q},\mathcal{B})$$, 且典范映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 将一个dg函子 $$F:\mathcal{Q}\to\mathcal{B}$$ 映为它对应的拟函子 $${}_F\mathcal{B}$$. 我们的目标是证明这个映射能诱导一个双射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$, $$F\mapsto{}_F\mathcal{B}$$. 证明分为两步: 先证明满射, 后证明单射.
+**[证明]** 为了方便, 我们记 $$\mathcal{Q}=Q(\mathcal{A})$$. 则我们有双射 $$\mathsf{Hqe}(q_{\mathcal{A}},\mathcal{B}):\mathsf{Hqe}(\mathcal{A},\mathcal{B})\to\mathsf{Hqe}(\mathcal{Q},\mathcal{B})$$, 且典范映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 将一个dg函子 $$F:\mathcal{Q}\to\mathcal{B}$$ 映为它对应的拟函子 $${}_F\mathcal{B}$$. 我们的目标是证明这个映射能诱导一个双射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, $$F\mapsto{}_F\mathcal{B}$$. 证明分为两步: 先证明满射, 后证明单射.
 
-**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 因为我们只关心 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 的拟同构类, 所以通过取同伦投射分解, 我们不妨设 $$X$$ 是一个同伦投射的 $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 此时, $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{Q}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 我们得到下图:
-
+**<u>第一步:</u>** 证明复合映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是满射. 为此, 任取拟函子 $$X\in\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 因为我们只关心 $$\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 的拟同构类, 所以通过取同伦投射分解, 我们不妨设 $$X$$ 是一个同伦投射的 $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 此时, $$X$$ 通过伴随给出一个dg函子 $$X^\urcorner:\mathcal{Q}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 我们得到下图:
 $$
 \xymatrix{
 	&\mathcal{B}\ar[d]^{\Upsilon}\\
@@ -394,12 +393,11 @@ $$
 \end{aligned}
 $$
 
-并且由 $$pi_0=pi_1=\id_{\mathcal{Q}}$$ 可知 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*$$ 都是 $$(p\otimes\mathcal{B}^{\mathrm{op}})^*$$ 的拟逆. 上图中的dg函子 $$H$$ 对应于一个拟函子 $$_H\mathcal{B}\in\mathcal{Q}'\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 它关于 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*$$ 的像分别是拟函子 $$X$$ 和 $$_F\mathcal{B}\in\mathbf{D}(\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$. 由拟逆函子的唯一性可知, 在 $$\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$ 中有同构 $$X\cong{}_{F}\mathcal{B}$$. 因此映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是满射.
+并且由 $$pi_0=pi_1=\id_{\mathcal{Q}}$$ 可知 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*$$ 都是 $$(p\otimes\mathcal{B}^{\mathrm{op}})^*$$ 的拟逆. 上图中的dg函子 $$H$$ 对应于一个拟函子 $$Z\in\mathbf{D}(\mathcal{Q}'\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$, 且不难验证 $$Z$$ 关于 $$(i_0\otimes\mathcal{B}^{\mathrm{op}})^*,(i_1\otimes\mathcal{B}^{\mathrm{op}})^*$$ 的像分别是 $$X,{}_F\mathcal{B}\in\mathbf{D}(\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$. 由拟逆函子的唯一性可知, $$X$$ 和 $${}_{F}\mathcal{B}$$ 在 $$\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 中是同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是满射. 结论得证.
 
-由此步的证明还能看出, 若dg函子 $$F,G:\mathcal{Q}\to\mathcal{B}$$ 是同伦的, 则相应的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 能关于同伦关系分解, 给出满射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
+由此步的证明还能看出, 若dg函子 $$F,G:\mathcal{Q}\to\mathcal{B}$$ 是同伦的, 则相应的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的. 因此映射 $$\mathsf{dgCat}(\mathcal{Q},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 能关于同伦关系分解, 给出满射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
 
-**<u>第二步:</u>** 证明 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$ 是单射. 设dg函子 $$F,G:\mathcal{Q}\to\mathcal{B}$$ 给出的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的, 我们希望证明 $$F,G$$ 是同伦的. 将Yoneda嵌入视为dg函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 并考虑下图:
-
+**<u>第二步:</u>** 证明 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是单射. 设dg函子 $$F,G:\mathcal{Q}\to\mathcal{B}$$ 给出的拟函子 $$_F\mathcal{B},{}_G\mathcal{B}$$ 是拟同构的, 我们希望证明 $$F,G$$ 是同伦的. 将Yoneda嵌入视为dg函子 $$\Upsilon:\mathcal{B}\to\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B}$$, 并考虑下图:
 $$
 \xymatrix@C=2.5cm{
 	&\mathcal{B}\ar[d]^{\Upsilon}\\
@@ -414,10 +412,10 @@ $$
 
 ### 内部Hom函子
 
-**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\cong\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}})$$.
+**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\cong\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
 
 **[证明]** 
 
-**[推论]** 我们有一个函子 $$\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$, $$(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}(\mathcal{A},\mathcal{B})_{\mathrm{qe}}$$. 它是 $$\mathsf{Hqe}$$ 的内部Hom函子, 且是 $$\mathsf{dgCat}$$ 的Hom函子 $$\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 的导出函子.
+**[推论]** 我们有一个函子 $$\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$, $$(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 它是 $$\mathsf{Hqe}$$ 的内部Hom函子, 且是 $$\mathsf{dgCat}$$ 的Hom函子 $$\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 的导出函子.
 
 **[证明]**
