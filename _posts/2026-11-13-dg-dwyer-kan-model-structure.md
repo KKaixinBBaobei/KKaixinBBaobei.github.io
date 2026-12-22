@@ -416,7 +416,7 @@ $$
 
 ### 内部Hom函子
 
-**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\overset{\sim}{\to}\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
+**[定理]** 对任意dg范畴 $$\mathcal{A},\mathcal{B},\mathcal{C}$$, 存在关于 $$\mathcal{C}$$ 自然的双射 $$\mathsf{Hqe}(\mathcal{C}\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})\overset{\sim}{\to}\mathsf{Hqe}(\mathcal{C},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$. 
 
 **[证明]** 设 $$\mathcal{P}=Q(\mathcal{C})$$, $$q_{\mathcal{C}}:\mathcal{P}\to\mathcal{C}$$ 是余纤维替换态射. 则 $$\mathsf{Hqe}(q_{\mathcal{C}},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 是双射, 从而我们只需构造双射 $$\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})\overset{\sim}{\to}\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$. 为了方便, 我们记 $$\mathcal{Q}=Q(\mathcal{A})$$, 记 $$\mathscr{X}$$ 为 $$\mathbf{D}((\mathcal{P}\otimes\mathcal{Q})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中全体拟函子构成的全子范畴, 记 $$\op{Iso}(\mathscr{X})$$ 为其同构类的集合. 我们将构造两个双射 $$\mathsf{Hqe}(\mathcal{P}\otimes\mathcal{A},\mathcal{B})\overset{\sim}{\to}\op{Iso}(\mathscr{X})\overset{\sim}{\leftarrow}\mathsf{Hqe}(\mathcal{P},\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$.
 
@@ -495,7 +495,7 @@ $$
 - 第二个方块的交换性: 这里更简单, 因为两个纵向箭头都是限制函子.
 - 第三个方块的交换性: 这最简单, 因为余纤维替换在 $$\mathsf{Hqe}$$ 中是函子性的. **[证毕]**
 
-**[推论]** 我们有一个函子 $$\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$, $$(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 它是 $$\mathsf{Hqe}$$ 的内部Hom函子<!-- , 且是 $$\mathsf{dgCat}$$ 的Hom函子 $$\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 的导出函子 -->.
+**[推论]** 我们有一个函子 $$\op{\mathbf{R}Hom}:\mathsf{Hqe}^{\mathrm{op}}\times\mathsf{Hqe}\to\mathsf{Hqe}$$, $$(\mathcal{A},\mathcal{B})\mapsto\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B}):=\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 它是 $$\mathsf{Hqe}$$ 的内部Hom函子<!-- , 且是 $$\mathsf{dgCat}$$ 的Hom函子 $$\Hom:\mathsf{dgCat}^{\mathrm{op}}\times\mathsf{dgCat}\to\mathsf{dgCat}$$ 的导出函子 -->. 从而 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk,\op{\mathbf{R}Hom})$$ 是一个闭对称幺半范畴.
 
 **[证明]** 对于给定的dg范畴 $$\mathcal{A},\mathcal{B}$$, 上述定理表明函子 $$\mathsf{Hqe}(-\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})$$ 是可表的, 一个代表对象是 $$\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$. 由函子 $$\mathsf{Hqe}(-\otimes^{\mathbf{L}}\mathcal{A},\mathcal{B})$$ 关于 $$\mathcal{A},\mathcal{B}$$ 的自然性以及Yoneda引理, 可知 $$\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 关于 $$ \mathcal{A},\mathcal{B}$$ 也是自然的, 从而 $$\op{\mathbf{R}Hom}(\mathcal{A},\mathcal{B})=\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 是一个二元函子. 并且上述定理说明我们有伴随同构
 
