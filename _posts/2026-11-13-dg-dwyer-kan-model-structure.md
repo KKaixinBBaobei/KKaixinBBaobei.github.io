@@ -326,7 +326,7 @@ $$
 
 **[引理1]** 设 $$\mathcal{A}$$ 是局部余纤维dg范畴, $$P$$ 是同伦投射dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模. 则对任意 $$A\in\mathcal{A}$$, 右dg $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的.
 
-**[证明]** 我们将利用[习题](#取值-自由伴随). 任取一个零调dg模 $$N_{\mathcal{B}}$$. 因为 $$\mathcal{A}$$ 是局部余纤维的, 所以对任意 $$A'\in\mathcal{A}$$, $$B\in\mathcal{B}$$, 复形 $$\scHom_\Bbbk(\mathcal{A}(A',A),N(B))$$ 均为零调复形. 可见 $${}_{\mathcal{A}}\op{Free}(N)_{\mathcal{B}}$$ 也是零调dg模. 于是, 由伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P(A,-),N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})}(P,\op{Free}(N))$$ 可知 $$P(A,-)_\mathcal{B}$$ 确为同伦投射的. **[证毕]**
+**[证明]** 我们将利用[习题]({{ 'Notes/dg-categories/preliminaries/#习题' | relative_url }})). 任取一个零调dg模 $$N_{\mathcal{B}}$$. 因为 $$\mathcal{A}$$ 是局部余纤维的, 所以对任意 $$A'\in\mathcal{A}$$, $$B\in\mathcal{B}$$, 复形 $$\scHom_\Bbbk(\mathcal{A}(A',A),N(B))$$ 均为零调复形. 可见 $${}_{\mathcal{A}}\op{Free}(N)_{\mathcal{B}}$$ 也是零调dg模. 于是, 由伴随同构 $$\Hom_{\mathbf{H}(\mathsf{Mod}\text{-}\mathcal{B})}(P(A,-),N)$$ $$\cong$$ $$\Hom_{\mathbf{H}(\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B})}(P,\op{Free}(N))$$ 可知 $$P(A,-)_\mathcal{B}$$ 确为同伦投射的. **[证毕]**
 
 **[引理2]** 设 $$F: \mathcal{A}\to\mathcal{B}$$ 是一个拟全忠实dg函子. 则对任意dg范畴 $$\mathcal{C}$$, 映射 $$\mathsf{Hqe}(\mathcal{C},F):\mathsf{Hqe}(\mathcal{C},\mathcal{A})\to\mathsf{Hqe}(\mathcal{C},\mathcal{B})$$ 是单射.
 

@@ -234,10 +234,13 @@ math: true
   - $$F_*:\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$ 定义为 $$F_*=\scHom_\mathcal{A}({}_\mathcal{B}\mathcal{B}_\mathcal{A},-)$$;
 
   取 $$\mathrm{Z}^0$$, 我们得到伴随三元组 (仍记为) $$F_!\dashv F^*\dashv F_*:\mathsf{Mod}\text{-}\mathcal{A}\to\mathsf{Mod}\text{-}\mathcal{B}$$.
-- <a id="取值-自由伴随">**[习题]**</a> 给定dg范畴 $$\mathcal{A},\mathcal{B}$$, 选定对象 $$A\in\mathcal{A}$$. 则我们有dg函子的伴随对 $$\op{Eval}\dashv\op{Free}:\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}\to\mathsf{Mod}\text{-}\mathcal{B}$$, 其中
-  - $\op{Eval}:\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}\to\mathsf{Mod}\text{-}\mathcal{B}$ 定义如下. 给定dg $\mathcal{A}$-$\mathcal{B}$-双模 $X$, 令 $\op{Eval}(X)(B)=X(A,B)$;
-  - $\op{Free}:\mathsf{Mod}\text{-}\mathcal{B}\to\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$ 定义如下. 给定右dg $\mathcal{B}$-模 $M$, 有 $\op{Free}(M)(A',B)=\scHom_\Bbbk(\mathcal{A}(A',A),M(B))$.
 - 两个常用同构: 对于 $$A\in\mathcal{A}$$  和左dg $$\mathcal{A}$$-模 $$M$$, 有
   - $$\widehat{A}\otimes_\mathcal{A}M\cong M(A)$$. **[证明]** 对任意 $$\Bbbk$$-复形 $$N$$, 我们有伴随同构 $$\scHom_{\Bbbk}(\widehat{A}\otimes_\mathcal{A}M,N)$$ $$\cong$$ $$\scHom_{\mathcal{A}}(\widehat{A},\scHom_\Bbbk(M,N))$$. 这里 $$\scHom_\Bbbk(M,N)$$ 是一个右dg $$\mathcal{A}$$-模, 因此Yoneda引理给出 $$\scHom_{\mathcal{A}}(\widehat{A},\scHom_\Bbbk(M,N))$$ $$\cong$$ $$\scHom_\Bbbk(M(A),N)$$. **[证毕]**
     - **[推论]** 给定dg函子 $$F:\mathcal{A}\to\mathcal{B}$$, 则 $$F_!(\widehat A)\cong\widehat{F(A)}$$.
   - $$\scHom_{\mathcal{A}}(\mathcal{A}(A,-),M)\cong M(A)$$. (这就是左模版本的dg Yoneda引理.)
+
+# 习题
+
+1. 给定dg范畴 $$\mathcal{A},\mathcal{B}$$, 选定对象 $$A\in\mathcal{A}$$. 则我们有dg函子的伴随对 $$\op{Eval}\dashv\op{Free}:\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}\to\mathsf{Mod}\text{-}\mathcal{B}$$, 其中
+   - $\op{Eval}:\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}\to\mathsf{Mod}\text{-}\mathcal{B}$ 定义如下. 给定dg $\mathcal{A}$-$\mathcal{B}$-双模 $X$, 令 $\op{Eval}(X)(B)=X(A,B)$;
+   - $\op{Free}:\mathsf{Mod}\text{-}\mathcal{B}\to\mathcal{A}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$ 定义如下. 给定右dg $\mathcal{B}$-模 $M$, 有 $\op{Free}(M)(A',B)=\scHom_\Bbbk(\mathcal{A}(A',A),M(B))$.
