@@ -214,3 +214,5 @@ $$
   
   因此在 $$\mathsf{Hqe}$$ 中我们有 $$\pi=\bar q^{-1}\circ\pi'\circ q$$, 其中 $$\bar q$$ 和 $$q$$ 在这里都是可逆的. 于是 $$\pi'$$ 的泛性质通过两个同构传递给了 $$\pi$$.
 - 最后, 我们考虑一般情形. 设 $$\mathcal{A}$$ 是一个任意的dg范畴. 考虑 $$\mathcal{A}$$ 的任意一个同伦平坦分解 $$p:\tilde{\mathcal{A}}\to\mathcal{A}$$, 并按照构造中的方式, 定义 $$\tilde{\mathcal{A}}$$ 的一个dg全子范畴 $$\tilde{\mathcal{B}}$$. 此时dg商函子为右分式 $$Q:\mathcal{A}\xleftarrow{p}\tilde{\mathcal{A}}\xrightarrow{\pi}\tilde{\mathcal{A}}/\tilde{\mathcal{B}}$$. 对任意dg范畴 $$\mathcal{C}$$ 和任意dg函子 $$F:\mathcal{A}\to\mathcal{C}$$, 假设 $$F$$ 零化 $$\mathcal{B}$$, 则 $$F\circ p$$ 零化 $$\tilde{\mathcal{B}}$$, 从而由上一种情形可知, 在 $$\mathsf{Hqe}$$ 中存在唯一的态射 $$\bar F:\tilde{\mathcal{A}}/\tilde{\mathcal{B}}\to\mathcal{C}$$ 使得 $$F\circ p=\bar F\circ\pi$$. 从而在 $$\mathsf{Hqe}$$ 中我们有 $$F=\bar F\circ\pi\circ p^{-1}=\bar F\circ Q$$. **[证毕]**
+
+------

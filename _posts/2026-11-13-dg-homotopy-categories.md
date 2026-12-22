@@ -314,3 +314,5 @@ $$
 - $$\mathsf{Fib}=(\mathsf{Cof}\cap\mathsf{Weq})^\perp$$;
 
 这个模型结构称为 $$\mathsf{Mod}\text{-}\mathcal{A}$$ 上的 **[内射模型结构]**.
+
+------

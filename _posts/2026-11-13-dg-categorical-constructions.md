@@ -103,3 +103,5 @@ math: true
 - $$\mathsf{grCat}$$ 是余完备的. 图表 $$\mathcal{A}:\mathcal{I}\to\mathsf{grCat}$$ 的余极限 $$\colim_\mathcal{I}\mathcal{A}$$ 的刻画与 $$\Bbbk\text{-}\mathsf{Cat}$$ 的情形类似, 但此处应改用分次路范畴 $$\op{grPath}(Q)$$ 以加上分次, 商掉同上的五组关系生成的分次理想.
 - $$\mathsf{dgCat}$$ 是余完备的. 图表 $$\mathcal{A}:\mathcal{I}\to\mathsf{dgCat}$$ 的余极限 $$\colim_\mathcal{I}\mathcal{A}$$ 的刻画与 $$\mathsf{grCat}$$ 的情形类似, 但此处 $$\sim$$ 改为由如上五组关系生成的dg理想.
   - 注: 遗忘函子 $$\mathsf{dgCat}\to\mathsf{grCat}$$ 保持余极限.
+
+------

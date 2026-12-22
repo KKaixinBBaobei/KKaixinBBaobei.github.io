@@ -180,5 +180,4 @@ $$
 
 (3) 只需注意到余单位态射 $$\varepsilon:\mathcal{A}^{\mathrm{pretr}}\to\mathcal{A}$$ 是同构即可. 剩下的都是标准事实的推论, 参见[《Calculus of Fractions and Homotopy Theory》](https://link.springer.com/book/10.1007/978-3-642-85844-4)§1.1. **[证毕]**
 
-
-
+------

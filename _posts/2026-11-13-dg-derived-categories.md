@@ -117,3 +117,5 @@ math: true
 - 例: 给定dg函子 $$F:\mathcal{A\to B}$$, 我们考虑伴随 $$F^*\dashv F_*:\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\to\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{A}$$. 我们将 $$F_*$$ 的右导出函子记为 $$\mathbf{R}F_*:\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{A})\to\mathbf{D}(\mathsf{Mod}\text{-}\mathcal{B})$$. 类似于左导出函子的情形, 我们有如下结论:
   - 我们有伴随三元组 $$\mathbf{L}F_!\dashv F^*\dashv\mathbf{R}F_*$$.
   - 若 $$F$$ 是拟等价, 则 $$\mathbf{L}F_!,F^*,\mathbf{R}F_*$$ 都是三角等价.
+
+------
