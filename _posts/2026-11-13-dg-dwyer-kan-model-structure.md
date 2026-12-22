@@ -431,7 +431,7 @@ $$
 \end{aligned}
 $$
 
-其中方括号代表 $$X_F$$ 的同构类. 我们将证明 $$\Psi$$ 给出了我们所需的双射. 证明分为3步, 大致与前一个[定理](#Hqe态射集的刻画)的证明类似.
+其中方括号代表 $$X_F$$ 的同构类. 我们将证明 $$\Psi$$ 给出了我们所需的双射. 证明分为3步, 大致与前一个[定理](#mathsfhqe-是闭对称幺半范畴)的证明类似.
 
 **<u>第一步:</u>** 证明 $$\Psi$$ 保持同伦类. 设 $$F,G:\mathcal{P}\to\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 是两个同伦的dg函子. 我们取 $$\mathcal{P}$$ 的一个余纤维柱对象$$\mathcal{P}\amalg\mathcal{P}\xrightarrow{i_0+i_1}I\mathcal{P}\xrightarrow[\sim]{p}\mathcal{P}$$ 使得有 $$\mathsf{dgCat}$$ 中的如下交换图
 
@@ -491,7 +491,7 @@ $$
 
 其中第一行正是我们之前为 $$\mathcal{C}$$ 构造的双射, 而 $$(Q(f)\otimes\mathcal{Q}\otimes\mathcal{B}^{\mathrm{op}})^*$$ 是限制函子, 它将一个 $$(\mathcal{P}\otimes\mathcal{Q})$$-$$\mathcal{B}$$-双模 $$M=M(-,-,-)$$ 映为一个 $$(\mathcal{P}'\otimes\mathcal{Q})$$-$$\mathcal{B}$$-双模 $$M(Q(f)(-),-,-)$$. 要证关于 $$\mathcal{C}$$ 的自然性, 只需证明上图交换.
 
-- 第一个方块的交换性: 由[定理](#Hqe态射集的刻画)对 $$\mathsf{Hqe}$$ 态射集的刻画, 余纤维替换的自然性, 限制函子的自然性, 不难得出这里的交换性.
+- 第一个方块的交换性: 由[定理](#mathsfhqe-是闭对称幺半范畴)对 $$\mathsf{Hqe}$$ 态射集的刻画, 余纤维替换的自然性, 限制函子的自然性, 不难得出这里的交换性.
 - 第二个方块的交换性: 这里更简单, 因为两个纵向箭头都是限制函子.
 - 第三个方块的交换性: 这最简单, 因为余纤维替换在 $$\mathsf{Hqe}$$ 中是函子性的. **[证毕]**
 
