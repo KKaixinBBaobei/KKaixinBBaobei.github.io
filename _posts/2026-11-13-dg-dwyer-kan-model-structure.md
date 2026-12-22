@@ -351,7 +351,7 @@ $$
 
 给定dg范畴 $$\mathcal{A}$$ 和 $$\mathcal{B}$$. 我们有典范映射 $$\mathsf{dgCat}(\mathcal{A},\mathcal{B})\to\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$, 它将dg函子 $$F:\mathcal{A}\to\mathcal{B}$$ 映为复合函子 $$F\circ q_\mathcal{A}:Q(\mathcal{A})\to\mathcal{B}$$ 对应的拟函子.
 
-**[定理]** 上述典范映射诱导了双射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, 这里 $$\op{Iso}$$ 是拟函子的拟同构类的集合.
+**[定理]** 上述典范映射诱导了自然的双射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, 这里 $$\op{Iso}$$ 是拟函子的拟同构类的集合.
 
 - 在证明之前, 我们先介绍一个技巧. 我们知道一个dg $$\mathcal{A}$$-$$\mathcal{B}$$-双模 $$X$$ 就是一个dg函子 $$X:\mathcal{A}\otimes\mathcal{B}^{\mathrm{op}}\to\mathcal{C}_{\mathrm{dg}}(\Bbbk)$$. 由伴随, 这等价于一个dg函子 $$X^\urcorner:\mathcal{A}\to\op{Fun}_{\mathrm{dg}}(\mathcal{B}^{\mathrm{op}},\mathcal{C}_{\mathrm{dg}}(\Bbbk))=\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 所以我们有dg同构 $$\mathcal{A}\text{-}\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B}\overset{\sim}{\to}\op{Fun}_{\mathrm{dg}}(\mathcal{A},\mathsf{Mod}_{\mathrm{dg}}\text{-}\mathcal{B})$$, $$X\mapsto X^\urcorner$$. 特别地, 若 $$X$$ 是拟函子, 则 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{Mod}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$; 若 $$X$$ 还是同伦投射双模且 $$\mathcal{A}$$ 是余纤维dg范畴, 则由[引理1](#两个引理)可知 $$X^\urcorner$$ 可以视为一个dg函子 $$X^\urcorner:\mathcal{A}\to\mathsf{hProj}_{\mathrm{dg}}^{\mathrm{qr}}\text{-}\mathcal{B}$$. 以下证明中将反复用到这个技巧.
 
@@ -410,7 +410,9 @@ $$
 由[引理2](#两个引理)可知 $$\Upsilon_*:\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\to\mathsf{Hqe}(\mathcal{Q},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是单射, 所以我们只需证明 $$\Upsilon\circ F,\Upsilon\circ G$$ 是同伦的. 问题转化为证明如下命题:
 - 若dg $$\mathcal{Q}$$-$$\mathcal{B}$$-双模 $$X,Y$$ 是拟同构的, 且对任意 $$A\in\mathcal{Q}$$, 右 $$\mathcal{B}$$-模 $$X(A,-),Y(A,-)$$ 都是同伦投射的, 则dg函子 $$X^\urcorner,Y^\urcorner\in\mathsf{dgCat}(\mathcal{Q},\mathsf{hProj}_{\mathrm{dg}}\text{-}\mathcal{B})$$ 是同伦的.
 
-因为 $$X,Y$$ 是拟同构的, 所以存在 $$\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$ 中的一个右屋顶 $$X\xleftarrow[\sim]{s}P\xrightarrow[\sim]{f}Y$$, 其中 $$P$$ 是同伦投射dg $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 由[引理1](#两个引理), 对任意 $$A\in\mathcal{Q}$$, 右 $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的. 因此我们得到了dg函子的dg自然变换图 $$X^\urcorner\xleftarrow{s^\urcorner}P^\urcorner\xrightarrow{f^\urcorner}Y^\urcorner:\mathcal{Q}\to\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$A\in\mathcal{Q}$$, $$s^\urcorner_A,f^\urcorner_A$$ 都是拟同构, 从而是同伦等价, 因此由关于自然同伦等价的[引理2](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$X^\urcorner\sim P^\urcorner\sim Y^\urcorner$$. **[证毕]**
+因为 $$X,Y$$ 是拟同构的, 所以存在 $$\mathcal{Q}\text{-}\mathsf{Mod}\text{-}\mathcal{B}$$ 中的一个右屋顶 $$X\xleftarrow[\sim]{s}P\xrightarrow[\sim]{f}Y$$, 其中 $$P$$ 是同伦投射dg $$\mathcal{Q}$$-$$\mathcal{B}$$-双模. 由[引理1](#两个引理), 对任意 $$A\in\mathcal{Q}$$, 右 $$\mathcal{B}$$-模 $$P(A,-)$$ 是同伦投射的. 因此我们得到了dg函子的dg自然变换图 $$X^\urcorner\xleftarrow{s^\urcorner}P^\urcorner\xrightarrow{f^\urcorner}Y^\urcorner:\mathcal{Q}\to\mathsf{hProj}\text{-}\mathcal{B}$$. 因为 $$s,f$$ 是拟同构, 所以对任意 $$A\in\mathcal{Q}$$, $$s^\urcorner_A,f^\urcorner_A$$ 都是拟同构, 从而是同伦等价, 因此由关于自然同伦等价的[引理](#路对象)可知 $$s^\urcorner,f^\urcorner$$ 给出了dg函子的同伦 $$X^\urcorner\sim P^\urcorner\sim Y^\urcorner$$. 
+
+**<u>自然性:</u>** 根据构造, 映射 $$\mathsf{Hqe}(\mathcal{Q},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, $$[F]\mapsto[{}_F\mathcal{B}]$$ 显然是自然的, 再由余纤维替换在 $$\mathsf{Hqe}$$ 中的自然性, 可知映射 $$\mathsf{Hqe}(\mathcal{A},\mathcal{B})\xrightarrow{\sim}\op{Iso}(\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$, $$[F]\mapsto[{}_{F\circ q_{\mathcal{A}}}\mathcal{B}]$$ 是自然的. **[证毕]**
 
 ### 内部Hom函子
 
