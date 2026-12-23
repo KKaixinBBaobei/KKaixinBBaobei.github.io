@@ -317,7 +317,7 @@ $$
 
 ## 闭模型结构
 
-约定: 
+本小节的目标是, 证明 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$ 是一个闭幺半范畴. 记号约定: 
 - 我们令 $$\mathcal{A}\otimes^{\mathbf{L}}\mathcal{B}=Q(\mathcal{A})\otimes\mathcal{B}$$, 并赋予 $$\mathsf{Hqe}$$ 以Töen意义上的对称幺半结构 $$(\mathsf{Hqe},\otimes^{\mathbf{L}},\Bbbk)$$.
 - 记dg范畴 $$\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})=Q(\mathcal{A})\text{-}\mathsf{hProj}^{\mathrm{rqr}}_{\mathrm{dg}}\text{-}\mathcal{B}$$. 则 $$\mathrm{H}^0(\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))$$ 就是 $$\mathbf{H}(Q(\mathcal{A})\text{-}\mathsf{hProj}\text{-}\mathcal{B})$$ 中的全体拟函子构成的全子范畴.
 - 记 $$\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$ 为 $$\mathbf{D}(Q(\mathcal{A})\text{-}\mathsf{Mod}\text{-}\mathcal{B})$$ 中由全体拟函子构成的全子范畴. 通过取同伦投射分解, 不难证明我们有范畴等价 $$\mathrm{H}^0(\op{rep}_{\mathrm{dg}}^{\mathrm{qe}}(\mathcal{A},\mathcal{B}))\overset{\sim}{\to}\op{rep}^{\mathrm{qe}}(\mathcal{A},\mathcal{B})$$.
