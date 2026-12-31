@@ -40,7 +40,7 @@ math: true
   - $$\iota_n:\mathcal{S}^n\to\mathcal{D}^{n+1}$$, 这里, $$\iota_n$$ 保持对象不变, 但将态射 $$u$$ 映为 $$dv$$.
 - 我们定义 $$\mathcal{J}_{\mathrm{ec}}$$ 是由下列dg函子构成的集合:
   - $$\rho_n:\Bbbk\oplus\Bbbk\to\mathcal{D}^n$$, $$n\in\mathbb{Z}$$;
-  - $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$, $$n\geq1$$, $$r_1,\cdots,r_n\in\mathbb{Z}$$.
+  - $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$, $$n\geq0$$, $$r_1,\cdots,r_n\in\mathbb{Z}$$.
     - 注: $$I_1(0):\mathcal{M}_1(0)\to\Cone_1^h(0)$$ 可以典范等同于我们熟悉的 $$\sigma:\Bbbk\to\mathcal{K}$$.
 
 ## 等锥模型结构定理
