@@ -11,16 +11,16 @@ math: true
 
 - 在[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})中, 我们用过五个dg范畴 $$\Bbbk,\Bbbk\oplus\Bbbk,\mathcal{S}^n,\mathcal{D}^n,\mathcal{K}$$. 我们将继续使用这些dg范畴, 并沿用当时的记号.
 - 给定 $$n\geq1$$ 个整数 $$r_1,\cdots,r_n$$, 我们定义 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 为由如下dg箭图自由生成的dg范畴:
-    - 顶点: $$n$$ 个顶点 $$1,\cdots,n$$;
-    - 箭向: $$\tilde q_{ij}:j\to i$$ ($$1\leq j<i\leq n$$), 次数为 $$\vert\tilde q_{ij}\vert=r_i-r_j+1$$;
-    - 微分: $$d(\tilde q_{ij})=-\sum_{k=1}^n(-1)^{r_i-r_k}\tilde q_{ik}\tilde q_{kj}$$, $$\forall i,j$$. 约定 $$d(\tilde q_{i+1,i})=0$$.
-      - **[习题]** 验证 $$d^2=0$$.
-    - **[习题]** 设 $$\mathcal{A}$$ 是dg范畴. 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形. **[提示]** 给定一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 我们令 $$E_i=F(i)$$, $$q_{ij}=F(\tilde q_{ij})[r_i-r_j]\in\mathcal{A}(E_j,E_i)[r_i-r_j]^1$$. 请你验证 $$F\mapsto(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$ 是一个一一对应.
-    - 注: 当 $$n=1$$ 时, 不论 $$r_1$$ 是多少, $$\mathcal{M}_1(r_1)$$ 都dg同构于 $$\Bbbk$$. 但上述习题中的双射确实依赖于参数 $$r_1$$.
+  - 顶点: $$n$$ 个顶点 $$1,\cdots,n$$;
+  - 箭向: $$\tilde q_{ij}:j\to i$$ ($$1\leq j<i\leq n$$), 次数为 $$\vert\tilde q_{ij}\vert=r_i-r_j+1$$;
+  - 微分: $$d(\tilde q_{ij})=-\sum_{k=1}^n(-1)^{r_i-r_k}\tilde q_{ik}\tilde q_{kj}$$, $$\forall i,j$$. 约定 $$d(\tilde q_{i+1,i})=0$$.
+    - **[习题]** 验证 $$d^2=0$$.
+  - dg范畴 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 具有如下性质: 设 $$\mathcal{A}$$ 是dg范畴, 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形. 参见[习题1](#习题).
+  - 注: 当 $$n=1$$ 时, 不论 $$r_1$$ 是多少, $$\mathcal{M}_1(r_1)$$ 都dg同构于 $$\Bbbk$$. 但上述习题中的双射确实依赖于参数 $$r_1$$.
 - 令 $$\Cone_n(r_1,\cdots,r_n)$$ 为 $$\Tw(\mathcal{M}_n(r_1,\cdots,r_n))$$ 的一个dg全子范畴, 其对象如下:
-    - 扭曲复形 $$(i,(0))$$ ($$1\leq i\leq n$$), 这里 $$i$$ 是 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 的对象, $$(0)$$ 是零矩阵;
-    - 由恒等dg函子 $$\id:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{M}_n(r_1,\cdots,r_n)$$ 给出的扭曲复形, 记为 $$X_n$$.
-    - 注: 当 $$n=1$$ 时, $$X_1=(1,(0))[r_1]$$. 而进一步, 当 $$r_1=0$$ 时, $$\Cone_1(r_1)\cong\Bbbk$$.
+  - 扭曲复形 $$(i,(0))$$ ($$1\leq i\leq n$$), 这里 $$i$$ 是 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 的对象, $$(0)$$ 是零矩阵;
+  - 由恒等dg函子 $$\id:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{M}_n(r_1,\cdots,r_n)$$ 给出的扭曲复形, 记为 $$X_n$$.
+  - 注: 当 $$n=1$$ 时, $$X_1=(1,(0))[r_1]$$. 而进一步, 当 $$r_1=0$$ 时, $$\Cone_1(r_1)\cong\Bbbk$$.
 
 - 作推出图
 
@@ -170,14 +170,31 @@ $$
 
 **[定理]** 记 $$\mathsf{dgCat}_{\mathrm{DK}}$$ 和 $$\mathsf{dgCat}_{\mathrm{ec}}$$ 分别是带 Dwyer--Kan 模型结构和等锥模型结构的 $$\mathsf{dgCat}$$. 则
 
-- (1) 我们有Quillen伴随 $$\id\dashv\id:\mathsf{dgCat}_{\mathrm{DK}}\to\mathsf{dgCat}_{\mathrm{ec}}$$.
-- (2) 它的导出伴随自然同构于 $$\op{can}\dashv(-)^{\mathrm{pretr}}:\mathsf{Hqe}\to\mathsf{Hec}$$, 其中 $$\op{can}$$ 是典范函子.
-- (3) 右伴随 $$(-)^{\mathrm{pretr}}$$ 是全忠实的, 从而我们有反射局部化 $$\mathsf{Hqe}[\text{ptr.e.}^{-1}]\cong\mathsf{Hec}$$ 以及范畴等价 $$\mathsf{Hqe}_{\mathrm{pretr}}\cong\mathsf{Hec}$$, 其中 $$\mathsf{Hqe}_{\mathrm{pretr}}$$ 是全体预三角dg范畴构成的 $$\mathsf{Hqe}$$ 的全子范畴.
+1. 我们有Quillen伴随 $$\id\dashv\id:\mathsf{dgCat}_{\mathrm{DK}}\to\mathsf{dgCat}_{\mathrm{ec}}$$.
+2. 它的导出伴随自然同构于 $$\op{can}\dashv(-)^{\mathrm{pretr}}:\mathsf{Hqe}\to\mathsf{Hec}$$, 其中 $$\op{can}$$ 是典范函子.
+3. 右伴随 $$(-)^{\mathrm{pretr}}$$ 是全忠实的, 从而我们有反射局部化 $$\mathsf{Hqe}[\text{ptr.e.}^{-1}]\cong\mathsf{Hec}$$ 以及范畴等价 $$\mathsf{Hqe}_{\mathrm{pretr}}\cong\mathsf{Hec}$$, 其中 $$\mathsf{Hqe}_{\mathrm{pretr}}$$ 是全体预三角dg范畴构成的 $$\mathsf{Hqe}$$ 的全子范畴.
 
-**[证明]** (1) 恒等函子当然是伴随对. 且显然 $$\id:\mathsf{dgCat}_{\mathrm{DK}}\to\mathsf{dgCat}_{\mathrm{ec}}$$ 保持余纤维化 (因为 $$\mathcal{I}_{\mathrm{DK}}=\mathcal{I}_{\mathrm{ec}}$$) 和平凡余纤维化 (因为 $$\mathsf{Weq}_{\mathrm{DW}}\subseteq\mathsf{Weq}_{\mathrm{ec}}$$). 所以这是一个Quillen伴随.
+**[证明]**
 
-(2) 根据导出伴随对的定义, 左伴随 $$\id$$ 的左导出函子是先作余纤维替换, 再复合局部化函子. 但两个模型结构具有相同的余纤维化、平凡纤维化、余纤维替换, 所以在自然同构意义下, 左导出函子就是恒等函子复合局部化函子 $$\mathop{can}$$. 类似地, 右伴随是先取预三角包络再局部化. 这就是所声称的伴随对.
+1. 恒等函子当然构成伴随对. 且显然 $$\id:\mathsf{dgCat}_{\mathrm{DK}}\to\mathsf{dgCat}_{\mathrm{ec}}$$ 保持余纤维化 (因为 $$\mathcal{I}_{\mathrm{DK}}=\mathcal{I}_{\mathrm{ec}}$$) 和平凡余纤维化 (因为 $$\mathsf{Weq}_{\mathrm{DW}}\subseteq\mathsf{Weq}_{\mathrm{ec}}$$). 所以这是一个Quillen伴随.
+2. 根据导出伴随对的定义, 左伴随 $$\id$$ 的左导出函子是先作余纤维替换, 再复合局部化函子. 但两个模型结构具有相同的余纤维化、平凡纤维化、余纤维替换, 所以在自然同构意义下, 左导出函子就是恒等函子复合局部化函子 $$\mathop{can}$$. 类似地, 右伴随是先取预三角包络再局部化. 这就是所声称的伴随对.
+3. 只需注意到余单位态射 $$\varepsilon:\mathcal{A}^{\mathrm{pretr}}\to\mathcal{A}$$ 是同构即可. 剩下的都是标准事实的推论, 参见[《Calculus of Fractions and Homotopy Theory》](https://link.springer.com/book/10.1007/978-3-642-85844-4)§1.1. **[证毕]**
 
-(3) 只需注意到余单位态射 $$\varepsilon:\mathcal{A}^{\mathrm{pretr}}\to\mathcal{A}$$ 是同构即可. 剩下的都是标准事实的推论, 参见[《Calculus of Fractions and Homotopy Theory》](https://link.springer.com/book/10.1007/978-3-642-85844-4)§1.1. **[证毕]**
+# 习题
+
+1. 设 $$\mathcal{A}$$ 是dg范畴. 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形.
+
+   **[证明]** 给定一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 我们定义一个扭曲复形 $$E$$, 使得 $$E_i=F(i)$$, $$q_{ij}=F(\tilde q_{ij})[r_i-r_j]\in\mathcal{A}(E_j,E_i)[r_i-r_j]^1$$. 我们来验证 $$F\mapsto E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$ 是双射.
+   - 良定义性: 首先证明 $$E$$ 是一个扭曲复形. 为此, 必须验证 $$q$$ 满足Maurer--Cartan方程 $$d(q)+q^2=0$$. 我们有
+     $$
+     (d(q))_{ij}
+     =d(F(\tilde q_{ij})[r_i-r_j])
+     =(-1)^{r_i-r_j}F(d\tilde q_{ij})[r_i-r_j],\\
+     (q^2)_{ij}
+     =\sum_{k=1}^nF(\tilde q_{ik})[r_i-r_k]\operatorname{\tilde\circ}F(\tilde q_{kj})[r_k-r_j]
+     =\sum_{k=1}^n(-1)^{r_k-r_j}F(\tilde q_{ik}\tilde q_{kj})[r_i-r_j].
+     $$
+     于是由 $$d\tilde q_{ij}$$ 的定义可知 $$d(q)+q^2=0$$. 得证.
+   - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 保持复合. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
 
 ------
