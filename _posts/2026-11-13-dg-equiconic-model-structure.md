@@ -35,10 +35,6 @@ math: true
   我们记 $$\Cone^h_n(r_1,\cdots,r_n)$$ 为所得推出范畴的一个全子范畴, 其对象是扭曲复形 $$(i,0)\in\Cone_n(r_1,\cdots,r_n)$$ ($$1\leq i\leq n$$) 和 $$2\in\mathcal{K}$$ 在推出中的像对象. 这些对象在 $$\Cone^h_n(r_1,\cdots,r_n)$$ 中的像仍记为 $$(i,0)$$ 和 $$2$$.
   - 我们有典范dg函子 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$, $$i\mapsto(i,(0))$$. 它是一个忠实函子, 但一般不是全函子.
   - dg函子 $$I_n(r_1,\cdots,r_n)$$ 具有如下性质: 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A\}$$.
-  - **[习题]** 当 $$n=1$$ 时, 我们有 $$\Cone^h_1(r_1)\cong\mathcal{K}_{-r_1}$$. 这里 $$\mathcal{K}_n$$ 为由dg箭图 <span markdown="0">$$\begin{xy}(0,0)*+{1}="1",(30,0)*+{2}="2",\ar@<2.5pt> "1";"2" |\alpha\ar@<2.5pt> "2";"1" ^\beta\ar@(dl,ul) "1";"1" ^{h_1}\ar@(ur,dr) "2";"2" ^{h_2}\ar@/^1.5em/"1";"2" ^\gamma\end{xy}$$</span> 生成的dg范畴, 其中:
-    - $$\vert\alpha\vert=n$$, $$\vert\beta\vert=-n$$, $$\vert h_1\vert=\vert h_2\vert=-1$$, $$\vert\gamma\vert=n-2$$;
-    - $$d(\alpha)=0$$, $$d(\beta)=0$$;
-    - $$d(h_1)=\beta\circ\alpha-\id_1$$, $$(-1)^nd(h_2)=\id_2-\alpha\circ\beta$$, $$(-1)^nd(\gamma)=-h_2\circ\alpha-\alpha\circ h_1$$.
 - 我们定义 $$\mathcal{I}_{\mathrm{ec}}$$ 是由下列dg函子构成的集合:
   - $$\varnothing\to\Bbbk$$, 其中 $$\varnothing$$ 是空范畴;
   - $$\iota_n:\mathcal{S}^n\to\mathcal{D}^{n+1}$$, 这里, $$\iota_n$$ 保持对象不变, 但将态射 $$u$$ 映为 $$dv$$.
@@ -205,6 +201,9 @@ $$
    - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2)=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$. 在对象上, $$G(1)=E$$, $$G(2)=A$$. 在态射上, $$G(\alpha)=(F(\alpha\circ u_1),\cdots,F(\alpha\circ u_n))$$, $$G(\beta)=(F(v_1\circ\beta),\cdots,F(v_n\circ\beta))^{\mathrm{T}}$$, $$G(h_1)=(F(v_i\circ h_1\circ u_j))_{i,j}$$, $$G(h_2)=F(h_2)$$, $$G(\gamma)=(F(\gamma\circ u_1),\cdots,F(\gamma\circ u_n))$$. 不难验证 $$G$$ 是一个dg函子, 从而我们得到了一个良定义的映射 $$\tilde F\mapsto G$$.
    - 给定一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A$$. 我们直接取 $$G$$ 与dg函子 $$\Bbbk\to\mathcal{K}$$, $$1\mapsto1$$ 的推出 $$\Cone_n(r_1,\cdots,r_n)\amalg_\Bbbk\mathcal{K}\to\mathcal{A}$$, 并取它的限制 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 我们就定义了一个映射 $$G\mapsto\tilde F$$.
    - 不难验证上述两个映射是互逆的. **[证毕]**
-
+3. 当 $$n=1$$ 时, 我们有 $$\Cone^h_1(r_1)\cong\mathcal{K}_{-r_1}$$. 这里 $$\mathcal{K}_n$$ 为由dg箭图 <span markdown="0">$$\begin{xy}(0,0)*+{1}="1",(30,0)*+{2}="2",\ar@<2.5pt> "1";"2" |\alpha\ar@<2.5pt> "2";"1" ^\beta\ar@(dl,ul) "1";"1" ^{h_1}\ar@(ur,dr) "2";"2" ^{h_2}\ar@/^1.5em/"1";"2" ^\gamma\end{xy}$$</span> 生成的dg范畴, 其中:
+   - $$\vert\alpha\vert=n$$, $$\vert\beta\vert=-n$$, $$\vert h_1\vert=\vert h_2\vert=-1$$, $$\vert\gamma\vert=n-2$$;
+   - $$d(\alpha)=0$$, $$d(\beta)=0$$;
+   - $$d(h_1)=\beta\circ\alpha-\id_1$$, $$(-1)^nd(h_2)=\id_2-\alpha\circ\beta$$, $$(-1)^nd(\gamma)=-h_2\circ\alpha-\alpha\circ h_1$$.
 
 ------
