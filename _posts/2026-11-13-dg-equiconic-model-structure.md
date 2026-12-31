@@ -195,12 +195,16 @@ $$
      
      于是由 $$d\tilde q_{ij}$$ 的定义可知 $$d(q)+q^2=0$$. 得证.
    - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 与微分相同. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
-2. 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A\}$$.
+2. 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2_{\mathcal{K}}\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A\}$$.
 
-   **[证明]** 记 $$u_i:(i,(0))\to X_n$$, $$v_i:X_n\to(i,(0))$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射.
-   - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2)=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$. 在对象上, $$G(1)=E$$, $$G(2)=A$$. 在态射上, $$G(\alpha)=(F(\alpha\circ u_1),\cdots,F(\alpha\circ u_n))$$, $$G(\beta)=(F(v_1\circ\beta),\cdots,F(v_n\circ\beta))^{\mathrm{T}}$$, $$G(h_1)=(F(v_i\circ h_1\circ u_j))_{i,j}$$, $$G(h_2)=F(h_2)$$, $$G(\gamma)=(F(\gamma\circ u_1),\cdots,F(\gamma\circ u_n))$$. 不难验证 $$G$$ 是一个dg函子, 从而我们得到了一个良定义的映射 $$\tilde F\mapsto G$$.
-   - 给定一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A$$. 我们直接取 $$G$$ 与dg函子 $$\Bbbk\to\mathcal{K}$$, $$1\mapsto1$$ 的推出 $$\Cone_n(r_1,\cdots,r_n)\amalg_\Bbbk\mathcal{K}\to\mathcal{A}$$, 并取它的限制 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 我们就定义了一个映射 $$G\mapsto\tilde F$$.
-   - 不难验证上述两个映射是互逆的. **[证毕]**
+   **[证明]** 先做一些准备工作. 记 $$u_i=(0,\cdots,\id_{i}[r_i],0,\cdots,0)^{\mathrm{T}}:(i,(0))\to X_n$$, $$v_i=(0,\cdots,(-1)^{r_i}\id_{i}[-r_i],0,\cdots,0)^{\mathrm{T}}:X_n\to(i,(0))$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射. 不难验证 $$|u_i|=-r_i$$, $$|v_i|=r_i$$, 且 $$v_iu_j=\delta_{ij}\id_i$$, $$\sum_{i=1}^nu_iv_i=\id_{X_n}$$, 这里的乘积采用扭曲复合; $$v_i$$ 定义中的符号正是为了抵消扭曲复合所产生的符号.
+   - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2)=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$:
+     - 在对象上, $$G(1)=E$$, $$G(2)=A$$;
+     - 在态射上, $$G(\alpha)=(\tilde F(\alpha\circ u_1)[-r_1],\cdots,\tilde F(\alpha\circ u_n)[-r_n])$$, $$G(\beta)=(\tilde F(v_1\circ\beta)[r_1],\cdots,\tilde F(v_n\circ\beta)[r_n])^{\mathrm{T}}$$, $$G(h_1)=((-1)^{r_j}\tilde F(v_i\circ h_1\circ u_j)[r_i-r_j])_{i,j}$$, $$G(h_2)=\tilde F(h_2)$$, $$G(\gamma)=(\tilde F(\gamma\circ u_1)[-r_1],\cdots,\tilde F(\gamma\circ u_n)[-r_n])$$.
+   
+     不难验证 $$G$$ 是一个dg函子, 从而我们得到了一个良定义的映射 $$\tilde F\mapsto G$$.
+   - 给定一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A$$. 则 $$E$$ 确定了一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 我们直接作 $$F$$ 与dg函子 $$\Bbbk\to\mathcal{K}$$, $$1\mapsto1_{\mathcal{K}}$$ 的推出 $$\Cone_n(r_1,\cdots,r_n)\amalg_\Bbbk\mathcal{K}\to\mathcal{A}$$, 再取限制 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 这样就定义了一个映射 $$G\mapsto\tilde F$$.
+   - 经过一个繁琐的验证, 可知上述两个映射是互逆的. **[证毕]**
 3. 当 $$n=1$$ 时, 我们有 $$\Cone^h_1(r_1)\cong\mathcal{K}_{-r_1}$$. 这里 $$\mathcal{K}_n$$ 为由dg箭图 <span markdown="0">$$\begin{xy}(0,0)*+{1}="1",(30,0)*+{2}="2",\ar@<2.5pt> "1";"2" |\alpha\ar@<2.5pt> "2";"1" ^\beta\ar@(dl,ul) "1";"1" ^{h_1}\ar@(ur,dr) "2";"2" ^{h_2}\ar@/^1.5em/"1";"2" ^\gamma\end{xy}$$</span> 生成的dg范畴, 其中:
    - $$\vert\alpha\vert=n$$, $$\vert\beta\vert=-n$$, $$\vert h_1\vert=\vert h_2\vert=-1$$, $$\vert\gamma\vert=n-2$$;
    - $$d(\alpha)=0$$, $$d(\beta)=0$$;
