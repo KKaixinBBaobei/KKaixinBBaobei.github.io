@@ -53,9 +53,11 @@ math: true
   - $$F$$ 是hecfibration[^hecfibration]: 对任意扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 任意对象 $$Y'\in\mathcal{B}$$ 以及任意同伦等价 $$f':F(E)\to Y'$$, 存在对象 $$Y\in\mathcal{A}$$ 和同伦等价 $$f:E\to Y$$, 使得 $$F(f)=f'$$.
 - $$\mathsf{Cof}_{\mathrm{ec}}={}^\perp(\mathsf{Fib}_{\mathrm{ec}}\cap\mathsf{Weq}_{\mathrm{ec}})$$.
 
-并且这个Quillen模型结构是由 $$\mathcal{I}_{\mathrm{ec}},\mathcal{J}_{\mathrm{ec}}$$ 余纤维生成的.
+并且这个Quillen模型结构是由 $$\mathcal{I}_{\mathrm{ec}},\mathcal{J}_{\mathrm{ec}}$$ 余纤维生成的[^2].
 
 [^hecfibration]: 这同样是改编isofibration的生造词. 前缀“hec”是homotopy equiconic的简写 (中文可以译为“同伦等锥”), 意思是同伦等价于一个扭曲复形.
+
+[^2]: $$\mathcal{J}_{\mathrm{ec}}$$ 中的成员 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$ 与预三角dg结构的关系可以这样理解: $$I_0$$ 对应于可缩对象, $$I_1(r_1)$$ 对应于同伦意义下的平移, 而当 $$n\geq2$$ 时 $$I_n(r_1,\cdots,r_n)$$ 给出了同伦意义下的迭代映射锥.
 
 **[证明策略]** 我们将运用Mark Hovey《Model Categories》定理2.1.19. 具体地, 我们将证明:
 
