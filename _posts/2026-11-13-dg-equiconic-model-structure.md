@@ -199,5 +199,12 @@ $$
      
      于是由 $$d\tilde q_{ij}$$ 的定义可知 $$d(q)+q^2=0$$. 得证.
    - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 保持复合. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
+2. 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A\}$$.
+
+   **[证明]** 记 $$u_i:(i,(0))\to X_n$$, $$v_i:(i,(0))\to X_n$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射.
+   - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2)=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$. 在对象上, $$G(1)=E$$, $$G(2)=A$$. 在态射上, $$G(\alpha)=(F(\alpha\circ u_1),\cdots,F(\alpha\circ u_n))$$, $$G(\beta)=(F(v_1\circ\beta),\cdots,F(v_n\circ\beta))^{\mathrm{T}}$$, $$G(h_1)=(F(v_i\circ h_1\circ u_j))_{i,j}$$, $$G(h_2)=F(h_2)$$, $$G(\gamma)=(F(\gamma\circ u_1),\cdots,F(\gamma\circ u_n))$$. 不难验证 $$G$$ 是一个dg函子, 从而我们得到了一个良定义的映射 $$\tilde F\mapsto G$$.
+   - 给定一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A$$. 我们直接取 $$G$$ 与dg函子 $$\Bbbk\to\mathcal{K}$$, $$1\mapsto1$$ 的推出 $$\Cone_n(r_1,\cdots,r_n)\amalg_\Bbbk\mathcal{K}\to\mathcal{A}$$, 并取它的限制 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 我们就定义了一个映射 $$G\mapsto\tilde F$$.
+   - 不难验证上述两个映射是互逆的. **[证毕]**
+
 
 ------
