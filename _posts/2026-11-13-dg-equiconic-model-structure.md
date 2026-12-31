@@ -186,6 +186,7 @@ $$
 
    **[证明]** 给定一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 我们定义一个扭曲复形 $$E$$, 使得 $$E_i=F(i)$$, $$q_{ij}=F(\tilde q_{ij})[r_i-r_j]\in\mathcal{A}(E_j,E_i)[r_i-r_j]^1$$. 我们来验证 $$F\mapsto E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$ 是双射.
    - 良定义性: 首先证明 $$E$$ 是一个扭曲复形. 为此, 必须验证 $$q$$ 满足Maurer--Cartan方程 $$d(q)+q^2=0$$. 我们有
+     
      $$
      (d(q))_{ij}
      =d(F(\tilde q_{ij})[r_i-r_j])
@@ -194,6 +195,7 @@ $$
      =\sum_{k=1}^nF(\tilde q_{ik})[r_i-r_k]\operatorname{\tilde\circ}F(\tilde q_{kj})[r_k-r_j]
      =\sum_{k=1}^n(-1)^{r_k-r_j}F(\tilde q_{ik}\tilde q_{kj})[r_i-r_j].
      $$
+     
      于是由 $$d\tilde q_{ij}$$ 的定义可知 $$d(q)+q^2=0$$. 得证.
    - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 保持复合. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
 
