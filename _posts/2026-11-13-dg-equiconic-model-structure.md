@@ -18,10 +18,10 @@ math: true
   - 约定 $$\mathcal{M}_0=\varnothing$$.
   - dg范畴 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 具有如下性质: 设 $$\mathcal{A}$$ 是dg范畴, 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形. 参见[习题1](#习题).
   - 注: 当 $$n=1$$ 时, 不论 $$r_1$$ 是多少, $$\mathcal{M}_1(r_1)$$ 都dg同构于 $$\Bbbk$$. 但上述习题中的双射确实依赖于参数 $$r_1$$.
-- 令 $$\Cone_n(r_1,\cdots,r_n)$$ 为 $$\Tw(\mathcal{M}_n(r_1,\cdots,r_n))$$ 的一个dg全子范畴, 其对象如下:
+- 对于 $$n\geq0$$, 令 $$\Cone_n(r_1,\cdots,r_n)$$ 为 $$\Tw(\mathcal{M}_n(r_1,\cdots,r_n))$$ 的一个dg全子范畴, 其对象如下:
   - 扭曲复形 $$(i,(0))$$ ($$1\leq i\leq n$$), 这里 $$i$$ 是 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 的对象, $$(0)$$ 是零矩阵. 为了方便, 我们将对象 $$(i,(0))$$ 就简单记为 $$i$$;
   - 由恒等dg函子 $$\id:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{M}_n(r_1,\cdots,r_n)$$ 给出的扭曲复形, 记为 $$X_n$$.
-  - 注: 当 $$n=1$$ 时, $$X_1=1[r_1]$$. 而进一步, 当 $$r_1=0$$ 时, $$\Cone_1(r_1)\cong\Bbbk$$.
+  - 注: 当 $$n=0$$ 时, $$\Cone_0$$ 是零dg范畴. 当 $$n=1$$ 时, $$X_1=1[r_1]$$, 进一步当 $$r_1=0$$ 时, $$\Cone_1(r_1)\cong\Bbbk$$.
 - 作推出图
 
   $$
@@ -32,6 +32,7 @@ math: true
   $$
 
   我们记 $$\Cone^h_n(r_1,\cdots,r_n)$$ 为所得推出范畴的一个全子范畴, 其对象是扭曲复形 $$i\in\Cone_n(r_1,\cdots,r_n)$$, $$1\leq i\leq n$$, 以及 $$2_{\mathcal{K}}$$ 在推出中的像对象. 这些对象在 $$\Cone^h_n(r_1,\cdots,r_n)$$ 中的像仍记为 $$i$$ 和 $$2_{\mathcal{K}}$$.
+  - 当 $$n=0$$ 时, $$\Cone^h_0$$ 同构于如下dg范畴: 只有一个对象 $$Z$$, 其自同态dg代数是由一个 $$(-1)$$-次态射 $$h_Z$$ 自由生成的, 且 $$d(h_Z)=\id_Z$$.
   - 我们有典范dg函子 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$, $$i\mapsto i$$. 它是一个忠实函子, 但一般不是全函子.
   - dg函子 $$I_n(r_1,\cdots,r_n)$$ 具有如下性质: 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2_{\mathcal{K}}\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A\}$$. 参见[习题2](#习题).
 - 我们定义 $$\mathcal{I}_{\mathrm{ec}}$$ 是由下列dg函子构成的集合:
@@ -198,7 +199,7 @@ $$
    - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 与微分相同. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
 2. 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2_{\mathcal{K}}\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A\}$$.
 
-   **[证明]** 先做一些准备工作. 记 $$u_i=(0,\cdots,\id_{i}[r_i],0,\cdots,0)^{\mathrm{T}}:i\to X_n$$, $$v_i=(0,\cdots,(-1)^{r_i}\id_{i}[-r_i],0,\cdots,0)^{\mathrm{T}}:X_n\to i$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射. 不难验证 $$\vert u_i\vert=-r_i$$, $$\vert v_i\vert=r_i$$, 且 $$v_iu_j=\delta_{ij}\id_i$$, $$\sum_{i=1}^nu_iv_i=\id_{X_n}$$, 这里的乘积采用扭曲复合; $$v_i$$ 定义中的符号正是为了抵消扭曲复合所产生的符号.
+   **[证明]** $$n=0$$ 的情形留给读者, 下面假设 $$n\geq1$$. 先做一些准备工作. 记 $$u_i=(0,\cdots,\id_{i}[r_i],0,\cdots,0)^{\mathrm{T}}:i\to X_n$$, $$v_i=(0,\cdots,(-1)^{r_i}\id_{i}[-r_i],0,\cdots,0)^{\mathrm{T}}:X_n\to i$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射. 不难验证 $$\vert u_i\vert=-r_i$$, $$\vert v_i\vert=r_i$$, 且 $$v_iu_j=\delta_{ij}\id_i$$, $$\sum_{i=1}^nu_iv_i=\id_{X_n}$$, 这里的乘积采用扭曲复合; $$v_i$$ 定义中的符号正是为了抵消扭曲复合所产生的符号.
    - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2_{\mathcal{K}})=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$:
      - 在对象上, $$G(1_{\mathcal{K}})=E$$, $$G(2_{\mathcal{K}})=A$$;
      - 在态射上, $$G(\alpha)=(\tilde F(\alpha\circ u_1)[-r_1],\cdots,\tilde F(\alpha\circ u_n)[-r_n])$$, $$G(\beta)=(\tilde F(v_1\circ\beta)[r_1],\cdots,\tilde F(v_n\circ\beta)[r_n])^{\mathrm{T}}$$, $$G(h_1)=((-1)^{r_j}\tilde F(v_i\circ h_1\circ u_j)[r_i-r_j])_{i,j}$$, $$G(h_2)=\tilde F(h_2)$$, $$G(\gamma)=(\tilde F(\gamma\circ u_1)[-r_1],\cdots,\tilde F(\gamma\circ u_n)[-r_n])$$.
