@@ -25,14 +25,14 @@ math: true
 
   $$
   \xymatrix{
-  	\Bbbk \ar[r]^{1_\Bbbk\mapsto X_n}\ar[d]_{1_\Bbbk\mapsto1_{\mathcal{K}}} & \Cone_n(r_1,\cdots,r_n)\ar[d]\\
+  	\Bbbk \ar[r]^-{1_\Bbbk\mapsto X_n}\ar[d]_{1_\Bbbk\mapsto1_{\mathcal{K}}} & \Cone_n(r_1,\cdots,r_n)\ar[d]\\
   	\mathcal{K} \ar[r] & \Cone_n(r_1,\cdots,r_n)\amalg_\Bbbk\mathcal{K}.
   }
   $$
 
-  我们记 $$\Cone^h_n(r_1,\cdots,r_n)$$ 为所得推出范畴的一个全子范畴, 其对象是扭曲复形 $$(i,0)\in\Cone_n(r_1,\cdots,r_n)$$ ($$1\leq i\leq n$$) 和 $$2\in\mathcal{K}$$ 在推出中的像对象. 这些对象在 $$\Cone^h_n(r_1,\cdots,r_n)$$ 中的像仍记为 $$(i,0)$$ 和 $$2$$.
-  - 我们有典范dg函子 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$, $$i\mapsto(i,(0))$$. 它是一个忠实函子, 但一般不是全函子.
-  - dg函子 $$I_n(r_1,\cdots,r_n)$$ 具有如下性质: 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A\}$$. 参见[习题2](#习题).
+  我们记 $$\Cone^h_n(r_1,\cdots,r_n)$$ 为所得推出范畴的一个全子范畴, 其对象是扭曲复形 $$i\in\Cone_n(r_1,\cdots,r_n)$$, $$1\leq i\leq n$$, 以及 $$2_{\mathcal{K}}$$ 在推出中的像对象. 这些对象在 $$\Cone^h_n(r_1,\cdots,r_n)$$ 中的像仍记为 $$i$$ 和 $$2_{\mathcal{K}}$$.
+  - 我们有典范dg函子 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$, $$i\mapsto i$$. 它是一个忠实函子, 但一般不是全函子.
+  - dg函子 $$I_n(r_1,\cdots,r_n)$$ 具有如下性质: 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2_{\mathcal{K}}\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A\}$$. 参见[习题2](#习题).
 - 我们定义 $$\mathcal{I}_{\mathrm{ec}}$$ 是由下列dg函子构成的集合:
   - $$\varnothing\to\Bbbk$$, 其中 $$\varnothing$$ 是空范畴;
   - $$\iota_n:\mathcal{S}^n\to\mathcal{D}^{n+1}$$, 这里, $$\iota_n$$ 保持对象不变, 但将态射 $$u$$ 映为 $$dv$$.
