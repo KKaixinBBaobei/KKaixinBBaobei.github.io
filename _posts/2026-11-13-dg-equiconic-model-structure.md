@@ -50,7 +50,7 @@ math: true
 - $$\mathsf{Weq}_{\mathrm{ec}}$$ 的成员 $$F:\mathcal{A}\to\mathcal{B}$$ 是全体 **[预三角等价]** (即 $$F^{\mathrm{tr}}:\mathcal{A}^{\mathrm{tr}}\to\mathcal{B}^{\mathrm{tr}}$$ 是三角等价).
 - $$\mathsf{Fib}_{\mathrm{ec}}$$ 的成员刻画如下: 一个dg函子 $$F:\mathcal{A\to B}$$ 是纤维化, 当且仅当
   - $$F$$ 是全函子;
-  - $$F$$ 是hecfibration[^hecfibration]: 对任意扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 任意对象 $$Y'\in\mathcal{B}$$ 以及任意同伦等价 $$f':F(E)\to Y'$$, 存在对象 $$Y\in\mathcal{A}$$ 和同伦等价 $$f:E\to Y$$, 使得 $$F(f)=f'$$.
+  - $$F$$ 是hecfibration[^hecfibration]: 对任意扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$ (允许为空), 任意对象 $$Y'\in\mathcal{B}$$ 以及任意同伦等价 $$f':F(E)\to Y'$$, 存在对象 $$Y\in\mathcal{A}$$ 和同伦等价 $$f:E\to Y$$, 使得 $$F(f)=f'$$.
 - $$\mathsf{Cof}_{\mathrm{ec}}={}^\perp(\mathsf{Fib}_{\mathrm{ec}}\cap\mathsf{Weq}_{\mathrm{ec}})$$.
 
 并且这个Quillen模型结构是由 $$\mathcal{I}_{\mathrm{ec}},\mathcal{J}_{\mathrm{ec}}$$ 余纤维生成的[^2].
