@@ -9,7 +9,7 @@ math: true
 
 ## 余纤维生成类
 
-- 在[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})中, 我们用过五个dg范畴 $$\Bbbk,\Bbbk\oplus\Bbbk,\mathcal{S}^n,\mathcal{D}^n,\mathcal{K}$$. 我们将继续使用这些dg范畴, 并沿用当时的记号.
+- 在[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})中, 我们用过五个dg范畴 $$\Bbbk,\Bbbk\oplus\Bbbk,\mathcal{S}^n,\mathcal{D}^n,\mathcal{K}$$. 我们将继续使用这些dg范畴, 并沿用当时的记号. 由于这些范畴的对象都被记为 $$1$$ 或 $$2$$, 有时我们加上下标以区分该对象属于哪个范畴, 例如我们可以记 $$2_{\mathcal{K}}\in\mathcal{K}$$.
 - 给定 $$n\geq1$$ 个整数 $$r_1,\cdots,r_n$$, 我们定义 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 为由如下dg箭图自由生成的dg范畴:
   - 顶点: $$n$$ 个顶点 $$1,\cdots,n$$;
   - 箭向: $$\tilde q_{ij}:j\to i$$ ($$1\leq j<i\leq n$$), 次数为 $$\vert\tilde q_{ij}\vert=r_i-r_j+1$$;
@@ -194,7 +194,7 @@ $$
      $$
      
      于是由 $$d\tilde q_{ij}$$ 的定义可知 $$d(q)+q^2=0$$. 得证.
-   - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 保持复合. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
+   - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 与微分相同. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
 2. 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto A\}$$.
 
    **[证明]** 记 $$u_i:(i,(0))\to X_n$$, $$v_i:X_n\to(i,(0))$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射.
