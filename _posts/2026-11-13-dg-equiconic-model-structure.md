@@ -15,6 +15,7 @@ math: true
   - 箭向: $$\tilde q_{ij}:j\to i$$ ($$1\leq j<i\leq n$$), 次数为 $$\vert\tilde q_{ij}\vert=r_i-r_j+1$$;
   - 微分: $$d(\tilde q_{ij})=-\sum_{k=1}^n(-1)^{r_i-r_k}\tilde q_{ik}\tilde q_{kj}$$, $$\forall i,j$$. 约定 $$d(\tilde q_{i+1,i})=0$$.
     - **[习题]** 验证 $$d^2=0$$.
+  - 约定 $$\mathcal{M}_0=\varnothing$$.
   - dg范畴 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 具有如下性质: 设 $$\mathcal{A}$$ 是dg范畴, 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形. 参见[习题1](#习题).
   - 注: 当 $$n=1$$ 时, 不论 $$r_1$$ 是多少, $$\mathcal{M}_1(r_1)$$ 都dg同构于 $$\Bbbk$$. 但上述习题中的双射确实依赖于参数 $$r_1$$.
 - 令 $$\Cone_n(r_1,\cdots,r_n)$$ 为 $$\Tw(\mathcal{M}_n(r_1,\cdots,r_n))$$ 的一个dg全子范畴, 其对象如下:
@@ -72,7 +73,7 @@ math: true
 
 **<u>第一步:</u>** $$F$$ 是全函子, 当且仅当 $$F$$ 关于全体 $$\rho_n:\Bbbk\oplus\Bbbk\to\mathcal{D}^n$$ 具有右提升性质. 这一步与Dwyer–Kan模型结构的情形是一样的. 实际上, 由dévissage不难证明 $$F^{\mathrm{pretr}}:\mathcal{A}^{\mathrm{pretr}}\to\mathcal{B}^{\mathrm{pretr}}$$ 也是全函子.
 
-**<u>第二步:</u>** 若 $$F$$ 关于所有的 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$ 具有右提升性质, 则 $$F$$ 是hecfibration. 为此, 任取一个扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 一个对象 $$Y'\in\mathcal{B}$$ 和一个同伦等价 $$f':F(E)\to Y'$$. $$E$$ 是由一个dg函子 $$\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 给出的, 且由存在同伦等价 $$f':F(E)\to Y'$$ 可知该dg函子可以延拓为dg函子 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{B}$$, 使得 $$2\mapsto Y'$$, $$\alpha\mapsto f'$$. 于是我们有交换图表
+**<u>第二步:</u>** 若 $$F$$ 关于所有的 $$I_n(r_1,\cdots,r_n):\mathcal{M}_n(r_1,\cdots,r_n)\to\Cone^h_n(r_1,\cdots,r_n)$$ 具有右提升性质, 则 $$F$$ 是hecfibration. 为此, 任取一个扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 一个对象 $$Y'\in\mathcal{B}$$ 和一个同伦等价 $$f':F(E)\to Y'$$. $$E$$ 是由一个dg函子 $$\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 给出的, 且由存在同伦等价 $$f':F(E)\to Y'$$ 可知该dg函子可以延拓为dg函子 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{B}$$, 使得 $$2_{\mathcal{K}}\mapsto Y'$$, $$\alpha\mapsto f'$$. 于是我们有交换图表
 
 $$
 \begin{CD}
@@ -84,7 +85,7 @@ $$
 
 则 $$H'$$ 的提升给出了对象 $$Y\in\mathcal{A}$$ 和一个同伦等价 $$f:E\to Y$$, 使得 $$Ff=f'$$.
 
-**<u>第三步:</u>** 若 $$F$$ 是hecfibration, 则 $$F$$ 关于 $$I_n(r_1,\cdots,r_n)$$ 具有右提升性质. 实际上, 给定上面那个交换图表, 等价于给定一个扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 一个对象 $$Y'\in\mathcal{B}$$ 和一个dg函子 $$\mathcal{K}\to\mathcal{B}^{\mathrm{pretr}}$$ 使得 $$1\mapsto F(E)$$, $$2\mapsto Y'$$, $$\alpha\mapsto f'$$. 根据Kontsevich引理, 给出这个dg函子, 等价于给出 $$\Cone(f')$$ 的一个收缩同伦 $$c'$$. 由于 $$F$$ 是hecfibration, 所以存在同伦等价 $$f:E\to Y$$ 使得 $$Ff=f'$$. 而 $$F_!:\op{\mathscr{E}nd}_{\mathcal{A}}(\Cone(f))\to\op{\mathscr{E}nd}_{\mathcal{B}}(\Cone(f'))$$ 是满的拟同构, 所以 $$c'$$ 能提升为 $$\Cone(f')$$ 的一个收缩 $$c$$. 于是 $$c$$ 给出了一个dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1\mapsto E$$, $$2\mapsto Y$$, $$\alpha\mapsto f$$. 这些数据又唯一确定了一个dg函子 $$H:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 显然 $$H$$ 是 $$H'$$ 的一个提升. **[证毕]**
+**<u>第三步:</u>** 若 $$F$$ 是hecfibration, 则 $$F$$ 关于 $$I_n(r_1,\cdots,r_n)$$ 具有右提升性质. 实际上, 给定上面那个交换图表, 等价于给定一个扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 一个对象 $$Y'\in\mathcal{B}$$ 和一个dg函子 $$\mathcal{K}\to\mathcal{B}^{\mathrm{pretr}}$$ 使得 $$1_{\mathcal{K}}\mapsto F(E)$$, $$2_{\mathcal{K}}\mapsto Y'$$, $$\alpha\mapsto f'$$. 根据Kontsevich引理, 给出这个dg函子, 等价于给出 $$\Cone(f')$$ 的一个收缩同伦 $$c'$$. 由于 $$F$$ 是hecfibration, 所以存在同伦等价 $$f:E\to Y$$ 使得 $$Ff=f'$$. 而 $$F_!:\op{\mathscr{E}nd}_{\mathcal{A}}(\Cone(f))\to\op{\mathscr{E}nd}_{\mathcal{B}}(\Cone(f'))$$ 是满的拟同构, 所以 $$c'$$ 能提升为 $$\Cone(f')$$ 的一个收缩 $$c$$. 于是 $$c$$ 给出了一个dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1_{\mathcal{K}}\mapsto E$$, $$2_{\mathcal{K}}\mapsto Y$$, $$\alpha\mapsto f$$. 这些数据又唯一确定了一个dg函子 $$H:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 显然 $$H$$ 是 $$H'$$ 的一个提升. **[证毕]**
 
 ## 证明 $$\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{inj}$$ $$=$$ $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}\cap\mathsf{Weq}_{\mathrm{ec}}$$
 
@@ -177,7 +178,9 @@ $$
 
 1. 设 $$\mathcal{A}$$ 是dg范畴. 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形.
 
-   **[证明]** 给定一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 我们定义一个扭曲复形 $$E$$, 使得 $$E_i=F(i)$$, $$q_{ij}=F(\tilde q_{ij})[r_i-r_j]\in\mathcal{A}(E_j,E_i)[r_i-r_j]^1$$. 我们来验证 $$F\mapsto E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$ 是双射.
+   **[证明]** 当 $$n=0$$ 时, 唯一的dg函子 $$F:\varnothing\to\mathcal{A}$$ 对应于空扭曲复形. 下面假设 $$n\geq1$$.
+   
+   给定一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 我们定义一个扭曲复形 $$E$$, 使得 $$E_i=F(i)$$, $$q_{ij}=F(\tilde q_{ij})[r_i-r_j]\in\mathcal{A}(E_j,E_i)[r_i-r_j]^1$$. 我们来验证 $$F\mapsto E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$ 是双射.
    - 良定义性: 首先证明 $$E$$ 是一个扭曲复形. 为此, 必须验证 $$q$$ 满足Maurer--Cartan方程 $$d(q)+q^2=0$$. 我们有
      
      $$
@@ -195,17 +198,20 @@ $$
    - 我们给出逆映射. 对于 $$\mathcal{A}$$ 上的扭曲复形 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij}))$$, 定义一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 使得 $$F(i)=E_i$$, $$F(\tilde q_{ij})=q_{ij}[r_j-r_i]\in\mathcal{A}(E_j,E_i)^{r_i-r_j+1}$$. 直接计算不难验证: Maurer--Cartan方程意味着 $$F$$ 与微分相同. 因此 $$E\mapsto F$$ 是良定义的. 显然这是映射 $$F\mapsto E$$ 的逆映射. **[证毕]**
 2. 给定dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$, 设它给出的扭曲复形为 $$E=(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$, 并指定对象 $$A\in\mathcal{A}$$. 则存在集合双射 $$\{F$$ 的延拓 $$\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$2_{\mathcal{K}}\mapsto A\}\leftrightarrow\{$$dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A\}$$.
 
-   **[证明]** 先做一些准备工作. 记 $$u_i=(0,\cdots,\id_{i}[r_i],0,\cdots,0)^{\mathrm{T}}:(i,(0))\to X_n$$, $$v_i=(0,\cdots,(-1)^{r_i}\id_{i}[-r_i],0,\cdots,0)^{\mathrm{T}}:X_n\to(i,(0))$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射. 不难验证 $$\vert u_i\vert=-r_i$$, $$\vert v_i\vert=r_i$$, 且 $$v_iu_j=\delta_{ij}\id_i$$, $$\sum_{i=1}^nu_iv_i=\id_{X_n}$$, 这里的乘积采用扭曲复合; $$v_i$$ 定义中的符号正是为了抵消扭曲复合所产生的符号.
-   - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2)=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$:
-     - 在对象上, $$G(1)=E$$, $$G(2)=A$$;
+   **[证明]** 先做一些准备工作. 记 $$u_i=(0,\cdots,\id_{i}[r_i],0,\cdots,0)^{\mathrm{T}}:i\to X_n$$, $$v_i=(0,\cdots,(-1)^{r_i}\id_{i}[-r_i],0,\cdots,0)^{\mathrm{T}}:X_n\to i$$ 为 $$\Cone_n(r_1,\cdots,r_n)$$ 中的典范态射. 不难验证 $$\vert u_i\vert=-r_i$$, $$\vert v_i\vert=r_i$$, 且 $$v_iu_j=\delta_{ij}\id_i$$, $$\sum_{i=1}^nu_iv_i=\id_{X_n}$$, 这里的乘积采用扭曲复合; $$v_i$$ 定义中的符号正是为了抵消扭曲复合所产生的符号.
+   - 给定 $$F$$ 的一个延拓, 即一个dg函子 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 使得 $$\tilde F\circ I_n(r_1,\cdots,r_n)=F$$ 且 $$\tilde F(2_{\mathcal{K}})=A$$. 我们来构造一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$:
+     - 在对象上, $$G(1_{\mathcal{K}})=E$$, $$G(2_{\mathcal{K}})=A$$;
      - 在态射上, $$G(\alpha)=(\tilde F(\alpha\circ u_1)[-r_1],\cdots,\tilde F(\alpha\circ u_n)[-r_n])$$, $$G(\beta)=(\tilde F(v_1\circ\beta)[r_1],\cdots,\tilde F(v_n\circ\beta)[r_n])^{\mathrm{T}}$$, $$G(h_1)=((-1)^{r_j}\tilde F(v_i\circ h_1\circ u_j)[r_i-r_j])_{i,j}$$, $$G(h_2)=\tilde F(h_2)$$, $$G(\gamma)=(\tilde F(\gamma\circ u_1)[-r_1],\cdots,\tilde F(\gamma\circ u_n)[-r_n])$$.
    
-     不难验证 $$G$$ 是一个dg函子, 从而我们得到了一个良定义的映射 $$\tilde F\mapsto G$$.
+     简单来说, 就是用 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 的信息把 $$G$$ 重新组装起来. 不难验证 $$G$$ 是一个dg函子, 从而我们得到了一个良定义的映射 $$\tilde F\mapsto G$$.
    - 给定一个dg函子 $$G:\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$X_n\mapsto E$$, $$2_{\mathcal{K}}\mapsto A$$. 则 $$E$$ 确定了一个dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 我们直接作 $$F$$ 与dg函子 $$\Bbbk\to\mathcal{K}$$, $$1\mapsto1_{\mathcal{K}}$$ 的推出 $$\Cone_n(r_1,\cdots,r_n)\amalg_\Bbbk\mathcal{K}\to\mathcal{A}$$, 再取限制 $$\tilde F:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 这样就定义了一个映射 $$G\mapsto\tilde F$$.
    - 经过一个繁琐的验证, 可知上述两个映射是互逆的. **[证毕]**
 3. 当 $$n=1$$ 时, 我们有 $$\Cone^h_1(r_1)\cong\mathcal{K}_{-r_1}$$. 这里 $$\mathcal{K}_n$$ 为由dg箭图 <span markdown="0">$$\begin{xy}(0,0)*+{1}="1",(30,0)*+{2}="2",\ar@<2.5pt> "1";"2" |\alpha\ar@<2.5pt> "2";"1" ^\beta\ar@(dl,ul) "1";"1" ^{h_1}\ar@(ur,dr) "2";"2" ^{h_2}\ar@/^1.5em/"1";"2" ^\gamma\end{xy}$$</span> 生成的dg范畴, 其中:
    - $$\vert\alpha\vert=n$$, $$\vert\beta\vert=-n$$, $$\vert h_1\vert=\vert h_2\vert=-1$$, $$\vert\gamma\vert=n-2$$;
    - $$d(\alpha)=0$$, $$d(\beta)=0$$;
    - $$d(h_1)=\beta\circ\alpha-\id_1$$, $$(-1)^nd(h_2)=\id_2-\alpha\circ\beta$$, $$(-1)^nd(\gamma)=-h_2\circ\alpha-\alpha\circ h_1$$.
+   
+   **[证明]** 这题比较简单, 留给读者自己完成.
+
 
 ------
