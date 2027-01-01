@@ -10,12 +10,12 @@ math: true
 ## 余纤维生成类
 
 - 在[Dwyer–Kan模型结构]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }})中, 我们用过五个dg范畴 $$\Bbbk,\Bbbk\oplus\Bbbk,\mathcal{S}^n,\mathcal{D}^n,\mathcal{K}$$. 我们将继续使用这些dg范畴, 并沿用当时的记号. 由于这些范畴的对象都被记为 $$1$$ 或 $$2$$, 有时我们加上下标以区分该对象属于哪个范畴, 例如我们可以记 $$2_{\mathcal{K}}\in\mathcal{K}$$.
-- 给定 $$n\geq1$$ 个整数 $$r_1,\cdots,r_n$$, 我们定义 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 为由如下dg箭图自由生成的dg范畴:
-  - 顶点: $$n$$ 个顶点 $$1,\cdots,n$$;
-  - 箭向: $$\tilde q_{ij}:j\to i$$ ($$1\leq j<i\leq n$$), 次数为 $$\vert\tilde q_{ij}\vert=r_i-r_j+1$$;
-  - 微分: $$d(\tilde q_{ij})=-\sum_{k=1}^n(-1)^{r_i-r_k}\tilde q_{ik}\tilde q_{kj}$$, $$\forall i,j$$. 约定 $$d(\tilde q_{i+1,i})=0$$.
-    - **[习题]** 验证 $$d^2=0$$.
-  - 约定 $$\mathcal{M}_0=\varnothing$$.
+- 给定 $$n\geq0$$ 个整数 $$r_1,\cdots,r_n$$, 我们来定义一族dg范畴 $$\mathcal{M}_n(r_1,\cdots,r_n)$$. 
+  - 当 $$n\geq1$$ 时, $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 是由如下dg箭图自由生成的dg范畴:
+    - 顶点: $$n$$ 个顶点 $$1,\cdots,n$$;
+    - 箭向: $$\tilde q_{ij}:j\to i$$ ($$1\leq j<i\leq n$$), 次数为 $$\vert\tilde q_{ij}\vert=r_i-r_j+1$$;
+    - 微分: $$d(\tilde q_{ij})=-\sum_{k=1}^n(-1)^{r_i-r_k}\tilde q_{ik}\tilde q_{kj}$$, $$\forall i,j$$. 约定 $$d(\tilde q_{i+1,i})=0$$. **[习题]** 验证 $$d^2=0$$.
+  - 当 $$n=0$$ 时, 约定 $$\mathcal{M}_0=\varnothing$$.
   - dg范畴 $$\mathcal{M}_n(r_1,\cdots,r_n)$$ 具有如下性质: 设 $$\mathcal{A}$$ 是dg范畴, 则全体dg函子 $$F:\mathcal{M}_n(r_1,\cdots,r_n)\to\mathcal{A}$$ 一一对应于 $$\mathcal{A}$$ 上全体形如 $$(\bigoplus_{i=1}^nE_i[r_i],q=(q_{ij})_{1\leq j<i\leq n})$$ 的扭曲复形. 参见[习题1](#习题).
   - 注: 当 $$n=1$$ 时, 不论 $$r_1$$ 是多少, $$\mathcal{M}_1(r_1)$$ 都dg同构于 $$\Bbbk$$. 但上述习题中的双射确实依赖于参数 $$r_1$$.
 - 对于 $$n\geq0$$, 令 $$\Cone_n(r_1,\cdots,r_n)$$ 为 $$\Tw(\mathcal{M}_n(r_1,\cdots,r_n))$$ 的一个dg全子范畴, 其对象如下:
