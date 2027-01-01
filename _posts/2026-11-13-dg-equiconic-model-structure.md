@@ -45,7 +45,7 @@ math: true
 
 ## 等锥模型结构定理
 
-**[定理 ([Gonçalo Tabuada, 2005](https://academic.oup.com/imrn/article-abstract/2005/53/3309/690029?redirectedFrom=fulltext#no-access-message))]** 在小dg范畴的范畴 $$\mathsf{dgCat}$$ 上, 存在一个Quillen模型结构 $$(\mathsf{Cof}_{\mathrm{ec}},\mathsf{Weq}_{\mathrm{ec}},\mathsf{Fib}_{\mathrm{ec}})$$, 其中:
+**[定理 ([Gonçalo Tabuada, 2005](https://academic.oup.com/imrn/article-abstract/2005/53/3309/690029))]** 在小dg范畴的范畴 $$\mathsf{dgCat}$$ 上, 存在一个Quillen模型结构 $$(\mathsf{Cof}_{\mathrm{ec}},\mathsf{Weq}_{\mathrm{ec}},\mathsf{Fib}_{\mathrm{ec}})$$, 其中:
 
 - $$\mathsf{Weq}_{\mathrm{ec}}$$ 的成员 $$F:\mathcal{A}\to\mathcal{B}$$ 是全体 **[预三角等价]** (即 $$F^{\mathrm{tr}}:\mathcal{A}^{\mathrm{tr}}\to\mathcal{B}^{\mathrm{tr}}$$ 是三角等价).
 - $$\mathsf{Fib}_{\mathrm{ec}}$$ 的成员刻画如下: 一个dg函子 $$F:\mathcal{A\to B}$$ 是纤维化, 当且仅当
@@ -68,7 +68,7 @@ math: true
 
 # 证明
 
-## $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}$$ $$=$$ $$\mathsf{Fib}_{\mathrm{ec}}$$ 的刻画
+## $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}=\mathsf{Fib}_{\mathrm{ec}}$$ 的刻画
 
 **[引理]** $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}=\mathsf{Fib}_{\mathrm{ec}}$$.
 
@@ -90,7 +90,7 @@ $$
 
 **<u>第三步:</u>** 若 $$F$$ 是hecfibration, 则 $$F$$ 关于 $$I_n(r_1,\cdots,r_n)$$ 具有右提升性质. 实际上, 给定上面那个交换图表, 等价于给定一个扭曲复形 $$E\in\mathcal{A}^{\mathrm{pretr}}$$, 一个对象 $$Y'\in\mathcal{B}$$ 和一个dg函子 $$\mathcal{K}\to\mathcal{B}^{\mathrm{pretr}}$$ 使得 $$1_{\mathcal{K}}\mapsto F(E)$$, $$2_{\mathcal{K}}\mapsto Y'$$, $$\alpha\mapsto f'$$. 根据Kontsevich引理, 给出这个dg函子, 等价于给出 $$\Cone(f')$$ 的一个收缩同伦 $$c'$$. 由于 $$F$$ 是hecfibration, 所以存在同伦等价 $$f:E\to Y$$ 使得 $$Ff=f'$$. 而 $$F_!:\op{\mathscr{E}nd}_{\mathcal{A}}(\Cone(f))\to\op{\mathscr{E}nd}_{\mathcal{B}}(\Cone(f'))$$ 是满的拟同构, 所以 $$c'$$ 能提升为 $$\Cone(f')$$ 的一个收缩 $$c$$. 于是 $$c$$ 给出了一个dg函子 $$\mathcal{K}\to\mathcal{A}^{\mathrm{pretr}}$$ 使得 $$1_{\mathcal{K}}\mapsto E$$, $$2_{\mathcal{K}}\mapsto Y$$, $$\alpha\mapsto f$$. 这些数据又唯一确定了一个dg函子 $$H:\Cone^h_n(r_1,\cdots,r_n)\to\mathcal{A}$$. 显然 $$H$$ 是 $$H'$$ 的一个提升. **[证毕]**
 
-## 证明 $$\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{inj}$$ $$=$$ $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}\cap\mathsf{Weq}_{\mathrm{ec}}$$
+## 证明 $$\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{inj}=\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}\cap\mathsf{Weq}_{\mathrm{ec}}$$
 
 **[引理]** $$\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{inj}=\mathsf{Surj}=\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}\cap\mathsf{Weq}_{\mathrm{ec}}$$, 这里 $$\mathsf{Surj}$$ 的定义和[Dwyer–Kan情形]({{ '/Notes/dg-categories/dwyer-kan-model-structure/' | relative_url }}#dk-i-inj)一样.
 
@@ -103,7 +103,7 @@ $$
 - 一方面, 假设 $$F\in\mathsf{Surj}$$. 则显然 $$F$$ 是拟等价, 从而是预三角等价, 即 $$F\in\mathsf{Weq}_{\mathrm{ec}}$$. 还需证明 $$F\in\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}$$, 即 $$F$$ 是纤维化. 为此, 任取 $$\mathcal{A}$$ 上的扭曲复形 $$E$$ 和一个同伦等价 $$f':F(E)\to Y'$$. 我们取一个对象 $$Y\in\mathcal{A}$$ 使得 $$F(Y)=Y'$$. 由dévissage, 不难验证 $$F^{\mathrm{pretr}}:\mathcal{A}^{\mathrm{pretr}}\to\mathcal{B}^{\mathrm{pretr}}$$ 在态射复形上仍是满的拟同构. 所以我们可以取 $$f'\in\mathcal{B}^{\mathrm{pretr}}(F(E),Y')$$ 的一个 $$0$$-次闭原像 $$f\in\mathcal{A}^{\mathrm{pretr}}(E,Y)$$, 从而 $$f:E\to Y$$ 是同伦等价, 且 $$Ff=f'$$.
 - 另一方面, 假设 $$F\in\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}\cap\mathsf{Weq}_{\mathrm{ec}}$$. 则 $$F\in\mathcal{J}_{\mathrm{DK}}\text{-}\mathrm{inj}$$, 从而 $$F$$ 是全函子. 再由 $$F\in\mathsf{Weq}_{\mathrm{ec}}$$ 可知 $$F$$ 在态射复形上是满的拟同构. 还需证明 $$F$$ 在对象上是满射. 对任意 $$Y'\in\mathcal{B}$$, 由 $$F^{\mathrm{pretr}}:\mathcal{A}^{\mathrm{pretr}}\to\mathcal{B}^{\mathrm{pretr}}$$ 是拟等价可知存在 $$\mathcal{A}$$ 上的扭曲复形 $$E$$ 和同伦等价 $$f':F(E)\to Y'$$. 由 $$F\in\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{inj}=\mathsf{Fib}_{\mathrm{ec}}$$ 可知存在 $$Y\in\mathcal{A}$$ 和同伦等价 $$f:E\to Y$$ 使得 $$Ff=f'$$, 特别地我们有 $$F(Y)=Y'$$. **[证毕]**
 
-## 证明 $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{cell}$$ $$\subseteq$$ $$\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{cof}\cap\mathsf{Weq}_{\mathrm{ec}}$$
+## 证明 $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{cell}\subseteq\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{cof}\cap\mathsf{Weq}_{\mathrm{ec}}$$
 
 **[引理]** $$\mathcal{J}_{\mathrm{ec}}\text{-}\mathrm{cell}\subseteq\mathcal{I}_{\mathrm{ec}}\text{-}\mathrm{cof}$$.
 
